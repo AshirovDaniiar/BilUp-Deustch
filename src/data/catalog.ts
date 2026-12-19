@@ -26,6 +26,7 @@ import type { B1LevelAssessment } from './b1/types'
 import type { A2FinalTest } from './a2/tests'
 import type { A2PlacementItem, LearnerInstruction, PlannedUnit, TutorTemplate } from './a2/types'
 import { COURSE, courseLevel, isLevelVisible, levelOfUnitId } from './course'
+import { isPlaceholderUnit } from './curriculum'
 import { EXERCISES } from './exercises'
 import { GRAMMAR, WHY_NOTES } from './grammar'
 import { LISTENING } from './listening'
@@ -308,6 +309,34 @@ export const levelOfWritingId = (id: string) => levelOfUnitOf(writingIndex.get(i
 export const levelOfConceptId = (id: string) => levelOfUnitOf(grammarIndex.get(id)?.unit)
 /** Scenarios are not all tied to a unit (e.g. the A1 doctor scenario), so a scenario belongs to the level whose module contains it. */
 export const levelOfScenarioId = (id: string): LanguageLevel | undefined => CONTENT_LEVELS.find(l => contentOf(l).speaking.some(s => s.id === id))
+
+/**
+ * The unit a grammar lesson belongs to, i.e. whose `<unit>:grammar` section finishing it can complete. The single place that decides this:
+ *   1. the requested unit (`?unit=`), if it really uses the lesson (this is how hidden legacy unit pages keep working);
+ *   2. the concept's own unit, if the learner can see it;
+ *   3. the one visible curriculum unit of the same level that reuses the lesson;
+ *   4. otherwise the concept's own (legacy) unit: no visible unit uses the lesson.
+ * A lesson used by SEVERAL visible units has no default: without a valid `?unit=` the result is undefined, so finishing it records the
+ * lesson only and completes no unit's section.
+ * Progress already stored under legacy keys is never moved or rewritten.
+ */
+export const unitForConcept = (conceptId: string, requested?: number): LearningUnit | undefined => {
+  const concept = grammarIndex.get(conceptId)
+  if (!concept) return undefined
+  const via = requested === undefined ? undefined : unitById(requested)
+  if (via?.grammarIds.includes(conceptId)) return via
+  const level = levelOfUnit(concept.unit)
+  const using = level ? unitsOfLevel(level).filter(u => u.grammarIds.includes(conceptId)) : []
+  if (using.length > 1) return undefined
+  return using[0] ?? unitById(concept.unit)
+}
+
+/** Link to a lesson opened from `unit`. `?unit=` is added for curriculum-v2 units and wherever the default would pick another unit. */
+export const topicPath = (conceptId: string, unit?: LearningUnit): string => {
+  const inUnit = !!unit?.grammarIds.includes(conceptId)
+  const needed = inUnit && (isPlaceholderUnit(unit!) || unitForConcept(conceptId)?.id !== unit!.id)
+  return `/learn/topic/${conceptId}${needed ? `?unit=${unit!.id}` : ''}`
+}
 
 /**
  * The concepts before and after a concept in ITS OWN level's order (undefined at the ends of the level; an unknown concept has none).

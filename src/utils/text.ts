@@ -19,6 +19,14 @@ export const trStrict = (t: { ru?: string; ky?: string } | undefined, lang: Lang
  */
 export const locStrict = (ru: string | undefined, ky: string | undefined, lang: Lang): string | undefined => (lang === 'ky' ? ky : lang === 'ru' ? ru : undefined)
 
+/** Russian form for a count: [1 пример, 2 примера, 5 примеров]. */
+export const ruPlural = (n: number, [one, few, many]: readonly [string, string, string]): string => {
+  const d = n % 10
+  const h = n % 100
+  if (d === 1 && h !== 11) return one
+  return d >= 2 && d <= 4 && (h < 12 || h > 14) ? few : many
+}
+
 /** Lowercase, strip punctuation + diacritics-insensitive comparison helper. */
 export const normalize = (s: string) =>
   s.toLowerCase().replace(/[.,!?;:„“"'()]/g, '').replace(/\s+/g, ' ').trim()

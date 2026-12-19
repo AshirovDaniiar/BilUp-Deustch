@@ -57,7 +57,8 @@ export function QuizRunner({ questions, onDone, sections, activity }: Props) {
 
   const choose = (opt: string) => {
     if (checked !== null) return
-    finishQuestion(normalize(opt) === normalize(q.answer), opt)
+    // a clicked option is compared exactly: options may differ only by a comma, and that comma is the point of the question
+    finishQuestion(opt === q.answer, opt)
   }
 
   const checkOrder = () => {
@@ -177,7 +178,7 @@ export function QuizRunner({ questions, onDone, sections, activity }: Props) {
         ) : (
           <div className={optionStyle}>
             {(q.options ?? []).map(o => {
-              const state = checked === null ? '' : normalize(o) === normalize(q.answer) ? 'is-right' : o === picked ? 'is-wrong' : 'is-dim'
+              const state = checked === null ? '' : o === q.answer ? 'is-right' : o === picked ? 'is-wrong' : 'is-dim'
               return (
                 <button key={o} type="button" className={`option ${state}`} onClick={() => choose(o)} disabled={checked !== null}>
                   {o}

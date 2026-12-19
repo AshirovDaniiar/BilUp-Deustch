@@ -1013,7 +1013,11 @@ describe('validator honesty', () => {
     ])
     expect(is.filter(i => i.where === 'grammar:b1-nebensaetze-integration')).toEqual([])
     expect(
-      is.filter(i => /^(reading:b1-re-32-\d{2}|listening:b1-li-32-\d{2}|writing:b1-wr-32-\d{2}|vocabulary:v32-\d+)(?:#|$)/.test(i.where) && i.severity === 'review'),
+      is.filter(
+        i =>
+          /^(reading:b1-re-32-\d{2}|listening:b1-li-32-\d{2}|writing:b1-wr-32-\d{2}|vocabulary:v32-\d+)(?:#|$)/.test(i.where) &&
+          i.severity === 'review',
+      ),
     ).toEqual([])
     expect(is.filter(i => i.rule === 'unit-minimum' && i.where === 'B1')).toEqual([])
   })

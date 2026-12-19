@@ -17,7 +17,7 @@ const keys = Object.keys(ru) as TKey[]
 const identicalToRu = (lang: 'ky' | 'de') => keys.filter(k => (dictionaries[lang] as Record<string, string>)[k] === ru[k])
 
 /** Ratchet baselines measured at P0. */
-const BASELINE = { kyIdenticalToRu: 72, deIdenticalToRu: 11, totalKeys: 320 }
+const BASELINE = { kyIdenticalToRu: 72, deIdenticalToRu: 11, totalKeys: 324 }
 
 describe('UI dictionaries: structure', () => {
   it('ky and de define exactly the keys of ru (no missing, no extra)', () => {

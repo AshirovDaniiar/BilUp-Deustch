@@ -35,21 +35,35 @@ describe('A1 curriculum Vocabulary, Units 31–38', () => {
   })
 
   it('preserves source phrases, forms, and repeated vocabulary as separate records', () => {
-    expect(vocabForUnit(131).map(word => word.de).slice(15, 20)).toEqual([
-      'spazieren gehen', 'Rad fahren', 'Fußball spielen', 'Musik hören', 'Freunde treffen',
-    ])
-    expect(vocabForUnit(131).slice(15, 20).every(word => word.pos === 'verb')).toBe(true)
+    expect(
+      vocabForUnit(131)
+        .map(word => word.de)
+        .slice(15, 20),
+    ).toEqual(['spazieren gehen', 'Rad fahren', 'Fußball spielen', 'Musik hören', 'Freunde treffen'])
+    expect(
+      vocabForUnit(131)
+        .slice(15, 20)
+        .every(word => word.pos === 'verb'),
+    ).toBe(true)
     expect(vocabForUnit(132).find(word => word.de === 'von ... bis')?.pos).toBe('phrase')
-    expect(vocabForUnit(133).map(word => word.de).slice(0, 3)).toEqual(['in den Park', 'ins Kino', 'in die Schule'])
+    expect(
+      vocabForUnit(133)
+        .map(word => word.de)
+        .slice(0, 3),
+    ).toEqual(['in den Park', 'ins Kino', 'in die Schule'])
     expect(vocabForUnit(134).find(word => word.de === 'zu Hause')?.pos).toBe('phrase')
     expect(vocabForUnit(135).find(word => word.de === 'zwischen den Stühlen')).toBeTruthy()
     expect(vocabForUnit(136).find(word => word.de === 'als Kind')?.pos).toBe('phrase')
-    expect(vocabForUnit(137).map(word => word.de).slice(14, 20)).toEqual([
-      'aufgestanden', 'angerufen', 'eingekauft', 'aufgeräumt', 'angekommen', 'abgefahren',
-    ])
-    expect(vocabForUnit(138).map(word => word.de).slice(10, 14)).toEqual([
-      'Haltestelle', 'Fahrplan', 'Fahrkarte', 'Fahrkartenautomat',
-    ])
+    expect(
+      vocabForUnit(137)
+        .map(word => word.de)
+        .slice(14, 20),
+    ).toEqual(['aufgestanden', 'angerufen', 'eingekauft', 'aufgeräumt', 'angekommen', 'abgefahren'])
+    expect(
+      vocabForUnit(138)
+        .map(word => word.de)
+        .slice(10, 14),
+    ).toEqual(['Haltestelle', 'Fahrplan', 'Fahrkarte', 'Fahrkartenautomat'])
 
     const unit33Park = vocabForUnit(133).find(word => word.de === 'Park')
     const unit34Park = vocabForUnit(134).find(word => word.de === 'Park')

@@ -69,7 +69,9 @@ describe('regression: A1 and A2 validation is unchanged', () => {
         !D5.has(i.rule + ' ' + i.where),
     )
     expect(additionalReadingReviews).toHaveLength(49)
-    expect(additionalReadingReviews.every(i => /^(cefr-structure-|cefr-sentence-length$)/.test(i.rule) && /^reading:(a2|b1)-re-/.test(i.where))).toBe(true)
+    expect(
+      additionalReadingReviews.every(i => /^(cefr-structure-|cefr-sentence-length$)/.test(i.rule) && /^reading:(a2|b1)-re-/.test(i.where)),
+    ).toBe(true)
     for (const u of [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32])
       expect(
         flags
@@ -229,9 +231,7 @@ describe('vocabulary reuse and same-unit duplicate validation', () => {
     const v2 = structuredClone(fullBundle())
     v2.vocabulary.find(v => v.id === 'v301-1')!.de = a1().de
     v2.vocabulary.find(v => v.id === 'v302-1')!.de = v2.vocabulary.find(v => v.id === 'v301-2')!.de
-    expect(
-      run(v2).filter(i => i.severity === 'error' && ['vocabulary:v301-1', 'vocabulary:v302-1'].includes(i.where)),
-    ).toEqual([])
+    expect(run(v2).filter(i => i.severity === 'error' && ['vocabulary:v301-1', 'vocabulary:v302-1'].includes(i.where))).toEqual([])
   })
   it('detects a legacy A1/A2 repeat despite article, case or reflexive normalization', () => {
     const b = validB1Bundle()

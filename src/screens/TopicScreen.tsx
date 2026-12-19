@@ -3,7 +3,7 @@ import { A, useRoute } from '../app/router'
 import { useApp, useAttempt } from '../app/store'
 import { Button, Card, PageHeader } from '../components/ui'
 import { SpeakButton } from '../components/SpeakButton'
-import { grammarIndex, levelOfUnit, neighbourConcepts, unitById, whyNotesForConcept } from '../data/catalog'
+import { grammarIndex, levelOfUnit, neighbourConcepts, topicPath, unitForConcept, whyNotesForConcept } from '../data/catalog'
 import { DEFAULT_LEVEL } from '../data/course'
 import { unitNumber } from '../data/curriculum'
 import { ExampleList, WhyButton, Highlight } from '../features/grammar/Highlight'
@@ -44,18 +44,20 @@ export function TopicScreen({ id }: { id: string }) {
   if (!concept) return <NotFound />
 
   const why = whyNotesForConcept(concept.id)[0]
-  // A lesson REUSED by a curriculum-v2 unit is opened with `?unit=<that unit>`: back link, label and completion then belong to that unit.
-  const via = unitById(Number(route.query.get('unit')))
-  const unit = via && via.grammarIds.includes(concept.id) ? via : unitById(concept.unit)
+  // Back link, label and completion all belong to this unit (see `unitForConcept`); `?unit=` names the unit the lesson was opened from.
+  const unit = unitForConcept(concept.id, Number(route.query.get('unit')))
   const go = (n: number) => {
     setStep(n)
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
   const { next: nextConcept } = neighbourConcepts(concept.id) // next topic of the SAME level
 
+  const topicDone = state.completed.includes(`topic:${concept.id}`)
+  const doneAfter = (unit?.grammarIds ?? []).every(g => g === concept.id || state.completed.includes(`topic:${g}`))
+  // A lesson finished earlier can be finished again while the unit's grammar section is still open (e.g. it was credited to a legacy unit).
+  const canFinish = !topicDone || (!!unit && doneAfter && !state.completed.includes(`${unit.id}:grammar`))
+
   const finishTopic = () => {
-    const unitConcepts = unit?.grammarIds ?? []
-    const doneAfter = unitConcepts.every(g => g === concept.id || state.completed.includes(`topic:${g}`))
     attempt.finish({ activityId: `topic:${concept.id}`, kind: 'lesson', completes: unit && doneAfter ? [`${unit.id}:grammar`] : [] })
   }
 
@@ -75,7 +77,7 @@ export function TopicScreen({ id }: { id: string }) {
     <div className="stack">
       <PageHeader
         back={unit ? `/learn/unit/${unit.id}` : '/grammar'}
-        eyebrow={`${t('unit')} ${unit ? unitNumber(unit) : concept.unit} · ${levelOfUnit(concept.unit) ?? DEFAULT_LEVEL}`}
+        eyebrow={`${unit ? `${t('unit')} ${unitNumber(unit)} · ` : ''}${levelOfUnit(concept.unit) ?? DEFAULT_LEVEL}`}
         title={tr(concept.title, lang)}
       />
       {unit?.grammarPartial?.[concept.id] && (
@@ -291,12 +293,12 @@ export function TopicScreen({ id }: { id: string }) {
                 onClick={() => {
                   finishTopic()
                 }}
-                disabled={state.completed.includes(`topic:${concept.id}`)}
+                disabled={!canFinish}
               >
-                {state.completed.includes(`topic:${concept.id}`) ? `✓ ${t('completed')}` : t('finish')}
+                {canFinish ? t('finish') : `✓ ${t('completed')}`}
               </Button>
-              {nextConcept && state.completed.includes(`topic:${concept.id}`) && (
-                <Button variant="soft" to={`/learn/topic/${nextConcept.id}`}>
+              {nextConcept && topicDone && (
+                <Button variant="soft" to={topicPath(nextConcept.id, unit)}>
                   {tr(nextConcept.title, lang)} →
                 </Button>
               )}

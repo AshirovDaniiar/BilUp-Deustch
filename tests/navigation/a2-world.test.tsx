@@ -207,9 +207,7 @@ async function show(path: string, lang: Lang = 'ru', seed: Partial<UserProgress>
 const text = () => document.body.textContent ?? ''
 const hrefs = (c: HTMLElement, prefix: string) => {
   const base = prefix.endsWith('/') ? prefix : `${prefix}/`
-  return [...c.querySelectorAll('a')]
-    .map(a => a.getAttribute('href') ?? '')
-    .filter(h => h === prefix || h.startsWith(base))
+  return [...c.querySelectorAll('a')].map(a => a.getAttribute('href') ?? '').filter(h => h === prefix || h.startsWith(base))
 }
 const route = (path: string): Route => {
   const [p, qs = ''] = path.split('?')
@@ -341,7 +339,17 @@ describe('A2 visible and released for Russian only', () => {
 
   it('an A2 container shows its title, nine section cards and content-based progress; no fake word counts', async () => {
     const required = requiredSections(202)
-    const indexOf = { vocabulary: 0, grammar: 1, merksaetze: 2, listening: 3, reading: 4, speaking: 5, writing: 6, review: 7, test: 8 } as const
+    const indexOf = {
+      vocabulary: 0,
+      grammar: 1,
+      merksaetze: 2,
+      listening: 3,
+      reading: 4,
+      speaking: 5,
+      writing: 6,
+      review: 7,
+      test: 8,
+    } as const
     const list = await show('/learn?level=A2', 'ru')
     const card = list.container.querySelectorAll('a.unitcard')[1]
     expect(card.textContent).toContain('Besondere Erlebnisse und Erinnerungen')

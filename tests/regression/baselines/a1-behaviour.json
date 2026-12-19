@@ -1928,7 +1928,7 @@
    "2026-02-14": "709deaa74d7bb567912360f0eb53d84f8a2640232aedb288a472ac2dd6af4f95",
    "2026-03-31": "cd4aba81470bdc5696098382f11b8fed3b99c07d0d05f3e1b081506945e80be4",
    "2026-07-04": "c05a419e8c912da1f71756d5d6e7a192c8d2faf3da0b04ec459e481d49dad7e6",
-   "2026-11-16": "5000e0303ab4209420bd92d38eb4ee815114496480a58a04a7f429b4145501b7",
+   "2026-11-16": "35d3dcab68f240849636d912c4ad4fbc5a7b63181dc2073ee61e134095e723d3",
    "2027-01-01": "5a093c742d662601467f79f062c74b19761cb4ed5f415e0b44b5b51ea43a1c0e"
   },
   "dailyIds": {
@@ -2406,7 +2406,7 @@
      "der",
      "die Wohnung"
     ],
-    "sha": "7ce2ec3654bd9d34bac7bb8121cf2f7bab75fd365a2ccc515e390438336a5fc8"
+    "sha": "4b99e1e4182539a401bac029f0e5c463cc295fdd3c612d4538f489373e20e962"
    },
    "listening#s1": {
     "n": 8,
@@ -2790,7 +2790,7 @@
      "die Wohnung",
      "das"
     ],
-    "sha": "b356bc374c3554a7056363a2306086fd3e2ae06a11b9bf197b313436f6a18da4"
+    "sha": "74e9deb000945386df44cd9219abea7535fb31e787d1b80cd6382f56207fae19"
    },
    "unit-5#s2": {
     "n": 8,
@@ -3006,7 +3006,7 @@
      "рано",
      "um"
     ],
-    "sha": "eb958ed90d7ffc2eef9c94f0ac4d8811971d2cf8fe71aeea9aba03a6879e913c"
+    "sha": "29c1c1a01e58ac1f2bfcaf039933ddfe7b717e1381b5aed9c2c7a0f7e065175f"
    },
    "unit-8#s2": {
     "n": 8,

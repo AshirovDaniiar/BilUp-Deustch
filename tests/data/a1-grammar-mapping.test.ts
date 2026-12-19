@@ -53,7 +53,18 @@ describe('A1 grammar mapping: existing lessons are REFERENCED, never created or 
     expect(u27.grammarPartial).toEqual({ modal: 'möchte, kann, muss' })
     expect(JSON.stringify(u27.grammarPartial)).not.toMatch(/wollen|dürfen/)
     expect(A1_UNITS.filter(u => u.grammarPartial).map(u => u.title)).toEqual(['Was kann und muss ich?'])
-    for (const t of ['Meine Wünsche und Möglichkeiten', 'Ich stelle mich vor', 'Neue Bekanntschaften', 'Fragen über mich', 'Was machst du gern?', 'In meinem Zimmer', 'Was mache ich nicht?', 'Was habe ich nicht?', 'Meine Freizeit und Hobbys', 'Unterwegs in der Stadt'])
+    for (const t of [
+      'Meine Wünsche und Möglichkeiten',
+      'Ich stelle mich vor',
+      'Neue Bekanntschaften',
+      'Fragen über mich',
+      'Was machst du gern?',
+      'In meinem Zimmer',
+      'Was mache ich nicht?',
+      'Was habe ich nicht?',
+      'Meine Freizeit und Hobbys',
+      'Unterwegs in der Stadt',
+    ])
       expect(by(t).grammarIds, t).toEqual([])
     // the lesson itself is untouched: same id, still the A1 "Modalverben" lesson of legacy unit 4
     expect(grammarIndex.get('modal')).toMatchObject({ id: 'modal', unit: 4, level: 'A1' })

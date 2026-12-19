@@ -117,7 +117,9 @@ describe('P2-B: the reading question types are varied BEFORE Unit 32 (audit: "va
 
 describe('P2-C: the vocabulary-gap register CLASSIFIES, it adds nothing (audit: Medien, Grund, Folge, Wunsch, Zukunft, Gefühl …)', () => {
   const b = fullBundle()
-  const lemmas = new Set(b.vocabulary.flatMap(v => lemmaKeys(v.de)))
+  // The gap register classifies words missing from the pre-curriculum-v2 lists (units up to 32), so it is checked against those.
+  const audited = <T extends { unit: number }>(items: readonly T[]) => items.filter(x => x.unit <= 32)
+  const lemmas = new Set(audited(b.vocabulary).flatMap(v => lemmaKeys(v.de)))
   it('legacy vocabulary is unchanged and the first thirty-six curriculum-v2 units add 900 words', () => {
     expect(B1_CONTENT.vocabulary).toHaveLength(1380)
     for (let u = 21; u <= 32; u++)
@@ -146,9 +148,9 @@ describe('P2-C: the vocabulary-gap register CLASSIFIES, it adds nothing (audit: 
   })
   it('`seenIn` is true: each listed text really contains the word, and a word with an empty list occurs in NO reading, listening or vocabulary example (checked now)', () => {
     const pools: [string, string][] = [
-      ...B1_CONTENT.reading.map(r => [r.id, r.body.join(' ')] as [string, string]),
-      ...B1_CONTENT.listening.map(l => [l.id, l.lines.map(x => x.text).join(' ')] as [string, string]),
-      ...B1_CONTENT.vocabulary.map(v => [v.id, v.example] as [string, string]),
+      ...audited(B1_CONTENT.reading).map(r => [r.id, r.body.join(' ')] as [string, string]),
+      ...audited(B1_CONTENT.listening).map(l => [l.id, l.lines.map(x => x.text).join(' ')] as [string, string]),
+      ...audited(B1_CONTENT.vocabulary).map(v => [v.id, v.example] as [string, string]),
     ]
     const forms: Record<string, string[]> = {
       Grund: ['Grund', 'Gründe'],

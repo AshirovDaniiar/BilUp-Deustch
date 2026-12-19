@@ -84,6 +84,12 @@ export const ky: Dict = {
   lab_tests: 'Тесттер',
   lab_daily: 'Күндүн тапшырмасы',
   weakAreas: 'Начар жактар',
+  // UNREVIEWED Kyrgyz — native review required.
+  articlesEmpty: 'Бул деңгээл үчүн артикль боюнча көнүгүүлөр азырынча жок.',
+  backToPractice: 'Практикага кайтуу',
+  // UNREVIEWED: needs a native speaker.
+  articlesStale: 'Мурунку каталарыңыздагы сөздөр көнүгүүлөрдө мындан ары жок.',
+  practiceAllArticles: 'Бардык артиклдерди машыгуу',
   articleNoticeBody: 'der / die / das боюнча бир аз максаттуу машыгуу муну тез оңдойт.',
   articleNoticeTitle: 'Сиз артиклдерди көп чаташтырарыңызды байкадык',
   trainArticles: 'Артикль машыгуусу',

@@ -155,7 +155,7 @@ export function PwaPrompt({ handle }: { handle: Promise<PwaHandle> | null }) {
             {m.later}
           </button>
         </div>
-      </div>
+      </div>,
     )
   }
 
@@ -183,7 +183,7 @@ export function PwaPrompt({ handle }: { handle: Promise<PwaHandle> | null }) {
             {m.later}
           </button>
         </div>
-      </div>
+      </div>,
     )
   }
 
@@ -199,7 +199,7 @@ export function PwaPrompt({ handle }: { handle: Promise<PwaHandle> | null }) {
             {m.close}
           </button>
         </div>
-      </div>
+      </div>,
     )
   }
 

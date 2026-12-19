@@ -6,8 +6,9 @@
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { AppProvider } from '../src/app/store'
+import './load-a2'
+import { A2_CONTENT } from '../src/data/a2/a2-content'
 import { LISTENING } from '../src/data/listening'
-import { READING } from '../src/data/reading'
 import { ListeningPlayer } from '../src/features/listening/ListeningLab'
 import { ReadingView } from '../src/features/reading/ReadingLab'
 import { listeningQuestions, readingQuestions, type Question } from '../src/features/tests/questions'
@@ -49,7 +50,8 @@ function differingSeeds(build: (s: string) => Question[]): [string, string] {
 }
 
 describe('ReadingView', () => {
-  const text = READING.find(r => r.id === 're01')!
+  // the current A1 texts have one question each; a legacy A2 text has three, which this test needs
+  const text = A2_CONTENT.reading.find(r => r.id === 'a2-re-11-01')!
   const build = (s: string) => readingQuestions(text, s)
   const [A, B] = differingSeeds(build)
   const mount = () =>
@@ -81,8 +83,12 @@ describe('ReadingView', () => {
     const wrong = q2.options!.find(o => o !== q2.answer)!
     await clickOption(container, wrong)
     expect(container.querySelector('.option.is-wrong')?.textContent).toBe(wrong)
+    await next(false)
+    const q3 = build(A)[2]
+    expect(optionsOnScreen(container)).toEqual(q3.options)
+    await clickOption(container, q3.answer)
     await next(true)
-    expect(screen.getByText(/1 \/ 2/)).toBeTruthy() // 1 correct of 2: position never mattered
+    expect(screen.getByText(/2 \/ 3/)).toBeTruthy() // 2 correct of 3: position never mattered
 
     // retry = new attempt = new seed = (for these seeds) a different order
     await click(buttonByText(/Ещё раз/))

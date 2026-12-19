@@ -45,8 +45,7 @@ export function b1Rules(ctx: Ctx): void {
   // The legacy B1 units receive the full profile; curriculum-v2 vocabulary gets the same within-unit duplicate check.
   const legacyRange = bundle.course?.find(l => l.id === LEVEL)?.unitIdRange
   const owned = (unit: number) => ctx.levelOfUnit(unit) === LEVEL && !!legacyRange && unit >= legacyRange[0] && unit <= legacyRange[1]
-  const ownsVocabulary = (unit: number) =>
-    owned(unit) || (ctx.levelOfUnit(unit) === LEVEL && unit >= 301 && unit <= 336)
+  const ownsVocabulary = (unit: number) => owned(unit) || (ctx.levelOfUnit(unit) === LEVEL && unit >= 301 && unit <= 336)
   const b1Units: LearningUnit[] = bundle.units.filter(u => owned(u.id))
   const metas = (bundle.b1Meta ?? []).slice()
   const hasItems =
@@ -554,7 +553,9 @@ function checkLevelTest(ctx: Ctx, a: { hard: Hard; authored: boolean }): void {
   if (Q.filter(q => q.words).length < 3)
     a.hard('b1-level-test', 'tests', 'the level assessment needs at least 3 word-order items', 'add word-order items')
   const legacy = ctx.bundle.course?.find(l => l.id === LEVEL)?.unitIdRange
-  const concepts = ctx.bundle.grammar.filter(g => ctx.levelOfUnit(g.unit) === LEVEL && !!legacy && g.unit >= legacy[0] && g.unit <= legacy[1]).map(g => g.id)
+  const concepts = ctx.bundle.grammar
+    .filter(g => ctx.levelOfUnit(g.unit) === LEVEL && !!legacy && g.unit >= legacy[0] && g.unit <= legacy[1])
+    .map(g => g.id)
   const tagged = new Set(Q.flatMap(q => (q.concept ? [q.concept] : [])))
   for (const c of concepts)
     if (!tagged.has(c)) a.hard('b1-level-test', `grammar:${c}`, `no level-test item examines the concept "${c}"`, 'tag an item with it')

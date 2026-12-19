@@ -70,9 +70,7 @@ async function show(path: string, lang: Lang = 'ru', seed: Partial<UserProgress>
 const text = () => document.body.textContent ?? ''
 const hrefs = (container: HTMLElement, prefix: string) => {
   const base = prefix.endsWith('/') ? prefix : `${prefix}/`
-  return [...container.querySelectorAll('a')]
-    .map(a => a.getAttribute('href') ?? '')
-    .filter(h => h === prefix || h.startsWith(base))
+  return [...container.querySelectorAll('a')].map(a => a.getAttribute('href') ?? '').filter(h => h === prefix || h.startsWith(base))
 }
 const hrefsMatching = (container: HTMLElement, re: RegExp) =>
   [...container.querySelectorAll('a')].map(a => a.getAttribute('href') ?? '').filter(h => re.test(h))
@@ -114,17 +112,21 @@ const A1_ROUTES = [
 ]
 
 describe('A2 does not exist in the UI (all interface languages)', () => {
-  it.each(['ru', 'ky', 'de'] as Lang[])('%s: no A2 label, no locked level, no placeholder on any A1 route', async lang => {
-    for (const route of A1_ROUTES) {
-      await show(route, lang)
-      // The home screen is the one exception: its journey map shows the future milestones (A2 … C2) as locked, never as enterable content.
-      if (route !== '/' && route !== '/learn') {
-        expect(text(), `${lang} ${route}`).not.toMatch(/\bA2\b/)
-        expect(text(), `${lang} ${route}`).not.toContain('🔒')
+  it.each(['ru', 'ky', 'de'] as Lang[])(
+    '%s: no A2 label, no locked level, no placeholder on any A1 route',
+    async lang => {
+      for (const route of A1_ROUTES) {
+        await show(route, lang)
+        // The home screen is the one exception: its journey map shows the future milestones (A2 … C2) as locked, never as enterable content.
+        if (route !== '/' && route !== '/learn') {
+          expect(text(), `${lang} ${route}`).not.toMatch(/\bA2\b/)
+          expect(text(), `${lang} ${route}`).not.toContain('🔒')
+        }
+        cleanup()
       }
-      cleanup()
-    }
-  }, 30_000)
+    },
+    30_000,
+  )
 
   it('a stored preference for the planned A2 level is ignored by the UI (and left untouched in storage)', async () => {
     const { container } = await show('/', 'ru', { level: 'A2' })
@@ -151,11 +153,15 @@ describe('A2 cannot be reached by URL', () => {
     '/practice/tests/level-a2',
     '/practice/review?unit=11',
     '/learn/topic/a2-anything',
-  ])('%s is "not found"', async route => {
-    await show(route)
-    expect(text()).toContain('Страница не найдена')
-    expect(text()).not.toMatch(/\bA2\b/)
-  }, 30_000)
+  ])(
+    '%s is "not found"',
+    async route => {
+      await show(route)
+      expect(text()).toContain('Страница не найдена')
+      expect(text()).not.toMatch(/\bA2\b/)
+    },
+    30_000,
+  )
 })
 
 describe('A1 navigation and lists are unchanged', () => {
@@ -219,14 +225,19 @@ describe('A1 navigation and lists are unchanged', () => {
     // the header back button leads to the NEW unit, never to the hidden legacy unit
     const back = (c: HTMLElement) => {
       vi.spyOn(window.history, 'length', 'get').mockReturnValue(1) // no history: the button navigates to its fallback
-      act(() => { (c.querySelector('.pagehead__back') as HTMLButtonElement).click() })
+      act(() => {
+        ;(c.querySelector('.pagehead__back') as HTMLButtonElement).click()
+      })
       vi.restoreAllMocks()
       return window.location.hash
     }
     expect(back(topic.container)).toBe('#/learn/unit/114')
     cleanup()
-    const direct = await show('/learn/topic/plural') // the legacy route is unchanged: back goes to the legacy unit
-    expect(back(direct.container)).toBe('#/learn/unit/2')
+    const direct = await show('/learn/topic/plural') // without ?unit= the visible unit that reuses the lesson is used
+    expect(back(direct.container)).toBe('#/learn/unit/114')
+    cleanup()
+    const legacy = await show('/learn/topic/plural?unit=2') // the hidden legacy unit keeps its own context
+    expect(back(legacy.container)).toBe('#/learn/unit/2')
   })
 
   it('Unit 27 shows its reused modal lesson as PARTIAL coverage (möchte, kann, muss) — in the unit and on the lesson page; full matches show no such note', async () => {
@@ -241,7 +252,10 @@ describe('A1 navigation and lists are unchanged', () => {
     await show('/learn/topic/modal?unit=127')
     expect(document.querySelector('[data-testid="partial-note"]')?.textContent).toContain('möchte, kann, muss')
     cleanup()
-    await show('/learn/topic/modal') // legacy route: no unit context, no note
+    await show('/learn/topic/modal') // no ?unit=: the lesson belongs to visible unit 127, so the note applies
+    expect(document.querySelector('[data-testid="partial-note"]')?.textContent).toContain('möchte, kann, muss')
+    cleanup()
+    await show('/learn/topic/modal?unit=4') // legacy unit context: full coverage, no note
     expect(document.querySelector('[data-testid="partial-note"]')).toBeNull()
     cleanup()
     const full = await show('/learn/unit/114')
@@ -253,7 +267,14 @@ describe('A1 navigation and lists are unchanged', () => {
 
   it('Learn shows the six summit folders: A1 opens, A2 … C2 are locked and are not links', async () => {
     const { container } = await show('/learn')
-    expect([...container.querySelectorAll('.peakcard .peakcard__lvl')].map(e => e.textContent)).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
+    expect([...container.querySelectorAll('.peakcard .peakcard__lvl')].map(e => e.textContent)).toEqual([
+      'A1',
+      'A2',
+      'B1',
+      'B2',
+      'C1',
+      'C2',
+    ])
     expect([...container.querySelectorAll('a.peakcard')].map(a => a.getAttribute('href'))).toEqual(['#/learn?level=A1'])
     expect(container.querySelectorAll('.peakcard.is-locked')).toHaveLength(5)
   })
@@ -262,8 +283,7 @@ describe('A1 navigation and lists are unchanged', () => {
     const { container } = await show('/vocabulary')
     const unitChips = [...container.querySelectorAll('.catchips button.chip--neutral')]
     expect(unitChips).toHaveLength(A1_UNITS.length)
-    for (const [index, unit] of A1_UNITS.entries())
-      expect(unitChips[index].textContent?.trim()).toBe(String(unitNumber(unit)))
+    for (const [index, unit] of A1_UNITS.entries()) expect(unitChips[index].textContent?.trim()).toBe(String(unitNumber(unit)))
     expect(text()).toContain(`${vocabularyOf('A1').length}`) // "all words" counts the A1 vocabulary only
   })
 

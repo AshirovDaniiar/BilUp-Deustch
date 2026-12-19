@@ -11,9 +11,7 @@ describe('approved Merksätze integration', () => {
   })
 
   it('has 737 approved sentence pairs across all units', () => {
-    const counts = [A1_MERKSATZE, A2_MERKSATZE, B1_MERKSATZE].map(items =>
-      items.reduce((sum, item) => sum + item.sentences.length, 0),
-    )
+    const counts = [A1_MERKSATZE, A2_MERKSATZE, B1_MERKSATZE].map(items => items.reduce((sum, item) => sum + item.sentences.length, 0))
     expect(counts).toEqual([191, 258, 288])
   })
 

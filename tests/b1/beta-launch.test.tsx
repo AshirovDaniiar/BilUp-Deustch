@@ -100,7 +100,11 @@ describe('the learner experience with NO test-only switch (jsdom; the real-brows
     '%s: Learn offers the six summit folders (A1 / A2 / B1 open, B2 / C1 / C2 locked) and the B1 folder lists all 12 units in order with one Beta notice naming B1',
     async lang => {
       await show('/learn', lang)
-      expect([...document.querySelectorAll('a.peakcard')].map(a => a.getAttribute('href'))).toEqual(['#/learn?level=A1', '#/learn?level=A2', '#/learn?level=B1'])
+      expect([...document.querySelectorAll('a.peakcard')].map(a => a.getAttribute('href'))).toEqual([
+        '#/learn?level=A1',
+        '#/learn?level=A2',
+        '#/learn?level=B1',
+      ])
       expect(document.querySelectorAll('.peakcard.is-locked')).toHaveLength(3)
       cleanup()
       const text = await show('/learn?level=B1', lang)
@@ -112,7 +116,11 @@ describe('the learner experience with NO test-only switch (jsdom; the real-brows
           links.some(h => h.endsWith(`/learn/unit/${u}`)),
           `unit ${u}`,
         ).toBe(true)
-      for (let u = 21; u <= 32; u++) expect(links.some(h => h.endsWith(`/learn/unit/${u}`)), `legacy unit ${u} is not listed`).toBe(false)
+      for (let u = 21; u <= 32; u++)
+        expect(
+          links.some(h => h.endsWith(`/learn/unit/${u}`)),
+          `legacy unit ${u} is not listed`,
+        ).toBe(false)
       for (const u of unitsOfLevel('B1')) expect(text, u.title).toContain(u.title)
       expect(document.querySelectorAll('.betanotice')).toHaveLength(1)
       expect(document.querySelector('.betanotice')!.textContent).toContain('B1')

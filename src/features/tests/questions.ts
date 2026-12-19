@@ -26,7 +26,7 @@ import {
 import { DEFAULT_LEVEL, courseLevel } from '../../data/course'
 import { dictionaries } from '../../i18n'
 import type { Lang } from '../../data/types'
-import { tr, trStrict } from '../../utils/text'
+import { normalize, tr, trStrict } from '../../utils/text'
 import { newSeed, pick, seeded, shuffle } from '../../utils/random'
 import { attemptOptions } from './answerOrder'
 import { dayKey } from '../../utils/date'
@@ -141,6 +141,33 @@ export const questionHint = (q: Pick<Question, 'strict' | 'promptRu' | 'promptKy
 export const questionWhy = (q: Pick<Question, 'strict' | 'why'>, lang: Lang): string | undefined =>
   q.strict ? trStrict(q.why, lang) : q.why ? tr(q.why, lang) : undefined
 
+/** The separate translations of a gloss: "озеро, пруд" means озеро and пруд. */
+const senses = (gloss: string): string[] => gloss.split(/[,;/]/).map(normalize).filter(Boolean)
+
+/**
+ * The first `n` candidates that are distinct answers from the asked word AND from each other: another German form (compared as answers are, so
+ * "sie" and "Sie" are one) and no shared translation. Otherwise an option would appear twice or a "wrong" option would also be right.
+ * A word may have several entries (several meanings): all of them count, so none of its meanings is ever offered as a wrong one. The word
+ * itself is still asked about.
+ */
+function distinctWords(asked: VocabularyItem, pool: readonly VocabularyItem[], rnd: () => number, gloss: (x: VocabularyItem) => string, n: number) {
+  const form = (x: VocabularyItem) => normalize(displayWord(x))
+  const meaningsOf = new Map<string, string[]>() // German form → every translation any of its entries has
+  for (const x of [asked, ...pool]) meaningsOf.set(form(x), [...(meaningsOf.get(form(x)) ?? []), ...senses(gloss(x))])
+  const words = new Set([form(asked)])
+  const meanings = new Set(meaningsOf.get(form(asked)))
+  const out: VocabularyItem[] = []
+  // the whole pool is shuffled (the same random draws as a plain pick), then colliding words are passed over
+  for (const x of shuffle(pool, rnd)) {
+    const own = meaningsOf.get(form(x))!
+    if (words.has(form(x)) || own.some(s => meanings.has(s))) continue
+    words.add(form(x))
+    own.forEach(s => meanings.add(s))
+    if (out.push(x) === n) break
+  }
+  return out
+}
+
 /**
  * Meaning question; direction alternates so recall works both ways.
  * `lang` (ru | ky) makes a question of a NON-A1 word fully localized: prompt, options and explanation are in that language and the question is `strict`
@@ -149,9 +176,10 @@ export const questionWhy = (q: Pick<Question, 'strict' | 'why'>, lang: Lang): st
 export function vocabQuestion(v: VocabularyItem, index: number, rnd: () => number = Math.random, lang?: Lang): Question {
   const level = levelOfUnit(v.unit)
   const pool = level ? vocabularyOf(level).filter(x => x.id !== v.id && x.pos === v.pos && x.unit !== undefined) : []
-  const distractors = pick(pool, 3, rnd)
-  if ((lang === 'ru' || lang === 'ky') && level !== undefined && level !== 'A1') {
-    const g = (x: VocabularyItem) => (lang === 'ky' ? x.ky : x.ru)
+  const localized = (lang === 'ru' || lang === 'ky') && level !== undefined && level !== 'A1'
+  const g = (x: VocabularyItem) => (localized && lang === 'ky' ? x.ky : x.ru) // the language the options and prompt are written in
+  const distractors = distinctWords(v, pool, rnd, g, 3)
+  if (localized) {
     const why = Object.fromEntries(
       (['ru', 'ky'] as const).map(l => [l, fmt(dictionaries[l].qWordIs, { w: displayWord(v), g: l === 'ky' ? v.ky : v.ru, e: v.example })]),
     ) as { ru: string; ky: string }

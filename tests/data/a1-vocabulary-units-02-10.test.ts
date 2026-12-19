@@ -83,12 +83,26 @@ describe('A1 curriculum Vocabulary, Units 11–20', () => {
   })
 
   it('preserves selected source distinctions and leaves earlier A1 units unchanged', () => {
-    expect(vocabForUnit(112).map(word => word.de).slice(0, 3)).toEqual(['Kugelschreiber', 'Bleistift', 'Radiergummi'])
-    expect(vocabForUnit(116).map(word => word.de).slice(0, 3)).toEqual(['mein Vater', 'meine Mutter', 'mein Bruder'])
-    expect(vocabForUnit(117).map(word => word.de).slice(0, 5)).toEqual([
-      'welcher Preis', 'welche Größe', 'welche Farbe', 'welches Modell', 'welche Marke',
-    ])
-    expect(vocabForUnit(118).map(word => word.de).slice(0, 3)).toEqual(['dieser Mann', 'diese Frau', 'dieses Kind'])
+    expect(
+      vocabForUnit(112)
+        .map(word => word.de)
+        .slice(0, 3),
+    ).toEqual(['Kugelschreiber', 'Bleistift', 'Radiergummi'])
+    expect(
+      vocabForUnit(116)
+        .map(word => word.de)
+        .slice(0, 3),
+    ).toEqual(['mein Vater', 'meine Mutter', 'mein Bruder'])
+    expect(
+      vocabForUnit(117)
+        .map(word => word.de)
+        .slice(0, 5),
+    ).toEqual(['welcher Preis', 'welche Größe', 'welche Farbe', 'welches Modell', 'welche Marke'])
+    expect(
+      vocabForUnit(118)
+        .map(word => word.de)
+        .slice(0, 3),
+    ).toEqual(['dieser Mann', 'diese Frau', 'dieses Kind'])
     expect(vocabForUnit(119).find(word => word.de === 'spazieren gehen')?.pos).toBe('verb')
     expect(vocabForUnit(1)).toHaveLength(23)
     for (const unit of curriculumUnitIds) expect(vocabularyForUnit(unit)).toHaveLength(25)

@@ -148,7 +148,12 @@ describe('rendering the real App', () => {
     expect(vocabularyOf('A1')).toBe(VOCABULARY)
     // A1 (38 listed + 9 hidden), then A2 (43 listed containers 201–243 + the 10 authored units, hidden)
     expect(allUnits.map(u => u.id)).toEqual(
-      [...A1_UNITS, ...A1_LEGACY_UNITS].map(u => u.id).concat(Array.from({ length: 43 }, (_, i) => 201 + i), [11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
+      [...A1_UNITS, ...A1_LEGACY_UNITS]
+        .map(u => u.id)
+        .concat(
+          Array.from({ length: 43 }, (_, i) => 201 + i),
+          [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+        ),
     )
   })
 

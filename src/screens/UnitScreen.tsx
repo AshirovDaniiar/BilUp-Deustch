@@ -4,15 +4,22 @@ import { A } from '../app/router'
 import { useApp, useAttempt } from '../app/store'
 import { BetaNotice } from '../components/BetaNotice'
 import { Button, Card, PageHeader, ProgressBar } from '../components/ui'
-import { grammarIndex, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, topicTestOfUnit, unitById, vocabularyForUnit, writingForUnit } from '../data/catalog'
+import { grammarIndex, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, topicPath, topicTestOfUnit, unitById, vocabularyForUnit, writingForUnit } from '../data/catalog'
 import { isPlaceholderUnit, unitNumber } from '../data/curriculum'
 import { SECTIONS, type SectionId } from '../data/units'
 import { WordCard } from '../features/vocabulary/WordCard'
 import { requiredSections, unitHasContent, unitProgress } from '../features/progress/stats'
-import { tr } from '../utils/text'
+import { ruPlural, tr } from '../utils/text'
 import { NotFound } from './NotFound'
 
 const ICONS: Record<SectionId, string> = { vocabulary: '🔤', grammar: '🧪', merksaetze: '💡', listening: '🎧', reading: '📖', speaking: '🎙️', writing: '✍️', review: '🔁', test: '🏁' }
+
+// Russian nouns agree with the number; the other interface languages use one form (the dictionary string)
+const RU_FORMS = {
+  words: ['слово', 'слова', 'слов'],
+  examples: ['пример', 'примера', 'примеров'],
+  questionsN: ['вопрос', 'вопроса', 'вопросов'],
+} as const
 
 export function UnitScreen({ id }: { id: number }) {
   const { state, t, lang } = useApp()
@@ -26,16 +33,18 @@ export function UnitScreen({ id }: { id: number }) {
   const listening = listeningForUnit(id)[0]
   const reading = readingForUnit(id)[0]
 
+  const count = (n: number, key: keyof typeof RU_FORMS) => `${n} ${lang === 'ru' ? ruPlural(n, RU_FORMS[key]) : t(key)}`
+
   const target: Record<SectionId, { to: string; sub: string }> = {
-    vocabulary: { to: `/learn/unit/${id}/vocabulary`, sub: `${vocabularyForUnit(id).length} ${t('words')}` },
-    grammar: { to: `/learn/topic/${unit.grammarIds[0]}${isPlaceholderUnit(unit) ? `?unit=${id}` : ''}`, sub: unit.grammarIds.map(g => { const c = grammarIndex.get(g); const part = unit.grammarPartial?.[g]; return (c ? tr(c.title, lang) : g) + (part ? ` · ${t('grammarPartial')}: ${part}` : '') }).join(' · ') },
-    merksaetze: { to: `/learn/unit/${id}/merksaetze`, sub: merksaetzeForUnit(id)[0] ? `${merksaetzeForUnit(id)[0].sentences.length} ${t('examples')}` : t('sec_empty') },
+    vocabulary: { to: `/learn/unit/${id}/vocabulary`, sub: count(vocabularyForUnit(id).length, 'words') },
+    grammar: { to: topicPath(unit.grammarIds[0], unit), sub: unit.grammarIds.map(g => { const c = grammarIndex.get(g); const part = unit.grammarPartial?.[g]; return (c ? tr(c.title, lang) : g) + (part ? ` · ${t('grammarPartial')}: ${part}` : '') }).join(' · ') },
+    merksaetze: { to: `/learn/unit/${id}/merksaetze`, sub: merksaetzeForUnit(id)[0] ? count(merksaetzeForUnit(id)[0].sentences.length, 'examples') : t('sec_empty') },
     listening: { to: listening ? `/practice/listening/${listening.id}` : '/practice/listening', sub: listening?.title ?? '' },
     reading: { to: reading ? `/practice/reading/${reading.id}` : '/practice/reading', sub: reading?.title ?? '' },
     speaking: { to: `/speak/${speakingForUnit(id)}`, sub: speakingForUnit(id) ?? '' },
     writing: { to: writing ? `/practice/writing/${writing.id}` : '/practice/writing', sub: writing?.title ?? '' },
     review: { to: `/practice/review?unit=${id}`, sub: t('lab_review_d') },
-    test: { to: unitTest ? `/practice/tests/${unitTest.id}` : '/practice/tests', sub: unitTest ? `${unitTest.size} ${t('questionsN')}` : '' },
+    test: { to: unitTest ? `/practice/tests/${unitTest.id}` : '/practice/tests', sub: unitTest ? count(unitTest.size, 'questionsN') : '' },
   }
 
   // A1 curriculum v2: a section without authored content is shown as an inert card with the empty state, never a link to nothing

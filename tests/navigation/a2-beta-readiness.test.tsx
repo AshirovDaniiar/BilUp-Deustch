@@ -233,12 +233,13 @@ describe('A2 curriculum v2: a unit with a REUSED grammar lesson (real A2 content
     })
     return window.location.hash
   }
-  it('Unit 01 (Mein letztes Jahr) shows the existing Perfekt lesson in its Grammar card; the other seven sections are empty', async () => {
+  const emptySections = () => [...document.querySelectorAll('[data-empty-section]')].map(e => e.getAttribute('data-empty-section'))
+  it('Unit 01 (Mein letztes Jahr) shows the existing Perfekt lesson in its Grammar card; the four sections without content are empty', async () => {
     release('beta', ['ru', 'ky'])
     await show('/learn/unit/201', 'ru')
     const rows = [...document.querySelectorAll('.sections .secrow')]
-    expect(rows).toHaveLength(8)
-    expect(document.querySelectorAll('[data-empty-section]')).toHaveLength(7)
+    expect(rows).toHaveLength(9)
+    expect(emptySections()).toEqual(['listening', 'speaking', 'writing', 'test'])
     expect(rows[1].hasAttribute('data-empty-section')).toBe(false)
     expect(rows[1].getAttribute('href')).toBe('#/learn/topic/a2-perfekt-erfahrungen?unit=201')
     expect(errors).toEqual([])
@@ -250,14 +251,17 @@ describe('A2 curriculum v2: a unit with a REUSED grammar lesson (real A2 content
     expect(text).toContain('Perfekt')
     expect(backFrom()).toBe('#/learn/unit/201')
     cleanup()
-    await show('/learn/topic/a2-perfekt-erfahrungen', 'ru') // the legacy route is unchanged: back goes to the hidden legacy unit
+    await show('/learn/topic/a2-perfekt-erfahrungen', 'ru') // without ?unit= the visible unit that reuses the lesson is used
+    expect(backFrom()).toBe('#/learn/unit/201')
+    cleanup()
+    await show('/learn/topic/a2-perfekt-erfahrungen?unit=11', 'ru') // the hidden legacy unit keeps its own context
     expect(backFrom()).toBe('#/learn/unit/11')
   })
-  it('a partial-match topic (02) and a cross-level topic (16) stay completely empty', async () => {
+  it('a partial-match topic (02) and a cross-level topic (16) have no grammar, listening, speaking, writing or test', async () => {
     release('beta', ['ru', 'ky'])
     for (const id of [202, 216]) {
       await show(`/learn/unit/${id}`, 'ru')
-      expect(document.querySelectorAll('[data-empty-section]')).toHaveLength(8)
+      expect(emptySections()).toEqual(['grammar', 'listening', 'speaking', 'writing', 'test'])
       cleanup()
     }
   })

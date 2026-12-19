@@ -144,7 +144,8 @@ describe('src/data layering', () => {
     for (const f of walk(dir).map(p => norm(relative(dir, p)))) {
       for (const i of importsOf(join(dir, f))) {
         // `data/curriculum` is the shared, content-free curriculum-v2 builder (the same one A1 uses)
-        const ok = i.target === 'data/types' || i.target === 'data/curriculum' || (i.target.startsWith('data/a2/') && !i.target.includes('..'))
+        const ok =
+          i.target === 'data/types' || i.target === 'data/curriculum' || (i.target.startsWith('data/a2/') && !i.target.includes('..'))
         expect(ok, `data/a2/${f} imports ${i.spec}`).toBe(true)
       }
     }
@@ -162,7 +163,11 @@ describe('src/data layering', () => {
     for (const f of walk(dir).map(p => norm(relative(dir, p)))) {
       for (const i of importsOf(join(dir, f))) {
         // `data/curriculum` is the shared, content-free curriculum-v2 builder (the same one A1 and A2 use)
-        const ok = i.target === 'data/types' || i.target === 'data/curriculum' || i.target.startsWith('data/b1/') || (i.target.startsWith('data/a2/') && i.typeOnly)
+        const ok =
+          i.target === 'data/types' ||
+          i.target === 'data/curriculum' ||
+          i.target.startsWith('data/b1/') ||
+          (i.target.startsWith('data/a2/') && i.typeOnly)
         expect(ok, `data/b1/${f} imports ${i.spec}`).toBe(true)
       }
     }

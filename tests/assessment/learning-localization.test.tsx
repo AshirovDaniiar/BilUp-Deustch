@@ -101,20 +101,23 @@ describe('A2 vocabulary list', () => {
     show(<VocabularyScreen />, 'ky', 'A2')
     await act(async () => {})
     const kyAll = new Set(vocabularyOf('A2').map(v => v.ky))
+    const kyText = [...kyAll].join('\n')
     const ruOnly = vocabularyOf('A2')
-      .filter(v => v.ru !== v.ky && !kyAll.has(v.ru))
+      .filter(v => v.ru !== v.ky && !kyText.includes(v.ru)) // a Russian word inside a Kyrgyz gloss is not a leak
       .map(v => v.ru)
-    const shown = vocabularyOf('A2').filter(v => text().includes(v.de))
+    const list = text() // read once: the list has well over a thousand rows
+    const shown = vocabularyOf('A2').filter(v => list.includes(v.de))
     expect(shown.length).toBeGreaterThan(5)
-    for (const v of shown.slice(0, 20)) expect(text(), v.de).toContain(v.ky)
-    for (const g of ruOnly.filter(x => x.length > 4).slice(0, 80)) expect(text().includes(g), `Russian gloss "${g}"`).toBe(false)
+    for (const v of shown.slice(0, 20)) expect(list, v.de).toContain(v.ky)
+    for (const g of ruOnly.filter(x => x.length > 4).slice(0, 80)) expect(list.includes(g), `Russian gloss "${g}"`).toBe(false)
     cleanup()
     show(<VocabularyScreen />, 'ru', 'A2')
     await act(async () => {})
+    const ruList = text()
     for (const v of vocabularyOf('A2')
-      .filter(v => text().includes(v.de))
+      .filter(v => ruList.includes(v.de))
       .slice(0, 10))
-      expect(text(), v.de).toContain(v.ru)
+      expect(ruList, v.de).toContain(v.ru)
   })
 })
 
@@ -172,13 +175,14 @@ describe('A2 speaking lab', () => {
 })
 
 describe('home screen', () => {
-  it('A2 active (curriculum v2: only empty containers): Continue Learning shows the A1 unit and no A2 scenario or foreign-language subtitle', async () => {
+  it('A2 active: Continue Learning shows the first A2 unit and no scenario of a hidden unit', async () => {
     Object.assign(a2(), { status: 'beta', releasedLocales: ['ru', 'ky'] })
     for (const lang of ['ky', 'ru'] as const) {
       cleanup()
       show(<HomeScreen />, lang, 'A2')
       await act(async () => {})
-      expect(text()).toContain('A1 ·')
+      expect(text()).toContain('A2 ·')
+      expect(document.querySelector('.resume a.btn')!.getAttribute('href')).toBe('#/learn/unit/201/vocabulary')
       expect([...speakingIndex.values()].filter(s => s.level === 'A2').some(s => text().includes(s.title))).toBe(false)
     }
   })

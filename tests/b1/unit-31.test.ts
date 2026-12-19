@@ -1142,7 +1142,11 @@ describe('validator and assessment honesty', () => {
     ])
     expect(is.filter(i => i.where === 'grammar:b1-formelle-sprache')).toEqual([])
     expect(
-      is.filter(i => /^(reading:b1-re-31-\d{2}|listening:b1-li-31-\d{2}|writing:b1-wr-31-\d{2}|vocabulary:v31-\d+)(?:#|$)/.test(i.where) && i.severity === 'review'),
+      is.filter(
+        i =>
+          /^(reading:b1-re-31-\d{2}|listening:b1-li-31-\d{2}|writing:b1-wr-31-\d{2}|vocabulary:v31-\d+)(?:#|$)/.test(i.where) &&
+          i.severity === 'review',
+      ),
     ).toEqual([])
   })
   it('the unit never claims a CEFR level, a certificate or an exam result', () => {

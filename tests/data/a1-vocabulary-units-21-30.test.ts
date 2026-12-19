@@ -34,11 +34,21 @@ describe('A1 curriculum Vocabulary, Units 21–30', () => {
   })
 
   it('preserves source forms, order, and repeated entries across units', () => {
-    expect(vocabForUnit(121).map(word => word.de).slice(0, 4)).toEqual(['Arzt', 'Ärztin', 'Verkäufer', 'Verkäuferin'])
-    expect(vocabForUnit(123).map(word => word.de).slice(0, 9)).toEqual([
-      'mich', 'dich', 'ihn', 'sie', 'es', 'uns', 'euch', 'sie (Plural)', 'Sie',
-    ])
-    expect(vocabForUnit(130).map(word => word.de).slice(0, 3)).toEqual(['bestellen', 'bringen', 'nehmen'])
+    expect(
+      vocabForUnit(121)
+        .map(word => word.de)
+        .slice(0, 4),
+    ).toEqual(['Arzt', 'Ärztin', 'Verkäufer', 'Verkäuferin'])
+    expect(
+      vocabForUnit(123)
+        .map(word => word.de)
+        .slice(0, 9),
+    ).toEqual(['mich', 'dich', 'ihn', 'sie', 'es', 'uns', 'euch', 'sie (Plural)', 'Sie'])
+    expect(
+      vocabForUnit(130)
+        .map(word => word.de)
+        .slice(0, 3),
+    ).toEqual(['bestellen', 'bringen', 'nehmen'])
 
     const unit22Bread = vocabForUnit(122).find(word => word.de === 'Brot')
     const unit13Bread = vocabForUnit(113).find(word => word.de === 'Brot')

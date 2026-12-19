@@ -92,7 +92,9 @@ describe('B1 list and unit pages', () => {
       const populated = new Set([0, 1, 2, 4, 7])
       for (const index of populated) expect(rows[index].hasAttribute('data-empty-section')).toBe(false)
       expect(rows[1].getAttribute('href')).toBe(`#/learn/topic/${B1_V2_LESSON_OF_UNIT[1]}?unit=301`)
-      rows.forEach((r, i) => { if (!populated.has(i)) expect(r.textContent).toContain(EMPTY[lang]) })
+      rows.forEach((r, i) => {
+        if (!populated.has(i)) expect(r.textContent).toContain(EMPTY[lang])
+      })
       expect(document.body.textContent).not.toMatch(/0\s*\/\s*0/)
       cleanup()
     }

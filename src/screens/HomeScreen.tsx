@@ -4,7 +4,7 @@ import { useApp } from '../app/store'
 import { Button, Card } from '../components/ui'
 import { Mascot } from '../components/Mascot'
 import { JourneyMap } from '../features/progress/JourneyMap'
-import { isLevelContentLoaded, loadLevelContent, grammarIndex, levelOfUnit, listeningForUnit, listeningOf, speakingForUnit, speakingIndex, speakingOf, topicTestOfUnit, vocabularyForUnit } from '../data/catalog'
+import { isLevelContentLoaded, loadLevelContent, grammarIndex, levelOfUnit, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, speakingIndex, topicPath, topicTestOfUnit, vocabularyForUnit } from '../data/catalog'
 import { DEFAULT_LEVEL, availableLevels } from '../data/course'
 import { NotFound } from './NotFound'
 import { activeLevel, currentUnit, levelProgress, streak, unitProgress, weekDone } from '../features/progress/stats'
@@ -12,6 +12,7 @@ import { buildJourney, JOURNEY_TEXT } from '../features/progress/journey'
 import { greetingKey } from '../utils/date'
 import { locStrict, tr } from '../utils/text'
 import type { TKey } from '../i18n'
+import type { SectionId } from '../data/units'
 
 export function HomeScreen() {
   const { state, actions, t, lang } = useApp()
@@ -31,25 +32,32 @@ export function HomeScreen() {
   // a level whose units are all still empty containers has nothing to continue: Continue Learning then uses the default level's unit
   const unit = currentUnit(state, level) ?? currentUnit(state, DEFAULT_LEVEL)
   if (!unit) return <NotFound /> // a visible level always has units; never render a half-empty dashboard
-  const conceptId = unit.grammarIds[0]
-  const concept = grammarIndex.get(conceptId)
   const unitLevel = levelOfUnit(unit.id) ?? DEFAULT_LEVEL
+  const isDone = (section: SectionId) => state.completed.includes(`${unit.id}:${section}`)
+  // the unit's first lesson not yet finished; when all are finished but the section is still open, the first one (finishing it credits the unit)
+  const concepts = unit.grammarIds.flatMap(id => grammarIndex.get(id) ?? [])
+  const concept = concepts.find(c => !state.completed.includes(`topic:${c.id}`)) ?? concepts[0]
+  const merksatz = merksaetzeForUnit(unit.id)[0]
+  const listening = listeningForUnit(unit.id)[0]
+  const reading = readingForUnit(unit.id)[0]
+  const scenario = speakingIndex.get(speakingForUnit(unit.id) ?? '')
   const unitTest = topicTestOfUnit(unit.id)
-  const listening = listeningForUnit(unit.id)[0] ?? listeningOf(unitLevel)[0]
-  const scenario = speakingIndex.get(speakingForUnit(unit.id) ?? '') ?? speakingOf(unitLevel)[0]
   const progress = levelProgress(state, level)
 
-  type Step = { n: string; label: TKey; title: string; sub: string; to: string; done: boolean }
-  // A step whose content does not exist is left out (never a crash): every A1 unit has all five, so A1 is unchanged.
-  const draft: (Step | null)[] = [
-    { n: '01', label: 'stepVocabulary', title: `${Math.min(10, vocabularyForUnit(unit.id).length)} ${t('newWords')}`, sub: unit.title, to: `/learn/unit/${unit.id}/vocabulary`, done: state.completed.includes(`${unit.id}:vocabulary`) },
-    { n: '02', label: 'stepGrammar', title: concept ? tr(concept.title, lang) : '—', sub: concept ? tr(concept.summary, lang).slice(0, 56) + '…' : '', to: `/learn/topic/${conceptId}`, done: state.completed.includes(`topic:${conceptId}`) },
-    listening ? { n: '03', label: 'stepListening', title: listening.title, sub: `${unitLevel} · 🎧 ${listening.lines.length}`, to: `/practice/listening/${listening.id}`, done: state.completed.includes(`ex:${listening.id}`) } : null,
-    scenario ? { n: '04', label: 'stepSpeaking', title: scenario.title, sub: scenario.level !== 'A1' ? locStrict(scenario.titleRu, scenario.titleKy, lang) ?? '' : scenario.titleRu, to: `/speak/${scenario.id}`, done: state.completed.includes(`speak:${scenario.id}`) } : null,
-    { n: '05', label: 'stepTest', title: unitTest ? `${unitTest.size} ${t('questionsN')}` : t('testsTitle'), sub: `${t('unit')} ${unit.id}`, to: unitTest ? `/practice/tests/${unitTest.id}` : '/practice/tests', done: state.completed.includes(`${unit.id}:test`) },
+  type Step = { section: SectionId; label: TKey; title: string; sub: string; to: string }
+  // Only what THIS unit owns, in the order of its sections; a section without content is left out, never filled from another unit.
+  const draft: (Step | false | undefined)[] = [
+    { section: 'vocabulary', label: 'stepVocabulary', title: `${Math.min(10, vocabularyForUnit(unit.id).length)} ${t('newWords')}`, sub: unit.title, to: `/learn/unit/${unit.id}/vocabulary` },
+    concept && { section: 'grammar', label: 'stepGrammar', title: tr(concept.title, lang), sub: tr(concept.summary, lang).slice(0, 56) + '…', to: topicPath(concept.id, unit) },
+    merksatz && { section: 'merksaetze', label: 'sec_merksaetze', title: `${t('examples')}: ${merksatz.sentences.length}`, sub: unit.title, to: `/learn/unit/${unit.id}/merksaetze` },
+    listening && { section: 'listening', label: 'stepListening', title: listening.title, sub: `${unitLevel} · 🎧 ${listening.lines.length}`, to: `/practice/listening/${listening.id}` },
+    reading && { section: 'reading', label: 'sec_reading', title: reading.title, sub: '', to: `/practice/reading/${reading.id}` },
+    scenario && { section: 'speaking', label: 'stepSpeaking', title: scenario.title, sub: scenario.level !== 'A1' ? locStrict(scenario.titleRu, scenario.titleKy, lang) ?? '' : scenario.titleRu, to: `/speak/${scenario.id}` },
+    unitTest && { section: 'test', label: 'stepTest', title: `${unitTest.size} ${t('questionsN')}`, sub: `${t('unit')} ${unit.id}`, to: `/practice/tests/${unitTest.id}` },
   ]
-  const steps: Step[] = draft.filter((x): x is Step => x !== null).map((x, i) => ({ ...x, n: String(i + 1).padStart(2, '0') }))
-  const next = steps.find(s => !s.done) ?? steps[0]
+  // nothing left to suggest (other sections, e.g. writing or review, may still be open): the unit overview shows them all
+  const next = draft.filter((x): x is Step => !!x).find(s => !isDone(s.section))
+  const resume = next ? { line: `${t(next.label)} · ${next.title}`, sub: next.sub, to: next.to } : { line: tr(JOURNEY_TEXT.unitOverview, lang), sub: '', to: `/learn/unit/${unit.id}` }
 
   const journey = buildJourney(state)
   const started = progress > 0
@@ -76,11 +84,11 @@ export function HomeScreen() {
         <div className="eyebrow">{tr(JOURNEY_TEXT.resumeTitle, lang)}</div>
         <div className="resume__where">{unit.level} · {t('unit')} {unit.id} · {uProg.done}/{uProg.total}</div>
         <h2 className="h2 resume__title">{unit.title}</h2>
-        <p className="resume__step muted">{t(next.label)} · {next.title}</p>
-        {next.sub && <p className="resume__step muted small break">{next.sub}</p>}
+        <p className="resume__step muted">{resume.line}</p>
+        {resume.sub && <p className="resume__step muted small break">{resume.sub}</p>}
         <p className="resume__step muted small">{tr(started ? JOURNEY_TEXT.resumeHint : JOURNEY_TEXT.startHint, lang)}</p>
         <div>
-          <Button to={next.to}>{tr(started ? JOURNEY_TEXT.resumeBtn : JOURNEY_TEXT.startBtn, lang)}</Button>
+          <Button to={resume.to}>{tr(started ? JOURNEY_TEXT.resumeBtn : JOURNEY_TEXT.startBtn, lang)}</Button>
         </div>
       </Card>
 

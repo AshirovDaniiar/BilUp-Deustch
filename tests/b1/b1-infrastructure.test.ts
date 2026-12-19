@@ -143,16 +143,20 @@ describe('assessment ids and progress compatibility', () => {
 })
 
 describe('lazy loading: generalised loader (A2 exactly as before, B1 its own slot)', () => {
-  it('A2 still loads on demand while B1 stays unloaded and empty; allUnits holds only A2 units after the load', { timeout: 20_000 }, async () => {
-    expect(isLevelContentLoaded('A2')).toBe(false)
-    await loadLevelContent('A2')
-    expect(isLevelContentLoaded('A2')).toBe(true)
-    expect(a2AuthoredUnits().map(u => u.id)).toEqual([11, 12, 13, 14, 15, 16, 17, 18, 19, 20])
-    expect(isLevelContentLoaded('B1')).toBe(false)
-    expect(unitsOfLevel('B1')).toEqual([])
-    expect(allUnits.every(u => u.id <= 20 || u.id >= 100)).toBe(true) // 100+ = A1 v2 units
-    await loadLevelContent('A2') // idempotent
-  })
+  it(
+    'A2 still loads on demand while B1 stays unloaded and empty; allUnits holds only A2 units after the load',
+    { timeout: 20_000 },
+    async () => {
+      expect(isLevelContentLoaded('A2')).toBe(false)
+      await loadLevelContent('A2')
+      expect(isLevelContentLoaded('A2')).toBe(true)
+      expect(a2AuthoredUnits().map(u => u.id)).toEqual([11, 12, 13, 14, 15, 16, 17, 18, 19, 20])
+      expect(isLevelContentLoaded('B1')).toBe(false)
+      expect(unitsOfLevel('B1')).toEqual([])
+      expect(allUnits.every(u => u.id <= 20 || u.id >= 100)).toBe(true) // 100+ = A1 v2 units
+      await loadLevelContent('A2') // idempotent
+    },
+  )
   it('a visible B1 is requested (only) for its own routes, its own active level, and only for the languages it is released for', () => {
     setB1('beta', ['ru', 'ky'])
     expect(availableLevels('ru')).toContain('B1')
@@ -165,17 +169,21 @@ describe('lazy loading: generalised loader (A2 exactly as before, B1 its own slo
     expect(levelsToLoad(route('/learn/unit/1'), 'ru', 'B1')).toEqual([]) // an A1 route (loaded level) requests nothing
     expect(levelsToLoad(route('/learn/unit/12'), 'ru', 'A1')).not.toContain('B1')
   })
-  it('B1 loads through its own loader once visible: the slot receives Units 21–28 only, A2 and A1 are untouched, and the load is idempotent', { timeout: 20_000 }, async () => {
-    setB1('beta', ['ru', 'ky'])
-    await loadLevelContent('B1')
-    expect(isLevelContentLoaded('B1')).toBe(true)
-    expect(b1AuthoredUnits().map(u => u.id)).toEqual([21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32])
-    expect(a2AuthoredUnits()).toHaveLength(10)
-    expect(allUnits.filter(u => u.id > 20 && u.id < 100).map(u => u.id)).toEqual([21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32])
-    expect(allUnits.filter(u => u.id <= 20 || (u.id >= 100 && u.id < 300)).every(u => u.level !== 'B1')).toBe(true) // 301–336 are the B1 v2 containers
-    expect(allUnits.filter(u => u.level === 'B1' && u.id >= 301)).toHaveLength(36)
-    await loadLevelContent('B1')
-  })
+  it(
+    'B1 loads through its own loader once visible: the slot receives Units 21–28 only, A2 and A1 are untouched, and the load is idempotent',
+    { timeout: 20_000 },
+    async () => {
+      setB1('beta', ['ru', 'ky'])
+      await loadLevelContent('B1')
+      expect(isLevelContentLoaded('B1')).toBe(true)
+      expect(b1AuthoredUnits().map(u => u.id)).toEqual([21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32])
+      expect(a2AuthoredUnits()).toHaveLength(10)
+      expect(allUnits.filter(u => u.id > 20 && u.id < 100).map(u => u.id)).toEqual([21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32])
+      expect(allUnits.filter(u => u.id <= 20 || (u.id >= 100 && u.id < 300)).every(u => u.level !== 'B1')).toBe(true) // 301–336 are the B1 v2 containers
+      expect(allUnits.filter(u => u.level === 'B1' && u.id >= 301)).toHaveLength(36)
+      await loadLevelContent('B1')
+    },
+  )
 })
 
 describe('PWA precache exclusion and bundle-size recognition', () => {

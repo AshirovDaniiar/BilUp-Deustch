@@ -36,6 +36,8 @@ export const de: Dict = {
   stage_new: 'Neu', stage_learning: 'Lernen', stage_familiar: 'Vertraut', stage_strong: 'Stark', stage_mastered: 'Gemeistert',
   plural: 'Plural', meaning: 'Bedeutung', pronunciation: 'Aussprache', grammarForms: 'Grammatik', example: 'Beispiel', related: 'Verwandte Wörter',
   savedWords: 'Gespeichert', allWords: 'Alle Wörter', reviewDue: 'Wiederholen', trainArticles: 'Artikeltraining',
+  articlesEmpty: 'Für dieses Niveau gibt es noch keine Artikelübungen.', backToPractice: 'Zurück zum Üben',
+  articlesStale: 'Die Wörter aus deinen früheren Fehlern sind nicht mehr in den Übungen.', practiceAllArticles: 'Alle Artikel üben',
   articleNoticeTitle: 'Dir fällt es oft schwer, Artikel zu unterscheiden',
   articleNoticeBody: 'Gezieltes Üben mit der / die / das hilft dir schnell weiter.',
   weakAreas: 'Schwache Bereiche', wordCardActions: 'Aktionen',

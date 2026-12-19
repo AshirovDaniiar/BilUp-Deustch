@@ -739,8 +739,9 @@ describe('validator and assessment honesty', () => {
     expect(
       is.filter(
         i =>
-          /^(grammar:b1-(konjunktiv2|reflexive)|reading:b1-re-25-\d{2}|listening:b1-li-25-\d{2}|writing:b1-wr-25-\d{2})(?:#|$)/.test(i.where) &&
-          i.severity === 'review',
+          /^(grammar:b1-(konjunktiv2|reflexive)|reading:b1-re-25-\d{2}|listening:b1-li-25-\d{2}|writing:b1-wr-25-\d{2})(?:#|$)/.test(
+            i.where,
+          ) && i.severity === 'review',
       ),
     ).toEqual([])
   })

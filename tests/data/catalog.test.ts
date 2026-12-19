@@ -141,7 +141,12 @@ describe('A1 parity: catalog selectors return exactly the original A1 data', () 
 
   it('matches the Stage-0 selector baseline (ids, per-unit counts, units, speaking map, tests)', () => {
     const map = <T extends { id: string }>(xs: readonly T[], f: (x: T) => unknown) => xs.map(f)
-    expect(allUnits.filter(u => UNITS.includes(u)).sort((a, b) => a.id - b.id).map(u => ({ id: u.id, level: u.level, grammarIds: u.grammarIds }))).toEqual(baseline.units)
+    expect(
+      allUnits
+        .filter(u => UNITS.includes(u))
+        .sort((a, b) => a.id - b.id)
+        .map(u => ({ id: u.id, level: u.level, grammarIds: u.grammarIds })),
+    ).toEqual(baseline.units)
     expect([...unitSpeakingOf('A1')]).toEqual(baseline.unitSpeaking)
     expect(map(vocabularyOf('A1'), v => v.id)).toEqual(baseline.vocabularyIds)
     expect(map(grammarOf('A1'), g => ({ id: g.id, unit: g.unit, level: g.level }))).toEqual(baseline.grammarIds)

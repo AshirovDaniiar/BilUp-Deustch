@@ -21,7 +21,11 @@ describe('B1 v2 grammar: 36 lessons, one per unit 301–336', () => {
     expect(new Set(e).size).toBe(e.length)
     const legacy = B1_CONTENT.grammar.filter(x => x.unit < 100)
     expect(legacy).toHaveLength(29)
-    for (const x of B1_V2_GRAMMAR) expect(legacy.some(l => l.id === x.id), x.id).toBe(false)
+    for (const x of B1_V2_GRAMMAR)
+      expect(
+        legacy.some(l => l.id === x.id),
+        x.id,
+      ).toBe(false)
     expect(Object.keys(B1_V2_ORIGIN)).toHaveLength(36)
   })
   it('each lesson reaches the quality target: 8 examples with RU+KY, 8 questions, mistakes, dialogue, speaking prompt', () => {

@@ -716,9 +716,9 @@ describe('validator and assessment honesty', () => {
       'grammar:b1-aktiv-passiv-zustandspassiv',
       'grammar:b1-satzbau-mittelfeld',
     ])
-    expect(is.filter(i => i.rule === 'cefr-structure-passiv-perfekt' && /^reading:b1-re-24-\d{2}#/.test(i.where)).map(i => i.where)).toEqual([
-      'reading:b1-re-24-02#body[2]',
-    ])
+    expect(
+      is.filter(i => i.rule === 'cefr-structure-passiv-perfekt' && /^reading:b1-re-24-\d{2}#/.test(i.where)).map(i => i.where),
+    ).toEqual(['reading:b1-re-24-02#body[2]'])
   })
   it('the unit never claims a CEFR level, a certificate or an exam result', () => {
     const all = JSON.stringify(ALL_DATA(), (k, v) => (k === 'source' ? undefined : v))

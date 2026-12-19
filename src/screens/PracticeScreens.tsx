@@ -4,7 +4,7 @@ import { useApp, useAttempt } from '../app/store'
 import { Button, Card, Chip, PageHeader, Ring } from '../components/ui'
 import { SpeakButton } from '../components/SpeakButton'
 import { availableLevels } from '../data/course'
-import { levelAssessmentOf, testIndex, testsOf, vocabularyIndex } from '../data/catalog'
+import { exercisesOf, levelAssessmentOf, testIndex, testsOf, vocabularyIndex } from '../data/catalog'
 import { SpeakInput } from '../features/speaking/SpeakInput'
 import { analyseSpeaking, type SpeakingScore } from '../services/analysis'
 import { SpeakScoreCard } from '../features/speaking/ScoreCard'
@@ -114,19 +114,37 @@ export function ArticlesScreen() {
   const { state, t } = useApp()
   const level = activeLevel(state)
   const conf = articleConfusion(state, level)
+  const articles = exercisesOf(level).filter(e => e.type === 'article')
+  const hasArticles = articles.length > 0
+  // the targeted drill has nothing to ask when every remembered mistake belongs to a word that is no longer there
+  const stale = hasArticles && conf.active && !articles.some(e => conf.ids.includes(e.id.replace('art-', '')))
+  const [drillAll, setDrillAll] = useState(false)
   return (
     <div className="stack">
       <PageHeader
         back="/practice"
         eyebrow="🔠"
         title={t('trainArticles')}
-        sub={conf.active ? t('articleNoticeTitle') : t('articleNoticeBody')}
+        sub={hasArticles ? (conf.active && !stale ? t('articleNoticeTitle') : t('articleNoticeBody')) : undefined}
       />
-      <QuizPage
-        build={() => articleDrill(10, conf.active ? conf.ids : undefined, level)}
-        backTo="/practice"
-        activity={{ id: 'drill:articles', kind: 'quiz' }}
-      />
+      {hasArticles && (!stale || drillAll) ? (
+        <QuizPage
+          build={() => articleDrill(10, conf.active && !drillAll ? conf.ids : undefined, level)}
+          backTo="/practice"
+          activity={{ id: 'drill:articles', kind: 'quiz' }}
+        />
+      ) : (
+        // nothing to ask: say so, never show a blank page, invented questions or another level's words
+        <Card>
+          <div data-testid="articles-empty" className="stack stack--sm">
+            <p>{t(stale ? 'articlesStale' : 'articlesEmpty')}</p>
+            <div className="row">
+              {stale && <Button onClick={() => setDrillAll(true)}>{t('practiceAllArticles')}</Button>}
+              <Button to="/practice" variant={stale ? 'ghost' : 'primary'}>{t('backToPractice')}</Button>
+            </div>
+          </div>
+        </Card>
+      )}
     </div>
   )
 }

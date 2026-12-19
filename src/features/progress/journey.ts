@@ -130,6 +130,7 @@ export const JOURNEY_TEXT = {
   startBtn: { ru: 'Начать →', ky: 'Баштоо →', de: 'Starten →' } satisfies L10n,
   resumeHint: { ru: 'Продолжайте с того места, где остановились.', ky: 'Токтогон жериңизден улантыңыз.', de: 'Mach genau da weiter, wo du aufgehört hast.' } satisfies L10n,
   startHint: { ru: 'Начните с первого урока.', ky: 'Биринчи сабактан баштаңыз.', de: 'Starte mit der ersten Lektion.' } satisfies L10n,
+  unitOverview: { ru: 'Обзор юнита', ky: 'Бөлүмгө сереп', de: 'Zur Übersicht der Einheit' } satisfies L10n,
   journeyTitle: { ru: 'Мой путь в немецком', ky: 'Менин немис тилиндеги жолум', de: 'Mein Weg im Deutschen' } satisfies L10n,
   completed: { ru: 'Пройден', ky: 'Өтүлдү', de: 'Geschafft' } satisfies L10n,
 }

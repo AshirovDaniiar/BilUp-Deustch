@@ -113,6 +113,7 @@ describe('B1 curriculum v2: 36 units × 9 sections (structure only)', () => {
     expect(grammarOf('B1')).toHaveLength(B1_CONTENT.grammar.length)
     expect(B1_CONTENT.grammar.filter(g => g.unit < 100)).toHaveLength(29) // the 29 legacy lessons, unchanged
     expect(B1_CONTENT.grammar.filter(g => g.unit >= 301)).toHaveLength(Object.keys(B1_V2_LESSON_OF_UNIT).length)
-    for (const u of B1_VISIBLE_UNITS) for (const id of u.grammarIds) expect(B1_LEGACY_UNITS.some(l => l.grammarIds.includes(id))).toBe(false) // never a legacy lesson
+    for (const u of B1_VISIBLE_UNITS)
+      for (const id of u.grammarIds) expect(B1_LEGACY_UNITS.some(l => l.grammarIds.includes(id))).toBe(false) // never a legacy lesson
   })
 })

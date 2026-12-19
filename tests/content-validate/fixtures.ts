@@ -315,7 +315,12 @@ export function emptyA2Bundle(): ContentBundle {
  */
 export function withoutB1Content(b: ContentBundle): ContentBundle {
   const b1 = b.course?.find(c => c.id === 'B1')
-  const ranges = b1 ? [b1.unitIdRange, ...(b1.extraUnitIdRanges ?? [])] : ([[21, 32], [301, 336]] as const)
+  const ranges = b1
+    ? [b1.unitIdRange, ...(b1.extraUnitIdRanges ?? [])]
+    : ([
+        [21, 32],
+        [301, 336],
+      ] as const)
   const outside = (unit: number) => !ranges.some(([first, last]) => unit >= first && unit <= last)
   const b1Concepts = new Set(b.grammar.filter(g => !outside(g.unit)).map(g => g.id))
   const b1Scenarios = new Set(

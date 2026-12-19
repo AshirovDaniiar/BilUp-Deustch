@@ -42,6 +42,8 @@ export const ru = {
   stage_new: 'Новое', stage_learning: 'Учу', stage_familiar: 'Знакомо', stage_strong: 'Крепко', stage_mastered: 'Освоено',
   plural: 'Мн. ч.', meaning: 'Значение', pronunciation: 'Произношение', grammarForms: 'Грамматика', example: 'Пример', related: 'Связанные слова',
   savedWords: 'Сохранённые', allWords: 'Все слова', reviewDue: 'Повторить', trainArticles: 'Тренировка артиклей',
+  articlesEmpty: 'Для этого уровня пока нет упражнений на артикли.', backToPractice: 'Вернуться к практике',
+  articlesStale: 'Слов из ваших прошлых ошибок больше нет в упражнениях.', practiceAllArticles: 'Тренировать все артикли',
   articleNoticeTitle: 'Мы заметили, что вы часто путаете артикли',
   articleNoticeBody: 'Немного целевой практики с der / die / das быстро это исправит.',
   weakAreas: 'Слабые места', wordCardActions: 'Действия',

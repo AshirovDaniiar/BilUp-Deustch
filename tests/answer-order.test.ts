@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { LISTENING } from '../src/data/listening'
-import { READING } from '../src/data/reading'
+import { LEGACY_READING, READING } from '../src/data/reading'
 import { TESTS } from '../src/data/reallife'
 import type { ListeningExercise, ReadingText, TestDef } from '../src/data/types'
 import { attemptOptions } from '../src/features/tests/answerOrder'
@@ -172,7 +172,8 @@ describe('no systematic bias in where the correct answer ends up', () => {
   it('the authored source IS biased (the reason for D-4): the correct option is first in most reading questions and last in almost no listening question', () => {
     const firstShare = (qs: { answer: number }[]) => qs.filter(q => q.answer === 0).length / qs.length
     const lastShare = (qs: { answer: number; options: string[] }[]) => qs.filter(q => q.answer === q.options.length - 1).length / qs.length
-    expect(firstShare(READING.flatMap(r => r.questions))).toBeGreaterThan(0.7)
+    // the biased reading source is the pre-Lesetexte set, kept as LEGACY_READING; the current A1 texts are balanced
+    expect(firstShare(LEGACY_READING.flatMap(r => r.questions))).toBeGreaterThan(0.7)
     expect(lastShare(LISTENING.flatMap(l => l.questions))).toBeLessThan(0.1)
   })
 })

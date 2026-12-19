@@ -49,13 +49,14 @@ describe('unit progress denominators are derived from content (V-06)', () => {
     expect(levelProgress(withCompleted(everything.slice(0, 1)))).toBe(Math.round((1 / total) * 100))
   })
 
-  it('A1 v2 units without vocabulary still count authored content but never become current units', () => {
-    const empty = A1_UNITS.filter(u => u.id >= 100 && u.grammarIds.length === 0 && vocabularyForUnit(u.id).length === 0)
-    expect(empty).toHaveLength(16)
-    for (const u of empty) expect(requiredSections(u.id)).toEqual(['merksaetze', 'reading'])
-    // a grammar-only unit requires its reused lesson and any authored reading or Merksätze, but no vocabulary review
-    for (const u of A1_UNITS.filter(u => u.id >= 100 && u.grammarIds.length > 0 && vocabularyForUnit(u.id).length === 0))
-      expect(requiredSections(u.id)).toEqual(['grammar', 'merksaetze', 'reading'])
+  it('every A1 v2 unit has vocabulary and requires exactly what it has authored', () => {
+    const v2 = A1_UNITS.filter(u => u.id >= 100)
+    expect(v2).toHaveLength(37)
+    for (const u of v2) {
+      expect(vocabularyForUnit(u.id).length, `unit ${u.id}`).toBeGreaterThan(0)
+      const grammar = u.grammarIds.length > 0 ? ['grammar'] : []
+      expect(requiredSections(u.id), `unit ${u.id}`).toEqual(['vocabulary', ...grammar, 'merksaetze', 'reading', 'review'])
+    }
     const authored = A1_UNITS.filter(u => vocabularyForUnit(u.id).length > 0)
     const last = authored[authored.length - 1].id
     expect(currentUnit(withCompleted([])).id).toBe(authored[0].id)
