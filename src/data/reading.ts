@@ -106,7 +106,7 @@ export const LEGACY_READING: ReadingText[] = [
 /** Approved Lesetexte A1 supplied in BilUp_Til_Kurze_Lesetexte_A1-B1.docx. */
 export const A1_LESETEXTE: ReadingText[] = [
   {
-    id: 're01',
+    id: 'a1-re-1-01',
     level: 'A1',
     unit: 1,
     title: "Hallo & Ich",
@@ -121,7 +121,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're02',
+    id: 'a1-re-102-01',
     level: 'A1',
     unit: 102,
     title: "Wer bin ich?",
@@ -136,7 +136,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're03',
+    id: 'a1-re-103-01',
     level: 'A1',
     unit: 103,
     title: "Mein Tagesablauf",
@@ -151,7 +151,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're04',
+    id: 'a1-re-104-01',
     level: 'A1',
     unit: 104,
     title: "Familie und Freunde",
@@ -166,7 +166,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're05',
+    id: 'a1-re-105-01',
     level: 'A1',
     unit: 105,
     title: "Ich stelle mich vor",
@@ -181,7 +181,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're06',
+    id: 'a1-re-106-01',
     level: 'A1',
     unit: 106,
     title: "Mein Leben in Deutschland",
@@ -196,7 +196,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're07',
+    id: 'a1-re-107-01',
     level: 'A1',
     unit: 107,
     title: "Neue Bekanntschaften",
@@ -211,7 +211,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're08',
+    id: 'a1-re-108-01',
     level: 'A1',
     unit: 108,
     title: "Fragen über mich",
@@ -226,7 +226,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're09',
+    id: 'a1-re-109-01',
     level: 'A1',
     unit: 109,
     title: "Was machst du gern?",
@@ -241,7 +241,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're10',
+    id: 'a1-re-110-01',
     level: 'A1',
     unit: 110,
     title: "Dinge und Gegenstände",
@@ -256,7 +256,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're11',
+    id: 'a1-re-111-01',
     level: 'A1',
     unit: 111,
     title: "In meinem Zimmer",
@@ -271,7 +271,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're12',
+    id: 'a1-re-112-01',
     level: 'A1',
     unit: 112,
     title: "Was ist das?",
@@ -286,7 +286,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're13',
+    id: 'a1-re-113-01',
     level: 'A1',
     unit: 113,
     title: "Frühstück und Mahlzeiten",
@@ -301,7 +301,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're14',
+    id: 'a1-re-114-01',
     level: 'A1',
     unit: 114,
     title: "Meine Haustiere und Tiere",
@@ -316,7 +316,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're15',
+    id: 'a1-re-115-01',
     level: 'A1',
     unit: 115,
     title: "Zusammengesetzte Wörter im Alltag",
@@ -331,7 +331,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're16',
+    id: 'a1-re-116-01',
     level: 'A1',
     unit: 116,
     title: "Meine Familie und meine Sachen",
@@ -346,7 +346,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're17',
+    id: 'a1-re-117-01',
     level: 'A1',
     unit: 117,
     title: "Fragen beim Einkaufen",
@@ -361,7 +361,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're18',
+    id: 'a1-re-118-01',
     level: 'A1',
     unit: 118,
     title: "Menschen und Dinge beschreiben",
@@ -376,7 +376,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're19',
+    id: 'a1-re-119-01',
     level: 'A1',
     unit: 119,
     title: "Was mache ich nicht?",
@@ -391,7 +391,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're20',
+    id: 'a1-re-120-01',
     level: 'A1',
     unit: 120,
     title: "Was habe ich nicht?",
@@ -406,7 +406,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're21',
+    id: 'a1-re-121-01',
     level: 'A1',
     unit: 121,
     title: "Wer oder was?",
@@ -421,7 +421,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're22',
+    id: 'a1-re-122-01',
     level: 'A1',
     unit: 122,
     title: "Was kaufe und esse ich?",
@@ -436,7 +436,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're23',
+    id: 'a1-re-123-01',
     level: 'A1',
     unit: 123,
     title: "Meine täglichen Aktivitäten",
@@ -451,7 +451,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're24',
+    id: 'a1-re-124-01',
     level: 'A1',
     unit: 124,
     title: "Wem gehört das?",
@@ -466,7 +466,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're25',
+    id: 'a1-re-125-01',
     level: 'A1',
     unit: 125,
     title: "Geschenke für Freunde",
@@ -481,7 +481,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're26',
+    id: 'a1-re-126-01',
     level: 'A1',
     unit: 126,
     title: "Freunde und Geschenke",
@@ -496,7 +496,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're27',
+    id: 'a1-re-127-01',
     level: 'A1',
     unit: 127,
     title: "Was kann und muss ich?",
@@ -511,7 +511,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're28',
+    id: 'a1-re-128-01',
     level: 'A1',
     unit: 128,
     title: "Meine Wünsche und Möglichkeiten",
@@ -526,7 +526,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're29',
+    id: 'a1-re-129-01',
     level: 'A1',
     unit: 129,
     title: "Mein Morgen und mein Alltag",
@@ -541,7 +541,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're30',
+    id: 'a1-re-130-01',
     level: 'A1',
     unit: 130,
     title: "Im Restaurant und zu Hause",
@@ -556,7 +556,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're31',
+    id: 'a1-re-131-01',
     level: 'A1',
     unit: 131,
     title: "Meine Freizeit und Hobbys",
@@ -571,7 +571,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're32',
+    id: 'a1-re-132-01',
     level: 'A1',
     unit: 132,
     title: "Uhrzeit, Tage und Termine",
@@ -586,7 +586,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're33',
+    id: 'a1-re-133-01',
     level: 'A1',
     unit: 133,
     title: "Wohin gehe ich?",
@@ -601,7 +601,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're34',
+    id: 'a1-re-134-01',
     level: 'A1',
     unit: 134,
     title: "Wo bin ich?",
@@ -616,7 +616,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're35',
+    id: 'a1-re-135-01',
     level: 'A1',
     unit: 135,
     title: "Meine Wohnung und Möbel",
@@ -631,7 +631,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're36',
+    id: 'a1-re-136-01',
     level: 'A1',
     unit: 136,
     title: "Früher und heute",
@@ -646,7 +646,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're37',
+    id: 'a1-re-137-01',
     level: 'A1',
     unit: 137,
     title: "Was habe ich gemacht?",
@@ -661,7 +661,7 @@ export const A1_LESETEXTE: ReadingText[] = [
     source: { kind: 'authored', author: 'BilUp Til' },
   },
   {
-    id: 're38',
+    id: 'a1-re-138-01',
     level: 'A1',
     unit: 138,
     title: "Unterwegs in der Stadt",

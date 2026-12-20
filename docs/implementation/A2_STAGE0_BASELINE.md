@@ -60,3 +60,7 @@ Re-capture only with `npx vite-node scripts/regression/capture-a1.ts`, and recor
 
 ## 6. Next stage
 Stage 1 (course registry, catalog, A2 skeletons) is documented in [A2_STAGE1_CATALOG.md](A2_STAGE1_CATALOG.md).
+
+**Re-capture, Phase 2 P0 (reading identity):** the 38 current A1 reading texts were renamed from `re01`–`re38` to `a1-re-<unit>-01`, because
+`re01`–`re10` had already named other texts. Checked against the previous baselines: after mapping the new ids back to the old ones, selectors
+and behaviour are identical; the only differences are the `READING` value hash and the `src/data/reading.ts` file hash.

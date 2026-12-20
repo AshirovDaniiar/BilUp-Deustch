@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useRef, useState, type R
 import { LISTENING } from '../data/listening'
 import { READING } from '../data/reading'
 import { TESTS } from '../data/reallife'
+import { RETIRED_A1_READING_IDS } from '../data/retired-ids'
 import { WRITING } from '../data/writing'
 import { resolveActiveLevel } from '../data/course'
 import type { AIMessage, DailyResult, Lang, Mistake, SkillName, UserProgress } from '../data/types'
@@ -44,9 +45,9 @@ import { dayKey } from '../utils/date'
 export const defaultState = defaultProgress
 
 /** Content ids the legacy migrator needs to map old completion keys onto credit keys. */
-const LEGACY_IDS: LegacyIds = {
+export const LEGACY_IDS: LegacyIds = {
   writing: new Set(WRITING.map(w => w.id)),
-  quizLike: new Set([...READING.map(r => r.id), ...LISTENING.map(l => l.id)]),
+  quizLike: new Set([...RETIRED_A1_READING_IDS, ...READING.map(r => r.id), ...LISTENING.map(l => l.id)]),
   testByUnit: Object.fromEntries(TESTS.filter(t => t.unit !== undefined).map(t => [t.unit as number, t.id])),
 }
 

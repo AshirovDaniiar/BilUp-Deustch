@@ -1,0 +1,1222 @@
+{
+  "A1": {
+    "tests": {
+      "placement": [
+        {"n":29,"sha":"5d5e0c0113c6b9f3"},
+        {"n":19,"sha":"eed6db78f908f08a"},
+        {"n":19,"sha":"0dbb52479be21846"}
+      ],
+      "level-a1": [
+        {"n":67,"sha":"1082c34ec2b5b8c0"},
+        {"n":1151,"sha":"526c987a20709256"},
+        {"n":629,"sha":"212b7dc7c898190b"}
+      ],
+      "grammar": [
+        {"n":67,"sha":"1082c34ec2b5b8c0"}
+      ],
+      "vocabulary": [
+        {"n":1151,"sha":"526c987a20709256"},
+        {"n":629,"sha":"212b7dc7c898190b"}
+      ],
+      "listening": [
+        {"n":21,"sha":"fc2b0eaf0d1d4319"}
+      ],
+      "unit-1": [
+        {"n":23,"sha":"253682a485a337f4"},
+        {"n":3,"sha":"fcbce30f5354bdf2"},
+        {"n":8,"sha":"97c613b22bb3f4ad"}
+      ],
+      "unit-2": [
+        {"n":23,"sha":"06f9208d1368a2f2"},
+        {"n":17,"sha":"f2f628730132d0e1"},
+        {"n":7,"sha":"627f246474b5dfcc"}
+      ],
+      "unit-3": [
+        {"n":22,"sha":"ad0d9849af1461a4"},
+        {"n":5,"sha":"0d9cb03e97cb910f"},
+        {"n":7,"sha":"9e0608ba5d4adcf8"}
+      ],
+      "unit-4": [
+        {"n":23,"sha":"51d44ea54a3630e7"},
+        {"n":16,"sha":"d1e80d42b22740b8"},
+        {"n":7,"sha":"b3661c14b02d89f8"}
+      ],
+      "unit-5": [
+        {"n":23,"sha":"b5c34710de27bb2d"},
+        {"n":19,"sha":"f07e812e88b9cf4e"},
+        {"n":6,"sha":"53c6e8454da80f1d"}
+      ],
+      "unit-6": [
+        {"n":22,"sha":"a7a03bbf3fcc6a98"},
+        {"n":18,"sha":"ecf692f7a36a7624"},
+        {"n":6,"sha":"312ad4f2aa55c426"}
+      ],
+      "unit-7": [
+        {"n":22,"sha":"4a73068da95804ed"},
+        {"n":15,"sha":"f60b4f214f4c7bf8"},
+        {"n":7,"sha":"c1c31e6ed9a54b19"}
+      ],
+      "unit-8": [
+        {"n":22,"sha":"fffb4414ee76e9d5"},
+        {"n":13,"sha":"28f5930fb028da89"},
+        {"n":7,"sha":"63bad0b7cd1da717"}
+      ],
+      "unit-9": [
+        {"n":23,"sha":"6bc96b1074e163ba"},
+        {"n":14,"sha":"429332a4df23bb15"},
+        {"n":6,"sha":"feae4349a28e61fe"}
+      ],
+      "unit-10": [
+        {"n":23,"sha":"78cb9ff2e26b3b5b"},
+        {"n":15,"sha":"0ee9b1d4d968c4da"},
+        {"n":6,"sha":"610beb32ff47e41f"}
+      ]
+    },
+    "unitReview": {
+      "1": [
+        {"n":23,"sha":"253682a485a337f4"},
+        {"n":3,"sha":"fcbce30f5354bdf2"},
+        {"n":8,"sha":"97c613b22bb3f4ad"}
+      ],
+      "102": [
+        {"n":25,"sha":"dcc99edc43f4caae"},
+        {"n":13,"sha":"a1de7f539a1e2946"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "103": [
+        {"n":25,"sha":"2bfbb97ee771e455"},
+        {"n":4,"sha":"231ed4f7406f4936"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "104": [
+        {"n":25,"sha":"12f3fc0be531fd85"},
+        {"n":18,"sha":"907741f2b2a52d08"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "105": [
+        {"n":25,"sha":"8b5c9dc97399e310"},
+        {"n":17,"sha":"4982b621548b3d9a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "106": [
+        {"n":25,"sha":"0ca7d2e91ab031b9"},
+        {"n":17,"sha":"3f739a7c81d477a7"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "107": [
+        {"n":25,"sha":"9062c1e80ba9284b"},
+        {"n":8,"sha":"2f3d0c82178ecc14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "108": [
+        {"n":25,"sha":"204af162266fc048"},
+        {"n":9,"sha":"f96de867930da96c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "109": [
+        {"n":25,"sha":"4b4b15816fbd42e4"},
+        {"n":8,"sha":"03b5b329260a8543"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "110": [
+        {"n":25,"sha":"7a43816c034c3132"},
+        {"n":23,"sha":"19e748a71a77a53d"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "111": [
+        {"n":25,"sha":"af86675e8e8891a2"},
+        {"n":23,"sha":"3a53e677acc55c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "112": [
+        {"n":25,"sha":"16c435a6dd6dea30"},
+        {"n":25,"sha":"ba27c30792c19e11"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "113": [
+        {"n":25,"sha":"2246e466b28f266f"},
+        {"n":20,"sha":"98d266301996c32f"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "114": [
+        {"n":25,"sha":"95e4646b4f9a9181"},
+        {"n":22,"sha":"aee07a6fff0703b4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "115": [
+        {"n":25,"sha":"d49a317efc1b50d4"},
+        {"n":24,"sha":"d5852f7a75f1be9c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "116": [
+        {"n":25,"sha":"cc3eeaacba698ce2"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "117": [
+        {"n":25,"sha":"6ea195c9516b641c"},
+        {"n":15,"sha":"cfdd89474a91c76b"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "118": [
+        {"n":25,"sha":"6e374d2473d0a936"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "119": [
+        {"n":25,"sha":"870f90944211a88e"},
+        {"n":5,"sha":"7c372b55d71d2309"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "120": [
+        {"n":25,"sha":"e7441ea1006b220d"},
+        {"n":20,"sha":"805039596ccedfc5"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "121": [
+        {"n":25,"sha":"e82977ebbc9df402"},
+        {"n":24,"sha":"8b83292b526ef0d3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "122": [
+        {"n":25,"sha":"a2ca97553fa8e9c2"},
+        {"n":20,"sha":"e47fbc7ee9039d22"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "123": [
+        {"n":25,"sha":"81b5e05132dd66e0"},
+        {"n":11,"sha":"bf81481a20a1c65e"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "124": [
+        {"n":25,"sha":"ef95f2edc994c727"},
+        {"n":10,"sha":"dd21327dfa0db226"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "125": [
+        {"n":25,"sha":"9133936b48f35bc3"},
+        {"n":12,"sha":"eb26d3d25c29c981"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "126": [
+        {"n":25,"sha":"497df732cb94fde9"},
+        {"n":10,"sha":"8b4bdd5fe8dca6ee"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "127": [
+        {"n":25,"sha":"43c1b9cdab0d247f"},
+        {"n":10,"sha":"419c6443045b7a4a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "128": [
+        {"n":25,"sha":"ad41cc4bfc7df216"},
+        {"n":13,"sha":"a6e76a6ef86e9b34"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "129": [
+        {"n":25,"sha":"8cd7557013839a79"},
+        {"n":5,"sha":"3992c3774ee82793"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "130": [
+        {"n":25,"sha":"32a357fddaf53db2"},
+        {"n":12,"sha":"f180416749df8057"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "131": [
+        {"n":25,"sha":"268464cab59d43d1"},
+        {"n":15,"sha":"60bc9e3d9c4b8beb"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "132": [
+        {"n":25,"sha":"e654eb7d2d2c0bdd"},
+        {"n":20,"sha":"ea6eca17858b237c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "133": [
+        {"n":25,"sha":"452fd24c7d4bdea0"},
+        {"n":9,"sha":"97e775a1808f7fa4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "134": [
+        {"n":25,"sha":"9be2b14864de3f19"},
+        {"n":10,"sha":"a45e5833f0f1c0a9"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "135": [
+        {"n":25,"sha":"dd96dd2d3f0c8685"},
+        {"n":12,"sha":"165148a1eb35cf08"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "136": [
+        {"n":25,"sha":"bb59e57533a0fd6b"},
+        {"n":15,"sha":"2e4c847e97e51454"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "137": [
+        {"n":25,"sha":"46adaf2d9bd0e873"},
+        {"n":2,"sha":"37aa8aa51aab2fdf"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "138": [
+        {"n":25,"sha":"47ea2beb88f88d79"},
+        {"n":13,"sha":"4b172303f171cd46"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ]
+    },
+    "concepts": {
+      "articles": [
+        {"n":1,"sha":"b407cfb59d676576"},
+        {"n":66,"sha":"9d2382d3f7c12c5d"}
+      ],
+      "sein-haben": [
+        {"n":4,"sha":"4f5fa59f179aaa23"},
+        {"n":63,"sha":"9e8a2e161b6f25bf"}
+      ],
+      "questions": [
+        {"n":4,"sha":"3988313cdf33b09e"},
+        {"n":63,"sha":"a234bfd96736a0b0"}
+      ],
+      "nominativ": [
+        {"n":1,"sha":"795b6c6e696eca9e"},
+        {"n":66,"sha":"b84b334e28fcc66d"}
+      ],
+      "plural": [
+        {"n":3,"sha":"7a48298a6ea7b66c"},
+        {"n":64,"sha":"c2245f84a12234a1"}
+      ],
+      "possessive": [
+        {"n":2,"sha":"acb2136aae99d09d"},
+        {"n":65,"sha":"160a311345647b13"}
+      ],
+      "regular-verbs": [
+        {"n":3,"sha":"409f21a1e1570661"},
+        {"n":64,"sha":"b5b7e84a4a98507c"}
+      ],
+      "verb-position": [
+        {"n":5,"sha":"d2402d72f65b707b"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "separable": [
+        {"n":4,"sha":"c480720b196d1c18"},
+        {"n":63,"sha":"018a0c90cf7d0d1b"}
+      ],
+      "akkusativ": [
+        {"n":2,"sha":"16cc66bfc49a346c"},
+        {"n":65,"sha":"75ea9ead1d7b5ec0"}
+      ],
+      "negation": [
+        {"n":3,"sha":"8fb99da6b44993d7"},
+        {"n":64,"sha":"54b44fafa972337e"}
+      ],
+      "modal": [
+        {"n":2,"sha":"681a031d92585183"},
+        {"n":65,"sha":"fb8a0f97d83dbe13"}
+      ],
+      "wechsel": [
+        {"n":5,"sha":"ab18ac2326c714c3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "conjunctions": [
+        {"n":5,"sha":"e630b90ccde450b8"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "dativ": [
+        {"n":2,"sha":"d4d10abf51d5f2ac"},
+        {"n":65,"sha":"b8f613700f4c0dca"}
+      ],
+      "dativ-prep": [
+        {"n":6,"sha":"8954892ac6b141a3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "time-order": [
+        {"n":3,"sha":"29b1d3b7b0217b30"},
+        {"n":64,"sha":"a2c785f1d8b1a80a"}
+      ],
+      "perfekt": [
+        {"n":5,"sha":"16d9da5062b948b9"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "akk-prep": [
+        {"n":4,"sha":"5e0cdbe77b2ac822"},
+        {"n":63,"sha":"cb3aa50bc8b502fd"}
+      ],
+      "genitiv": [
+        {"n":3,"sha":"007bad58ff7202a0"},
+        {"n":64,"sha":"2817f09ce3e9b3a8"}
+      ]
+    },
+    "articleDrill": [
+      {"n":629,"sha":"212b7dc7c898190b"}
+    ],
+    "daily": [
+      {"n":1151,"sha":"526c987a20709256"},
+      {"n":67,"sha":"1082c34ec2b5b8c0"},
+      {"n":21,"sha":"fc2b0eaf0d1d4319"}
+    ]
+  },
+  "A2": {
+    "tests": {
+      "unit-11": [
+        {"n":15,"sha":"36baa61fb3177b2f"}
+      ],
+      "unit-12": [
+        {"n":15,"sha":"77d5d90faeab0ac1"}
+      ],
+      "unit-13": [
+        {"n":15,"sha":"f147b73d44ed01ea"}
+      ],
+      "unit-14": [
+        {"n":15,"sha":"2dc0a96e07a51c34"}
+      ],
+      "unit-15": [
+        {"n":15,"sha":"f448a80c25bf5954"}
+      ],
+      "unit-16": [
+        {"n":15,"sha":"9280bb5a482b3f99"}
+      ],
+      "unit-17": [
+        {"n":15,"sha":"a764bcf5c3b08a21"}
+      ],
+      "unit-18": [
+        {"n":15,"sha":"1e0738c7d9cfe88a"}
+      ],
+      "unit-19": [
+        {"n":15,"sha":"59d73dc61a4c8055"}
+      ],
+      "unit-20": [
+        {"n":15,"sha":"04a14174ca799337"}
+      ]
+    },
+    "unitReview": {
+      "201": [
+        {"n":25,"sha":"d3782f13acc54839"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "202": [
+        {"n":25,"sha":"a78b85c2db2841fe"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "203": [
+        {"n":25,"sha":"11e5ed0df25f0671"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "204": [
+        {"n":25,"sha":"6aeea81b8a8918b8"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "205": [
+        {"n":25,"sha":"8494e0b17ea0400a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "206": [
+        {"n":25,"sha":"01c54ba8d3882d87"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "207": [
+        {"n":25,"sha":"547e2bd5e2c62b67"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "208": [
+        {"n":25,"sha":"9a80e13acb2ee5a8"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "209": [
+        {"n":25,"sha":"c4ea1cfcdefff80a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "210": [
+        {"n":23,"sha":"7ddfd79d61167fc4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "211": [
+        {"n":25,"sha":"311dca9c53ad0d59"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "212": [
+        {"n":25,"sha":"8d83de6af65efd22"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "213": [
+        {"n":25,"sha":"299c580022afe321"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "214": [
+        {"n":25,"sha":"5785f3349105e5ec"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "215": [
+        {"n":25,"sha":"752a9118cf1c590f"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "216": [
+        {"n":25,"sha":"26f813b3f2bfd25c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "217": [
+        {"n":25,"sha":"111bf1a403e775f8"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "218": [
+        {"n":25,"sha":"d27421378df7999c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "219": [
+        {"n":25,"sha":"d761df6c606bc78b"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "220": [
+        {"n":25,"sha":"d18fcc05ed82bc03"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "221": [
+        {"n":25,"sha":"cae8943fb8690052"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "222": [
+        {"n":25,"sha":"e1329b312e752dca"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "223": [
+        {"n":25,"sha":"66ab8e2023c56f48"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "224": [
+        {"n":25,"sha":"0244149a4501a48e"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "225": [
+        {"n":25,"sha":"e3a917fa0d00ec0b"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "226": [
+        {"n":25,"sha":"9067f5217fe3e0cd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "227": [
+        {"n":25,"sha":"63d84a80434794e2"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "228": [
+        {"n":25,"sha":"9a92a981f83da2fd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "229": [
+        {"n":25,"sha":"dd51e293b8a8e79c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "230": [
+        {"n":26,"sha":"01553a0d6a3f2bf4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "231": [
+        {"n":25,"sha":"f03fd85c2b8ddea3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "232": [
+        {"n":25,"sha":"23a5a0c17d0beb72"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "233": [
+        {"n":25,"sha":"6e502dd9b7956fcd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "234": [
+        {"n":25,"sha":"7bb8e855a34f803b"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "235": [
+        {"n":25,"sha":"15e6395b55f066fb"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "236": [
+        {"n":25,"sha":"7a582fc64bff6822"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "237": [
+        {"n":25,"sha":"770444c0c56127dd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "238": [
+        {"n":25,"sha":"29ef1ba13c96bcda"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "239": [
+        {"n":24,"sha":"6378b207e03a58e1"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "240": [
+        {"n":25,"sha":"15f109aca952074f"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "241": [
+        {"n":25,"sha":"18b6d09557da6e5a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "242": [
+        {"n":25,"sha":"28bf4fbb970a2832"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "243": [
+        {"n":25,"sha":"3660700991ceb3ba"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ]
+    },
+    "concepts": {
+      "a2-perfekt-erfahrungen": [
+        {"n":3,"sha":"f0fb37c8602060ef"},
+        {"n":77,"sha":"b06f9f62200dcc20"}
+      ],
+      "a2-praeteritum-sein-haben-modal": [
+        {"n":2,"sha":"f01cc2760f1f2016"},
+        {"n":78,"sha":"a0ba8f158832359a"}
+      ],
+      "a2-ereignisse-verbinden": [
+        {"n":3,"sha":"cba1e1fddf676209"},
+        {"n":77,"sha":"905c94dec40b0a43"}
+      ],
+      "a2-personalpronomen-dativverben": [
+        {"n":5,"sha":"76716fb55b596591"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "a2-reflexive-verben": [
+        {"n":3,"sha":"be03ac6a8a425977"},
+        {"n":77,"sha":"516598baa6bbadd0"}
+      ],
+      "a2-adjektivendungen-indefinit": [
+        {"n":3,"sha":"efc9a0e82f2e3a49"},
+        {"n":77,"sha":"3cb1298d20759197"}
+      ],
+      "a2-komparativ-superlativ": [
+        {"n":3,"sha":"95ca5a9afcd098d8"},
+        {"n":77,"sha":"055053f1ed1fa089"}
+      ],
+      "a2-positionsverben": [
+        {"n":2,"sha":"28429f612a9b6d1e"},
+        {"n":78,"sha":"d0a170783d17fcd1"}
+      ],
+      "a2-imperativ": [
+        {"n":3,"sha":"e4c59176e6f8f3c9"},
+        {"n":77,"sha":"5121382fa4f4e4fd"}
+      ],
+      "a2-sollen-duerfen": [
+        {"n":2,"sha":"318b52d83ce3f7a1"},
+        {"n":78,"sha":"c9d0007deeff696a"}
+      ],
+      "a2-wenn-saetze": [
+        {"n":3,"sha":"74197c6007f6fc2b"},
+        {"n":77,"sha":"09250776343092eb"}
+      ],
+      "a2-adjektivendungen-definit": [
+        {"n":3,"sha":"e57973d39001bd92"},
+        {"n":77,"sha":"077a540cdc1f0e67"}
+      ],
+      "a2-mengen-indefinitpronomen": [
+        {"n":3,"sha":"c35e517bcff7429f"},
+        {"n":77,"sha":"8edabc04168a6970"}
+      ],
+      "a2-hoefliche-bitten": [
+        {"n":2,"sha":"b3bf661023036ba9"},
+        {"n":78,"sha":"a85236c9b43cf61c"}
+      ],
+      "a2-gern-lieber-am-liebsten": [
+        {"n":3,"sha":"7f5e386798d94bf7"},
+        {"n":77,"sha":"eca7f2ffdfeb4386"}
+      ],
+      "a2-verben-mit-praepositionen": [
+        {"n":3,"sha":"a29ce4cb5dfe0d72"},
+        {"n":77,"sha":"13fa096388513346"}
+      ],
+      "a2-ordinalzahlen-datum": [
+        {"n":2,"sha":"c29b1fe956ed31a0"},
+        {"n":78,"sha":"cf2fabdcd1859274"}
+      ],
+      "a2-deshalb-darum": [
+        {"n":4,"sha":"079c868860d90b4f"},
+        {"n":76,"sha":"d6597e4d259a8a58"}
+      ],
+      "a2-wenn-als": [
+        {"n":4,"sha":"b48cda0c77b06267"},
+        {"n":76,"sha":"e8eed5517e709243"}
+      ],
+      "a2-praepositionen-reiseziele": [
+        {"n":4,"sha":"2bc66a8ce06269b7"},
+        {"n":76,"sha":"638f65ee174e2960"}
+      ],
+      "a2-zukunft-praesens-werden": [
+        {"n":4,"sha":"6179e90dbaddd25d"},
+        {"n":76,"sha":"df840b5883c618a0"}
+      ],
+      "a2-man-regeln-verbote": [
+        {"n":2,"sha":"b799f24851f62617"},
+        {"n":78,"sha":"b13757f671fa269f"}
+      ],
+      "a2-indirekte-fragen": [
+        {"n":3,"sha":"c84d7eec27ece288"},
+        {"n":77,"sha":"813321af97fa30ef"}
+      ],
+      "a2-wegbeschreibung-praepositionen": [
+        {"n":3,"sha":"b9a3190d8ca9d1ca"},
+        {"n":77,"sha":"34ce5e5e31751b87"}
+      ],
+      "a2-vorschlaege-verabredungen": [
+        {"n":3,"sha":"28f0ee5a8184685d"},
+        {"n":77,"sha":"c3e35456d219e4ea"}
+      ],
+      "a2-absichten-plaene": [
+        {"n":3,"sha":"ca7ab796e443e888"},
+        {"n":77,"sha":"7a87ad24b2156d23"}
+      ],
+      "a2-satzverbindungen-integration": [
+        {"n":2,"sha":"f63d249235f38222"},
+        {"n":78,"sha":"3b61c6f06fa9a4dc"}
+      ]
+    },
+    "articleDrill": [
+      {"n":0,"sha":"e3b0c44298fc1c14"}
+    ],
+    "daily": [
+      {"n":1450,"sha":"5f98ab65fb27a93e"},
+      {"n":80,"sha":"da4fed49db3d74d5"},
+      {"n":20,"sha":"3730b667aee68bbb"}
+    ]
+  },
+  "B1": {
+    "tests": {
+      "unit-21": [
+        {"n":15,"sha":"4895b62dcabe5cf3"}
+      ],
+      "unit-22": [
+        {"n":15,"sha":"4c6077409106591e"}
+      ],
+      "unit-23": [
+        {"n":15,"sha":"7932c19057733bfe"}
+      ],
+      "unit-24": [
+        {"n":15,"sha":"a34ccb4ab922d805"}
+      ],
+      "unit-25": [
+        {"n":15,"sha":"072bcc854f0444b7"}
+      ],
+      "unit-26": [
+        {"n":15,"sha":"a6e1ee46d0a0bdc6"}
+      ],
+      "unit-27": [
+        {"n":15,"sha":"c169aed389502727"}
+      ],
+      "unit-28": [
+        {"n":15,"sha":"abe491bbf327d60e"}
+      ],
+      "unit-29": [
+        {"n":15,"sha":"331a8160edcda306"}
+      ],
+      "unit-30": [
+        {"n":15,"sha":"f93fd6ade3148043"}
+      ],
+      "unit-31": [
+        {"n":15,"sha":"496244df92db0c5d"}
+      ],
+      "unit-32": [
+        {"n":15,"sha":"f75132ed86de8be9"}
+      ],
+      "level-b1": [
+        {"n":60,"sha":"b35a58ae434fb8e0"}
+      ]
+    },
+    "unitReview": {
+      "301": [
+        {"n":25,"sha":"c912ba869fcfdaa5"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"e93c41433abe52f6"}
+      ],
+      "302": [
+        {"n":25,"sha":"75d15debec6de0c3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"b25d6ae17f766ca4"}
+      ],
+      "303": [
+        {"n":25,"sha":"1220da710c2d2875"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"0574b0f4f8d7b7f4"}
+      ],
+      "304": [
+        {"n":25,"sha":"c82e9af5c7e939a7"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"34e1ad366a56e121"}
+      ],
+      "305": [
+        {"n":25,"sha":"142fa4f49105772c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"7c30c92364719a63"}
+      ],
+      "306": [
+        {"n":25,"sha":"de0dadacf5dda9fe"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"8761500ebf480be4"}
+      ],
+      "307": [
+        {"n":25,"sha":"1b4c5b85eb9da8dd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"38b0f2ffeb9e93dc"}
+      ],
+      "308": [
+        {"n":25,"sha":"f85329220bfc9613"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"38a99ee3a0fc4807"}
+      ],
+      "309": [
+        {"n":25,"sha":"56dbbaec92106d7a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"9fb6fc4d573bf4dd"}
+      ],
+      "310": [
+        {"n":25,"sha":"17e1acce57416edb"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"5c1492cac61324a5"}
+      ],
+      "311": [
+        {"n":25,"sha":"8dc690daf90974ee"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"8b8eb20134def1aa"}
+      ],
+      "312": [
+        {"n":25,"sha":"6e8e8e782248da71"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"6e1636e8f0d34ef0"}
+      ],
+      "313": [
+        {"n":25,"sha":"fa97b0f8c0c27a77"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"90c0b8f7237750c4"}
+      ],
+      "314": [
+        {"n":25,"sha":"16406e5a548fdbdd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"7afc40f8af6a064c"}
+      ],
+      "315": [
+        {"n":25,"sha":"6ad1816270c03baf"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"271a11f3ee3168b2"}
+      ],
+      "316": [
+        {"n":25,"sha":"b2672a3f65870844"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"53c6c651b690b0a6"}
+      ],
+      "317": [
+        {"n":25,"sha":"5e519915a627f5f6"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"f16b7ef8909a557a"}
+      ],
+      "318": [
+        {"n":25,"sha":"5f777202d5650e02"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"e4a3ebe72fc5d4dc"}
+      ],
+      "319": [
+        {"n":25,"sha":"34ff0b8c3024616d"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"cf39bc05c30e0ad2"}
+      ],
+      "320": [
+        {"n":25,"sha":"2ab444bd2d3f765b"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"eb0b0cf3bca80062"}
+      ],
+      "321": [
+        {"n":25,"sha":"63685a67b31d2469"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"30073f1872adab15"}
+      ],
+      "322": [
+        {"n":25,"sha":"56ef920d24ee204e"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"74271544815818b3"}
+      ],
+      "323": [
+        {"n":25,"sha":"c888338f63e354b9"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"e46c2ac961e93dec"}
+      ],
+      "324": [
+        {"n":25,"sha":"c254f76e9492a9f4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"ff291bd4e2f1443f"}
+      ],
+      "325": [
+        {"n":25,"sha":"bf399be0765722b2"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"2028b1b093d1a701"}
+      ],
+      "326": [
+        {"n":25,"sha":"a8d4ed9fc31dbf02"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"7b637ec783d9b606"}
+      ],
+      "327": [
+        {"n":25,"sha":"bba6440122832859"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"8f8d52e129edf87f"}
+      ],
+      "328": [
+        {"n":25,"sha":"81a0ed6631a71e47"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"d5a837f759fc3808"}
+      ],
+      "329": [
+        {"n":25,"sha":"ed4b19ecf090be16"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"b591b3d2357d83ad"}
+      ],
+      "330": [
+        {"n":25,"sha":"91a192af11bb1e33"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"8ac6372b0f0b2ce3"}
+      ],
+      "331": [
+        {"n":25,"sha":"f9153234a850e1cf"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"4d70e60eda0da687"}
+      ],
+      "332": [
+        {"n":25,"sha":"0527d55e6a7e5998"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"aa8e4a5f8c7ae971"}
+      ],
+      "333": [
+        {"n":25,"sha":"e774a4bd9e7edcab"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"eccb16f70c38e6cd"}
+      ],
+      "334": [
+        {"n":25,"sha":"c1d092f67db91f37"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"99a74db3be2e20cb"}
+      ],
+      "335": [
+        {"n":25,"sha":"b33bad7089ead647"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"b19ea8d6a7d2a77c"}
+      ],
+      "336": [
+        {"n":25,"sha":"92789ea9260f2530"},
+        {"n":0,"sha":"e3b0c44298fc1c14"},
+        {"n":8,"sha":"af3bbac179a22e33"}
+      ]
+    },
+    "concepts": {
+      "b1-praeteritum-erzaehlen": [
+        {"n":4,"sha":"da7492cfa7951932"},
+        {"n":404,"sha":"549407ccdba84f11"}
+      ],
+      "b1-temporale-konnektoren": [
+        {"n":4,"sha":"cf78c4a7745a9087"},
+        {"n":404,"sha":"9c7afef9e6c5cd03"}
+      ],
+      "b1-konzessive-saetze": [
+        {"n":4,"sha":"d486f936df73f7df"},
+        {"n":404,"sha":"526ed53d921f6f06"}
+      ],
+      "b1-doppelkonnektoren": [
+        {"n":3,"sha":"e6a86471334864be"},
+        {"n":405,"sha":"d4091a315c2ee626"}
+      ],
+      "b1-adjektive-dativ-genitiv": [
+        {"n":1,"sha":"f4345a83a3d9e0f6"},
+        {"n":407,"sha":"33403eb6b3ac69cf"}
+      ],
+      "b1-relativsaetze-nom-akk": [
+        {"n":4,"sha":"7a9cff1e87e8d47a"},
+        {"n":404,"sha":"bae9926a5e908b6f"}
+      ],
+      "b1-infinitiv-mit-zu": [
+        {"n":4,"sha":"6a080964a7d057e2"},
+        {"n":404,"sha":"7d2271fa69e6f8ef"}
+      ],
+      "b1-passiv-praesens": [
+        {"n":4,"sha":"56ee9be90dcdb232"},
+        {"n":404,"sha":"500e03645bc98fc0"}
+      ],
+      "b1-adjektive-ohne-artikel": [
+        {"n":4,"sha":"2ff1d4a72af17b7b"},
+        {"n":404,"sha":"297c710f10b52e0e"}
+      ],
+      "b1-konjunktiv2-ratschlaege": [
+        {"n":4,"sha":"9749e4ef02976f87"},
+        {"n":404,"sha":"4eafa7deff14d24e"}
+      ],
+      "b1-reflexive-dativ": [
+        {"n":4,"sha":"6cc626626ccac299"},
+        {"n":404,"sha":"8ab110e39fda1821"}
+      ],
+      "b1-passiv-praeteritum-modal": [
+        {"n":3,"sha":"3e5d258a7250dba6"},
+        {"n":405,"sha":"5cdb4468c9e06b20"}
+      ],
+      "b1-lassen": [
+        {"n":2,"sha":"6ce87461285d3365"},
+        {"n":406,"sha":"decd4aec571290b2"}
+      ],
+      "b1-wiedergeben-indikativ": [
+        {"n":3,"sha":"14f58fb3e4835ed0"},
+        {"n":405,"sha":"9b278a30768b0caa"}
+      ],
+      "b1-konjunktiv2-wuensche-irreal": [
+        {"n":4,"sha":"4c9d5ca591c0414c"},
+        {"n":404,"sha":"6781c43f45cd0ab8"}
+      ],
+      "b1-genitiv-praepositionen": [
+        {"n":4,"sha":"53004e785ead2a48"},
+        {"n":404,"sha":"8ea08e5ffee71e7f"}
+      ],
+      "b1-futur1-vermutungen": [
+        {"n":3,"sha":"099ec58600f43367"},
+        {"n":405,"sha":"3dd5dc1593342e6a"}
+      ],
+      "b1-falls-sobald-solange": [
+        {"n":2,"sha":"8f3b67b425f22f5c"},
+        {"n":406,"sha":"23bf306f3486df84"}
+      ],
+      "b1-verben-praepositionen": [
+        {"n":3,"sha":"41830e2b7ed16337"},
+        {"n":405,"sha":"941791d5e08818d0"}
+      ],
+      "b1-relativsaetze-dativ-praeposition": [
+        {"n":4,"sha":"c462796b95c076c1"},
+        {"n":404,"sha":"bdd1e21829696516"}
+      ],
+      "b1-genitivattribute": [
+        {"n":1,"sha":"b664d2504fec087d"},
+        {"n":407,"sha":"2a776ddf55af22bb"}
+      ],
+      "b1-plusquamperfekt-nachdem": [
+        {"n":3,"sha":"b47159fca5afd7d0"},
+        {"n":405,"sha":"52e80840bf88c6f2"}
+      ],
+      "b1-nomen-verb-verbindungen": [
+        {"n":3,"sha":"d721bc9955289647"},
+        {"n":405,"sha":"9977f2446baefe24"}
+      ],
+      "b1-konsekutiv-final": [
+        {"n":3,"sha":"77f87aae312d5ff2"},
+        {"n":405,"sha":"6a95002d003c809c"}
+      ],
+      "b1-textkohaesion": [
+        {"n":2,"sha":"10e70e0e12fc4100"},
+        {"n":406,"sha":"b08ace399576aaab"}
+      ],
+      "b1-formelle-sprache": [
+        {"n":4,"sha":"62ebc41613488213"},
+        {"n":404,"sha":"c53ea9b82eb96a17"}
+      ],
+      "b1-aktiv-passiv-zustandspassiv": [
+        {"n":4,"sha":"23c022dd5cd2edbb"},
+        {"n":404,"sha":"96f696a870e69ef4"}
+      ],
+      "b1-nebensaetze-integration": [
+        {"n":4,"sha":"3e5a735a0585f49c"},
+        {"n":404,"sha":"f4862f804aacfa63"}
+      ],
+      "b1-satzbau-mittelfeld": [
+        {"n":4,"sha":"5d280e59faf46132"},
+        {"n":404,"sha":"8182fd34b6b8d9dd"}
+      ],
+      "b1-praeteritum-regelmaessig-unregelmaessig": [
+        {"n":8,"sha":"e93c41433abe52f6"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-plusquamperfekt": [
+        {"n":8,"sha":"b25d6ae17f766ca4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-zeitformen-im-vergleich": [
+        {"n":8,"sha":"0574b0f4f8d7b7f4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-futur-1-vermutungen-prognosen": [
+        {"n":8,"sha":"34e1ad366a56e121"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-verben-mit-praepositionen-vertiefung": [
+        {"n":8,"sha":"7c30c92364719a63"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-funktionsverbgefuege-grundlagen": [
+        {"n":8,"sha":"8761500ebf480be4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-temporalsaetze-bevor-nachdem": [
+        {"n":8,"sha":"38b0f2ffeb9e93dc"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-nebensaetze-mit-obwohl": [
+        {"n":8,"sha":"38a99ee3a0fc4807"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-nebensaetze-mit-waehrend": [
+        {"n":8,"sha":"9fb6fc4d573bf4dd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-nebensaetze-mit-seitdem-und-bis": [
+        {"n":8,"sha":"5c1492cac61324a5"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-infinitivkonstruktionen-mit-zu": [
+        {"n":8,"sha":"8b8eb20134def1aa"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-um-zu-und-damit": [
+        {"n":8,"sha":"6e1636e8f0d34ef0"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-zweiteilige-konnektoren": [
+        {"n":8,"sha":"90c0b8f7237750c4"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-erweiterte-satzverbindungen": [
+        {"n":8,"sha":"7afc40f8af6a064c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-relativsaetze-im-dativ": [
+        {"n":8,"sha":"271a11f3ee3168b2"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-relativsaetze-mit-praepositionen": [
+        {"n":8,"sha":"53c6c651b690b0a6"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-relativsaetze-mit-was-und-wo": [
+        {"n":8,"sha":"f16b7ef8909a557a"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-passiv-praesens-grundlagen": [
+        {"n":8,"sha":"e4a3ebe72fc5d4dc"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-passiv-praeteritum": [
+        {"n":8,"sha":"cf39bc05c30e0ad2"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-zustandspassiv": [
+        {"n":8,"sha":"eb0b0cf3bca80062"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-konjunktiv-2-wuensche-irreale-situationen": [
+        {"n":8,"sha":"30073f1872adab15"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-konjunktiv-2-ratschlaege-bedingungen": [
+        {"n":8,"sha":"74271544815818b3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-indirekte-rede-grundlagen": [
+        {"n":8,"sha":"e46c2ac961e93dec"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-konjunktiv-1-einfuehrung": [
+        {"n":8,"sha":"ff291bd4e2f1443f"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-genitiv-und-genitivpraepositionen": [
+        {"n":8,"sha":"2028b1b093d1a701"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-adjektivdeklination-vertiefung": [
+        {"n":8,"sha":"7b637ec783d9b606"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-n-deklination-vertiefung": [
+        {"n":8,"sha":"8f8d52e129edf87f"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-partizip-1-und-2-als-adjektive": [
+        {"n":8,"sha":"d5a837f759fc3808"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-wortstellung-im-mittelfeld": [
+        {"n":8,"sha":"b591b3d2357d83ad"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-nominalisierung-grundlagen": [
+        {"n":8,"sha":"8ac6372b0f0b2ce3"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-verbalstil-und-nominalstil-einfuehrung": [
+        {"n":8,"sha":"4d70e60eda0da687"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-konzessive-konnektoren": [
+        {"n":8,"sha":"aa8e4a5f8c7ae971"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-konsekutive-konnektoren": [
+        {"n":8,"sha":"eccb16f70c38e6cd"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-finale-konnektoren": [
+        {"n":8,"sha":"99a74db3be2e20cb"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-praepositionen-mit-genitiv": [
+        {"n":8,"sha":"b19ea8d6a7d2a77c"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ],
+      "b1-praepositionaladverbien-vertiefung": [
+        {"n":8,"sha":"af3bbac179a22e33"},
+        {"n":0,"sha":"e3b0c44298fc1c14"}
+      ]
+    },
+    "articleDrill": [
+      {"n":0,"sha":"e3b0c44298fc1c14"}
+    ],
+    "daily": [
+      {"n":1380,"sha":"7c785c5d41ac8fb0"},
+      {"n":408,"sha":"d12b3a54313fc727"},
+      {"n":24,"sha":"7e8ec5d3aa3c4d23"}
+    ]
+  }
+}

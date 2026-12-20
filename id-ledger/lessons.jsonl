@@ -1,0 +1,112 @@
+{"id":"articles","meaning":["1|articles|Der, die, das"]}
+{"id":"sein-haben","meaning":["1|verbs|sein und haben"]}
+{"id":"questions","meaning":["1|wordorder|Fragen stellen"]}
+{"id":"nominativ","meaning":["1|cases|Nominativ"]}
+{"id":"plural","meaning":["2|articles|Der Plural"]}
+{"id":"possessive","meaning":["2|pronouns|Possessivartikel"]}
+{"id":"regular-verbs","meaning":["3|verbs|Regelmäßige Verben im Präsens"]}
+{"id":"verb-position","meaning":["3|wordorder|Das Verb auf Position 2"]}
+{"id":"separable","meaning":["3|verbs|Trennbare Verben"]}
+{"id":"akkusativ","meaning":["4|cases|Akkusativ"]}
+{"id":"negation","meaning":["4|wordorder|Negation: nicht und kein"]}
+{"id":"modal","meaning":["4|verbs|Modalverben"]}
+{"id":"wechsel","meaning":["5|prepositions|Wechselpräpositionen"]}
+{"id":"conjunctions","meaning":["6|conjunctions|Konjunktionen"]}
+{"id":"dativ","meaning":["7|cases|Dativ"]}
+{"id":"dativ-prep","meaning":["7|prepositions|Präpositionen mit Dativ"]}
+{"id":"time-order","meaning":["8|wordorder|Zeitangaben"]}
+{"id":"perfekt","meaning":["8|tenses|Das Perfekt"]}
+{"id":"akk-prep","meaning":["9|prepositions|Präpositionen mit Akkusativ"]}
+{"id":"genitiv","meaning":["10|cases|Genitiv (Überblick)"]}
+{"id":"a2-perfekt-erfahrungen","meaning":["11|tenses|Perfekt: что я пережил и сделал"]}
+{"id":"a2-praeteritum-sein-haben-modal","meaning":["11|tenses|Präteritum: war, hatte, konnte, wollte, musste (каким было прошлое)"]}
+{"id":"a2-ereignisse-verbinden","meaning":["11|conjunctions|Ereignisse verbinden: danach, weil, dass"]}
+{"id":"a2-personalpronomen-dativverben","meaning":["12|pronouns|Личные местоимения в Akkusativ и Dativ — и глаголы с Dativ"]}
+{"id":"a2-reflexive-verben","meaning":["12|verbs|Возвратные глаголы: sich treffen, sich verstehen …"]}
+{"id":"a2-adjektivendungen-indefinit","meaning":["13|adjectives|Окончания прилагательных после ein-, kein-, mein- (Nominativ и Akkusativ)"]}
+{"id":"a2-komparativ-superlativ","meaning":["13|adjectives|Сравнение: -er … als и am -sten"]}
+{"id":"a2-positionsverben","meaning":["13|verbs|Глаголы положения: stehen / stellen, liegen / legen, hängen"]}
+{"id":"a2-imperativ","meaning":["14|verbs|Императив: просьба и совет (du и Sie)"]}
+{"id":"a2-sollen-duerfen","meaning":["14|verbs|Модальные глаголы sollen и dürfen (müssen и können — повторение)"]}
+{"id":"a2-wenn-saetze","meaning":["14|conjunctions|Придаточное с wenn: «когда, если»"]}
+{"id":"a2-adjektivendungen-definit","meaning":["15|adjectives|Окончания прилагательных после der / die / das, dieser и welcher"]}
+{"id":"a2-mengen-indefinitpronomen","meaning":["15|pronouns|Количество: ein Kilo Äpfel; einen / keinen / welche; wie viel и wie viele"]}
+{"id":"a2-hoefliche-bitten","meaning":["15|verbs|Вежливые просьбы: Können Sie …? Darf ich …? Ich möchte … Ich hätte gern …"]}
+{"id":"a2-gern-lieber-am-liebsten","meaning":["16|adjectives|gern – lieber – am liebsten: что вы любите и что любите больше"]}
+{"id":"a2-verben-mit-praepositionen","meaning":["16|prepositions|Шесть глаголов с предлогом: interessieren für, freuen auf / über, warten auf, sprechen über, denken an"]}
+{"id":"a2-ordinalzahlen-datum","meaning":["16|wordorder|Порядковые числительные и дата: am dritten Mai"]}
+{"id":"a2-deshalb-darum","meaning":["17|conjunctions|weil и deshalb / darum: причина и следствие"]}
+{"id":"a2-wenn-als","meaning":["17|conjunctions|wenn и als: «когда»"]}
+{"id":"a2-praepositionen-reiseziele","meaning":["18|prepositions|Предлоги для мест и целей поездки: nach, in, an, auf, zu, bei, aus, von"]}
+{"id":"a2-zukunft-praesens-werden","meaning":["18|tenses|Будущее: настоящее время + слово о времени (и «Es wird …» в прогнозе погоды)"]}
+{"id":"a2-man-regeln-verbote","meaning":["19|verbs|Правила и запреты: man + модальный глагол, erlaubt / verboten, «Bitte nicht …»"]}
+{"id":"a2-indirekte-fragen","meaning":["19|wordorder|Вежливый вопрос: «Können Sie mir sagen, wo …?» и «Ich möchte wissen, ob …»"]}
+{"id":"a2-wegbeschreibung-praepositionen","meaning":["19|prepositions|Описание пути: an … vorbei, bis zu, gegenüber von, zwischen, über"]}
+{"id":"a2-vorschlaege-verabredungen","meaning":["20|verbs|Предложения и приглашения: Wollen wir …?, Lass uns …, Wie wäre es mit …?, Ich schlage vor, dass …"]}
+{"id":"a2-absichten-plaene","meaning":["20|verbs|Намерения и планы: vorhaben, wollen, möchten, planen"]}
+{"id":"a2-satzverbindungen-integration","meaning":["20|conjunctions|Повторение: und, aber, oder, denn, weil, wenn, dass, deshalb"]}
+{"id":"b1-praeteritum-erzaehlen","meaning":["21|tenses|Präteritum — рассказывать о прошлом в тексте"]}
+{"id":"b1-temporale-konnektoren","meaning":["21|conjunctions|bevor, während, seitdem, bis, nachdem — порядок событий"]}
+{"id":"b1-konzessive-saetze","meaning":["22|conjunctions|obwohl, trotzdem, zwar … aber — уступка"]}
+{"id":"b1-doppelkonnektoren","meaning":["22|conjunctions|Двойные союзы: je … desto, weder … noch, entweder … oder, sowohl … als auch"]}
+{"id":"b1-adjektive-dativ-genitiv","meaning":["22|adjectives|Прилагательные в Dativ и во множественном числе"]}
+{"id":"b1-relativsaetze-nom-akk","meaning":["23|relative|Relativsatz (der, die, das; den) — описать человека или вещь точнее"]}
+{"id":"b1-infinitiv-mit-zu","meaning":["23|verbs|Infinitiv mit zu und um … zu — цель и намерение"]}
+{"id":"b1-passiv-praesens","meaning":["24|passive|Passiv Präsens (wird … gemacht) — когда важно действие, а не исполнитель"]}
+{"id":"b1-adjektive-ohne-artikel","meaning":["24|adjectives|Adjektive ohne Artikel — окончания в объявлениях (helle Zimmer, in ruhiger Lage)"]}
+{"id":"b1-konjunktiv2-ratschlaege","meaning":["25|konjunktiv|Konjunktiv II (würde, sollte, könnte, hätte, wäre) — мягкий совет и вежливая просьба"]}
+{"id":"b1-reflexive-dativ","meaning":["25|verbs|Reflexive Verben mit Dativ (mir die Hände waschen) — mir / dir вместо mich / dich"]}
+{"id":"b1-passiv-praeteritum-modal","meaning":["26|passive|Passiv с модальным глаголом (muss repariert werden) и Passiv Präteritum (wurde veröffentlicht)"]}
+{"id":"b1-lassen","meaning":["26|verbs|lassen + Infinitiv — сделать что-то не самому (das Handy reparieren lassen)"]}
+{"id":"b1-wiedergeben-indikativ","meaning":["26|wordorder|Пересказ: Er sagt, dass … / Sie fragte, ob … / Es heißt, dass … / laut …"]}
+{"id":"b1-konjunktiv2-wuensche-irreal","meaning":["27|konjunktiv|Konjunktiv II: желания, нереальные условия и вежливые просьбы (Wenn ich mehr Geld hätte, würde ich …)"]}
+{"id":"b1-genitiv-praepositionen","meaning":["27|prepositions|Genitiv-Präpositionen: wegen, trotz, während, statt — причины и уступки (wegen des Defekts)"]}
+{"id":"b1-futur1-vermutungen","meaning":["28|tenses|Futur I: прогноз и предположение с wohl (Es wird regnen. Er wird wohl krank sein.)"]}
+{"id":"b1-falls-sobald-solange","meaning":["28|conjunctions|falls, sobald, solange — условие, «как только», «пока»"]}
+{"id":"b1-verben-praepositionen","meaning":["28|prepositions|Verben mit Präposition (sich vorbereiten auf, teilnehmen an …) и Worauf? / Darauf"]}
+{"id":"b1-relativsaetze-dativ-praeposition","meaning":["29|relative|Relativsatz mit Dativ und Präposition (dem, der, denen; in der, mit dem) — точнее описать место и человека"]}
+{"id":"b1-genitivattribute","meaning":["29|cases|Genitivattribut (das Haus meiner Eltern, die Hauptstadt des Landes) — понимать при чтении"]}
+{"id":"b1-plusquamperfekt-nachdem","meaning":["29|tenses|Plusquamperfekt und nachdem (hatte / war + Partizip II) — что было раньше"]}
+{"id":"b1-nomen-verb-verbindungen","meaning":["30|verbs|Nomen-Verb-Verbindungen (eine Entscheidung treffen, Kontakt aufnehmen) — устойчивые пары «существительное + глагол»"]}
+{"id":"b1-konsekutiv-final","meaning":["30|conjunctions|sodass, so … dass, damit und um … zu — следствие и цель"]}
+{"id":"b1-textkohaesion","meaning":["30|conjunctions|erstens, außerdem, darüber hinaus, dennoch, daher, zum Beispiel — как связать текст"]}
+{"id":"b1-formelle-sprache","meaning":["31|konjunktiv|Formelle Sprache (Sehr geehrte …, Ich bitte um …, Könnten Sie mir bitte mitteilen …) — вежливо и официально"]}
+{"id":"b1-aktiv-passiv-zustandspassiv","meaning":["31|passive|Aktiv ↔ Passiv и Zustandspassiv (Der Antrag wird bearbeitet — Der Antrag ist genehmigt): процесс и результат"]}
+{"id":"b1-nebensaetze-integration","meaning":["32|conjunctions|Nebensätze im Überblick (weil, dass, wenn/als, ob, obwohl, damit, nachdem, falls, Relativsatz, um … zu) — повторение по функциям"]}
+{"id":"b1-satzbau-mittelfeld","meaning":["32|wordorder|Mittelfeld: Satzklammer, Pronomen, Dativ vor Akkusativ, TeKaMoLo — порядок слов в середине предложения"]}
+{"id":"b1-praeteritum-regelmaessig-unregelmaessig","meaning":["301|tenses|Präteritum: regelmäßige und unregelmäßige Verben"]}
+{"id":"b1-plusquamperfekt","meaning":["302|tenses|Plusquamperfekt"]}
+{"id":"b1-zeitformen-im-vergleich","meaning":["303|tenses|Zeitformen im Vergleich"]}
+{"id":"b1-futur-1-vermutungen-prognosen","meaning":["304|tenses|Futur I: Vermutungen und Prognosen"]}
+{"id":"b1-verben-mit-praepositionen-vertiefung","meaning":["305|prepositions|Verben mit Präpositionen: Vertiefung"]}
+{"id":"b1-funktionsverbgefuege-grundlagen","meaning":["306|verbs|Funktionsverbgefüge: Grundlagen"]}
+{"id":"b1-temporalsaetze-bevor-nachdem","meaning":["307|conjunctions|Temporalsätze mit bevor und nachdem"]}
+{"id":"b1-nebensaetze-mit-obwohl","meaning":["308|conjunctions|Nebensätze mit obwohl"]}
+{"id":"b1-nebensaetze-mit-waehrend","meaning":["309|conjunctions|Nebensätze mit während"]}
+{"id":"b1-nebensaetze-mit-seitdem-und-bis","meaning":["310|conjunctions|Nebensätze mit seitdem und bis"]}
+{"id":"b1-infinitivkonstruktionen-mit-zu","meaning":["311|verbs|Infinitivkonstruktionen mit zu"]}
+{"id":"b1-um-zu-und-damit","meaning":["312|conjunctions|Um … zu und damit"]}
+{"id":"b1-zweiteilige-konnektoren","meaning":["313|conjunctions|Zweiteilige Konnektoren"]}
+{"id":"b1-erweiterte-satzverbindungen","meaning":["314|conjunctions|Erweiterte Satzverbindungen"]}
+{"id":"b1-relativsaetze-im-dativ","meaning":["315|relative|Relativsätze im Dativ"]}
+{"id":"b1-relativsaetze-mit-praepositionen","meaning":["316|relative|Relativsätze mit Präpositionen"]}
+{"id":"b1-relativsaetze-mit-was-und-wo","meaning":["317|relative|Relativsätze mit was und wo"]}
+{"id":"b1-passiv-praesens-grundlagen","meaning":["318|passive|Passiv Präsens"]}
+{"id":"b1-passiv-praeteritum","meaning":["319|passive|Passiv Präteritum"]}
+{"id":"b1-zustandspassiv","meaning":["320|passive|Zustandspassiv"]}
+{"id":"b1-konjunktiv-2-wuensche-irreale-situationen","meaning":["321|konjunktiv|Konjunktiv II: Wünsche und irreale Situationen"]}
+{"id":"b1-konjunktiv-2-ratschlaege-bedingungen","meaning":["322|konjunktiv|Konjunktiv II: Ratschläge und Bedingungen"]}
+{"id":"b1-indirekte-rede-grundlagen","meaning":["323|wordorder|Indirekte Rede: Grundlagen"]}
+{"id":"b1-konjunktiv-1-einfuehrung","meaning":["324|konjunktiv|Konjunktiv I: Einführung"]}
+{"id":"b1-genitiv-und-genitivpraepositionen","meaning":["325|cases|Genitiv und Genitivpräpositionen"]}
+{"id":"b1-adjektivdeklination-vertiefung","meaning":["326|adjectives|Adjektivdeklination: Vertiefung"]}
+{"id":"b1-n-deklination-vertiefung","meaning":["327|cases|N-Deklination: Vertiefung"]}
+{"id":"b1-partizip-1-und-2-als-adjektive","meaning":["328|adjectives|Partizip I und II als Adjektive"]}
+{"id":"b1-wortstellung-im-mittelfeld","meaning":["329|wordorder|Wortstellung im Mittelfeld"]}
+{"id":"b1-nominalisierung-grundlagen","meaning":["330|verbs|Nominalisierung: Grundlagen"]}
+{"id":"b1-verbalstil-und-nominalstil-einfuehrung","meaning":["331|wordorder|Verbalstil und Nominalstil: Einführung"]}
+{"id":"b1-konzessive-konnektoren","meaning":["332|conjunctions|Konzessive Konnektoren"]}
+{"id":"b1-konsekutive-konnektoren","meaning":["333|conjunctions|Konsekutive Konnektoren"]}
+{"id":"b1-finale-konnektoren","meaning":["334|conjunctions|Finale Konnektoren"]}
+{"id":"b1-praepositionen-mit-genitiv","meaning":["335|prepositions|Präpositionen mit Genitiv"]}
+{"id":"b1-praepositionaladverbien-vertiefung","meaning":["336|prepositions|Präpositionaladverbien: Vertiefung"]}

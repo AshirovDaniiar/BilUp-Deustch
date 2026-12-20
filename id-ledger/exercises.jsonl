@@ -1,0 +1,1184 @@
+{"id":"ex001","meaning":["1|fill|___ Bahnhof ist groß.|der"]}
+{"id":"ex002","meaning":["1|choice|Как сказать «Мне 25 лет»?|Ich bin 25 Jahre alt."]}
+{"id":"ex003","meaning":["1|fill|Wir ___ aus Kirgisistan.|sind"]}
+{"id":"ex004","meaning":["1|order|Составьте предложение|Woher kommst du?"]}
+{"id":"ex005","meaning":["1|fill|___ wohnen Sie?|Wo"]}
+{"id":"ex006","meaning":["1|choice|Какой вопрос — «да/нет»-вопрос?|Sprichst du Deutsch?"]}
+{"id":"ex007","meaning":["1|fill|Das ist ___ Lehrer.|ein"]}
+{"id":"ex008","meaning":["1|fill|Du ___ müde.|bist"]}
+{"id":"ex009","meaning":["2|fill|Ich habe zwei ___.|Brüder"]}
+{"id":"ex010","meaning":["2|choice|Множественное число от «das Kind»:|die Kinder"]}
+{"id":"ex011","meaning":["2|fill|Das ist ___ Mutter.|meine"]}
+{"id":"ex012","meaning":["2|fill|Ich besuche ___ Bruder.|meinen"]}
+{"id":"ex013","meaning":["2|choice|Множественное число от «die Frau»:|die Frauen"]}
+{"id":"ex014","meaning":["2|fill|Wie alt ___ deine Schwester?|ist"]}
+{"id":"ex015","meaning":["2|order|Составьте предложение|Meine Eltern wohnen in Bischkek."]}
+{"id":"ex016","meaning":["3|fill|Ich ___ jeden Tag Deutsch.|lerne"]}
+{"id":"ex017","meaning":["3|fill|Du ___ gut Deutsch.|sprichst"]}
+{"id":"ex018","meaning":["3|order|Составьте предложение|Heute lerne ich Deutsch."]}
+{"id":"ex019","meaning":["3|order|Составьте предложение|Ich stehe um sieben Uhr auf."]}
+{"id":"ex020","meaning":["3|choice|Какой порядок слов верный?|Morgen fahre ich nach Köln."]}
+{"id":"ex021","meaning":["3|fill|Er ___ im Büro.|arbeitet"]}
+{"id":"ex022","meaning":["3|fill|Wir kaufen am Samstag ___.|ein"]}
+{"id":"ex023","meaning":["4|fill|Ich möchte ___ Kaffee.|einen"]}
+{"id":"ex024","meaning":["4|fill|Ich esse ___ Fleisch.|kein"]}
+{"id":"ex025","meaning":["4|fill|Ich möchte einen Kaffee ___.|bestellen"]}
+{"id":"ex026","meaning":["4|order|Составьте предложение|Ich möchte einen Tee bestellen."]}
+{"id":"ex027","meaning":["4|fill|Ich nehme ___ Salat.|den"]}
+{"id":"ex028","meaning":["4|fill|Ich arbeite heute ___.|nicht"]}
+{"id":"ex029","meaning":["4|choice|Ich habe ___ Hunger.|keinen"]}
+{"id":"ex030","meaning":["5|fill|Ich bin in ___ Küche.|der"]}
+{"id":"ex031","meaning":["5|fill|Ich gehe in ___ Küche.|die"]}
+{"id":"ex032","meaning":["5|fill|Das Buch liegt auf ___ Tisch.|dem"]}
+{"id":"ex033","meaning":["5|fill|Ich lege das Buch auf ___ Tisch.|den"]}
+{"id":"ex034","meaning":["5|choice|Wir stellen die Lampe ___ Sofa. (куда?)|neben das"]}
+{"id":"ex035","meaning":["5|order|Составьте предложение|Das Sofa steht im Wohnzimmer."]}
+{"id":"ex036","meaning":["6|fill|Ich lerne Deutsch, ___ ich in Deutschland arbeite.|weil"]}
+{"id":"ex037","meaning":["6|order|Составьте предложение|Ich lerne Deutsch, weil ich hier arbeite."]}
+{"id":"ex038","meaning":["6|fill|Möchten Sie Kaffee ___ Tee?|oder"]}
+{"id":"ex039","meaning":["6|fill|Ich suche Arbeit, ___ ich habe noch keine Erfahrung.|aber"]}
+{"id":"ex040","meaning":["6|choice|Какое предложение верное?|Ich bleibe zu Hause, weil ich krank bin."]}
+{"id":"ex041","meaning":["6|fill|Ich arbeite ___ einer Firma.|bei"]}
+{"id":"ex042","meaning":["7|fill|Ich helfe ___ Frau.|der"]}
+{"id":"ex043","meaning":["7|fill|Ich fahre mit ___ Bus.|dem"]}
+{"id":"ex044","meaning":["7|fill|Ich gehe ___ Arzt.|zum"]}
+{"id":"ex045","meaning":["7|fill|Ich gehe ___ Apotheke.|zur"]}
+{"id":"ex046","meaning":["7|fill|Die Jacke gefällt ___.|mir"]}
+{"id":"ex047","meaning":["7|fill|Ich komme ___ Kirgisistan.|aus"]}
+{"id":"ex048","meaning":["7|order|Составьте предложение|Ich fahre mit der U-Bahn."]}
+{"id":"ex049","meaning":["8|fill|Der Termin ist ___ Montag.|am"]}
+{"id":"ex050","meaning":["8|fill|Der Kurs beginnt ___ 18 Uhr.|um"]}
+{"id":"ex051","meaning":["8|fill|___ Juli fahre ich nach Hause.|Im"]}
+{"id":"ex052","meaning":["8|fill|Gestern ___ ich Kaffee getrunken.|habe"]}
+{"id":"ex053","meaning":["8|fill|Ich ___ nach Berlin gefahren.|bin"]}
+{"id":"ex054","meaning":["8|order|Составьте предложение|Ich habe Deutsch gelernt."]}
+{"id":"ex055","meaning":["8|fill|Ich habe Kaffee ___.|getrunken"]}
+{"id":"ex056","meaning":["9|fill|Das ist ein Geschenk ___ meinen Vater.|für"]}
+{"id":"ex057","meaning":["9|fill|Ich trinke Kaffee ___ Zucker.|ohne"]}
+{"id":"ex058","meaning":["9|fill|Das ist für ___.|mich"]}
+{"id":"ex059","meaning":["9|order|Составьте предложение|Wie viel kostet das?"]}
+{"id":"ex060","meaning":["9|choice|Как спросить о цене?|Wie viel kostet das?"]}
+{"id":"ex061","meaning":["9|fill|Ich kaufe das für ___ Mutter.|meine"]}
+{"id":"ex062","meaning":["10|fill|Das ist das Auto ___ Mannes.|des"]}
+{"id":"ex063","meaning":["10|fill|Das ist die Tasche ___ Frau.|der"]}
+{"id":"ex064","meaning":["10|fill|Der Zug kommt um 14 Uhr ___.|an"]}
+{"id":"ex065","meaning":["10|order|Составьте предложение|Der Zug fährt um acht Uhr ab."]}
+{"id":"ex066","meaning":["10|choice|Как разговорно сказать «das Auto meines Vaters»?|das Auto von meinem Vater"]}
+{"id":"ex067","meaning":["10|choice|Welcher Satz ist richtig?|Ich bin mit dem Zug gefahren."]}
+{"id":"art-v1-16","meaning":["1|article|Sprache|die"]}
+{"id":"art-v1-17","meaning":["1|article|Land|das"]}
+{"id":"art-v1-18","meaning":["1|article|Name|der"]}
+{"id":"art-v2-1","meaning":["2|article|Familie|die"]}
+{"id":"art-v2-2","meaning":["2|article|Mutter|die"]}
+{"id":"art-v2-3","meaning":["2|article|Vater|der"]}
+{"id":"art-v2-4","meaning":["2|article|Eltern|die"]}
+{"id":"art-v2-5","meaning":["2|article|Bruder|der"]}
+{"id":"art-v2-6","meaning":["2|article|Schwester|die"]}
+{"id":"art-v2-7","meaning":["2|article|Kind|das"]}
+{"id":"art-v2-8","meaning":["2|article|Sohn|der"]}
+{"id":"art-v2-9","meaning":["2|article|Tochter|die"]}
+{"id":"art-v2-10","meaning":["2|article|Opa|der"]}
+{"id":"art-v2-11","meaning":["2|article|Oma|die"]}
+{"id":"art-v2-12","meaning":["2|article|Onkel|der"]}
+{"id":"art-v2-13","meaning":["2|article|Tante|die"]}
+{"id":"art-v2-14","meaning":["2|article|Ehemann|der"]}
+{"id":"art-v2-15","meaning":["2|article|Ehefrau|die"]}
+{"id":"art-v2-16","meaning":["2|article|Freund|der"]}
+{"id":"art-v2-17","meaning":["2|article|Freundin|die"]}
+{"id":"art-v3-1","meaning":["3|article|Tag|der"]}
+{"id":"art-v3-2","meaning":["3|article|Morgen|der"]}
+{"id":"art-v3-3","meaning":["3|article|Abend|der"]}
+{"id":"art-v3-4","meaning":["3|article|Nacht|die"]}
+{"id":"art-v3-5","meaning":["3|article|Freizeit|die"]}
+{"id":"art-v4-1","meaning":["4|article|Brot|das"]}
+{"id":"art-v4-2","meaning":["4|article|Wasser|das"]}
+{"id":"art-v4-3","meaning":["4|article|Kaffee|der"]}
+{"id":"art-v4-4","meaning":["4|article|Tee|der"]}
+{"id":"art-v4-5","meaning":["4|article|Milch|die"]}
+{"id":"art-v4-6","meaning":["4|article|Apfel|der"]}
+{"id":"art-v4-7","meaning":["4|article|Fleisch|das"]}
+{"id":"art-v4-8","meaning":["4|article|Käse|der"]}
+{"id":"art-v4-9","meaning":["4|article|Ei|das"]}
+{"id":"art-v4-10","meaning":["4|article|Reis|der"]}
+{"id":"art-v4-11","meaning":["4|article|Suppe|die"]}
+{"id":"art-v4-12","meaning":["4|article|Salat|der"]}
+{"id":"art-v4-13","meaning":["4|article|Kartoffel|die"]}
+{"id":"art-v4-14","meaning":["4|article|Gemüse|das"]}
+{"id":"art-v4-15","meaning":["4|article|Speisekarte|die"]}
+{"id":"art-v4-16","meaning":["4|article|Rechnung|die"]}
+{"id":"art-v5-1","meaning":["5|article|Wohnung|die"]}
+{"id":"art-v5-2","meaning":["5|article|Haus|das"]}
+{"id":"art-v5-3","meaning":["5|article|Zimmer|das"]}
+{"id":"art-v5-4","meaning":["5|article|Küche|die"]}
+{"id":"art-v5-5","meaning":["5|article|Bad|das"]}
+{"id":"art-v5-6","meaning":["5|article|Schlafzimmer|das"]}
+{"id":"art-v5-7","meaning":["5|article|Wohnzimmer|das"]}
+{"id":"art-v5-8","meaning":["5|article|Tisch|der"]}
+{"id":"art-v5-9","meaning":["5|article|Stuhl|der"]}
+{"id":"art-v5-10","meaning":["5|article|Bett|das"]}
+{"id":"art-v5-11","meaning":["5|article|Sofa|das"]}
+{"id":"art-v5-12","meaning":["5|article|Schrank|der"]}
+{"id":"art-v5-13","meaning":["5|article|Fenster|das"]}
+{"id":"art-v5-14","meaning":["5|article|Tür|die"]}
+{"id":"art-v5-15","meaning":["5|article|Schlüssel|der"]}
+{"id":"art-v5-16","meaning":["5|article|Balkon|der"]}
+{"id":"art-v5-17","meaning":["5|article|Kühlschrank|der"]}
+{"id":"art-v5-18","meaning":["5|article|Miete|die"]}
+{"id":"art-v5-19","meaning":["5|article|Vermieter|der"]}
+{"id":"art-v6-1","meaning":["6|article|Arbeit|die"]}
+{"id":"art-v6-2","meaning":["6|article|Beruf|der"]}
+{"id":"art-v6-3","meaning":["6|article|Arzt|der"]}
+{"id":"art-v6-4","meaning":["6|article|Ärztin|die"]}
+{"id":"art-v6-5","meaning":["6|article|Lehrer|der"]}
+{"id":"art-v6-6","meaning":["6|article|Fahrer|der"]}
+{"id":"art-v6-7","meaning":["6|article|Koch|der"]}
+{"id":"art-v6-8","meaning":["6|article|Chef|der"]}
+{"id":"art-v6-9","meaning":["6|article|Kollege|der"]}
+{"id":"art-v6-10","meaning":["6|article|Büro|das"]}
+{"id":"art-v6-11","meaning":["6|article|Firma|die"]}
+{"id":"art-v6-12","meaning":["6|article|Kunde|der"]}
+{"id":"art-v6-13","meaning":["6|article|Gehalt|das"]}
+{"id":"art-v6-14","meaning":["6|article|Vertrag|der"]}
+{"id":"art-v6-15","meaning":["6|article|Bewerbung|die"]}
+{"id":"art-v6-16","meaning":["6|article|Lebenslauf|der"]}
+{"id":"art-v6-17","meaning":["6|article|Pause|die"]}
+{"id":"art-v6-18","meaning":["6|article|Erfahrung|die"]}
+{"id":"art-v7-1","meaning":["7|article|Stadt|die"]}
+{"id":"art-v7-2","meaning":["7|article|Straße|die"]}
+{"id":"art-v7-3","meaning":["7|article|Bahnhof|der"]}
+{"id":"art-v7-4","meaning":["7|article|Haltestelle|die"]}
+{"id":"art-v7-5","meaning":["7|article|Bus|der"]}
+{"id":"art-v7-6","meaning":["7|article|U-Bahn|die"]}
+{"id":"art-v7-7","meaning":["7|article|Krankenhaus|das"]}
+{"id":"art-v7-8","meaning":["7|article|Apotheke|die"]}
+{"id":"art-v7-9","meaning":["7|article|Bank|die"]}
+{"id":"art-v7-10","meaning":["7|article|Post|die"]}
+{"id":"art-v7-11","meaning":["7|article|Supermarkt|der"]}
+{"id":"art-v7-12","meaning":["7|article|Park|der"]}
+{"id":"art-v7-13","meaning":["7|article|Schule|die"]}
+{"id":"art-v7-14","meaning":["7|article|Ampel|die"]}
+{"id":"art-v7-15","meaning":["7|article|Ecke|die"]}
+{"id":"art-v8-1","meaning":["8|article|Uhr|die"]}
+{"id":"art-v8-2","meaning":["8|article|Stunde|die"]}
+{"id":"art-v8-3","meaning":["8|article|Minute|die"]}
+{"id":"art-v8-4","meaning":["8|article|Woche|die"]}
+{"id":"art-v8-5","meaning":["8|article|Monat|der"]}
+{"id":"art-v8-6","meaning":["8|article|Jahr|das"]}
+{"id":"art-v8-7","meaning":["8|article|Montag|der"]}
+{"id":"art-v8-8","meaning":["8|article|Freitag|der"]}
+{"id":"art-v8-9","meaning":["8|article|Samstag|der"]}
+{"id":"art-v8-10","meaning":["8|article|Sonntag|der"]}
+{"id":"art-v8-11","meaning":["8|article|Wochenende|das"]}
+{"id":"art-v8-12","meaning":["8|article|Termin|der"]}
+{"id":"art-v8-13","meaning":["8|article|Kalender|der"]}
+{"id":"art-v9-7","meaning":["9|article|Preis|der"]}
+{"id":"art-v9-8","meaning":["9|article|Geld|das"]}
+{"id":"art-v9-9","meaning":["9|article|Euro|der"]}
+{"id":"art-v9-10","meaning":["9|article|Kasse|die"]}
+{"id":"art-v9-11","meaning":["9|article|Tüte|die"]}
+{"id":"art-v9-12","meaning":["9|article|Karte|die"]}
+{"id":"art-v9-13","meaning":["9|article|Angebot|das"]}
+{"id":"art-v9-14","meaning":["9|article|Geschäft|das"]}
+{"id":"art-v9-15","meaning":["9|article|Markt|der"]}
+{"id":"art-v9-16","meaning":["9|article|Größe|die"]}
+{"id":"art-v9-17","meaning":["9|article|Hose|die"]}
+{"id":"art-v9-18","meaning":["9|article|Jacke|die"]}
+{"id":"art-v9-19","meaning":["9|article|Schuh|der"]}
+{"id":"art-v9-20","meaning":["9|article|Kassenzettel|der"]}
+{"id":"art-v10-7","meaning":["10|article|Zug|der"]}
+{"id":"art-v10-8","meaning":["10|article|Fahrkarte|die"]}
+{"id":"art-v10-9","meaning":["10|article|Gleis|das"]}
+{"id":"art-v10-10","meaning":["10|article|Abfahrt|die"]}
+{"id":"art-v10-11","meaning":["10|article|Ankunft|die"]}
+{"id":"art-v10-12","meaning":["10|article|Verspätung|die"]}
+{"id":"art-v10-13","meaning":["10|article|Flughafen|der"]}
+{"id":"art-v10-14","meaning":["10|article|Flugzeug|das"]}
+{"id":"art-v10-15","meaning":["10|article|Koffer|der"]}
+{"id":"art-v10-16","meaning":["10|article|Pass|der"]}
+{"id":"art-v10-17","meaning":["10|article|Hotel|das"]}
+{"id":"art-v10-18","meaning":["10|article|Reise|die"]}
+{"id":"art-v10-19","meaning":["10|article|Urlaub|der"]}
+{"id":"art-v10-20","meaning":["10|article|Auto|das"]}
+{"id":"art-v10-21","meaning":["10|article|Fahrrad|das"]}
+{"id":"art-v102-10","meaning":["102|article|Mensch|der"]}
+{"id":"art-v102-11","meaning":["102|article|Person|die"]}
+{"id":"art-v102-12","meaning":["102|article|Mann|der"]}
+{"id":"art-v102-13","meaning":["102|article|Frau|die"]}
+{"id":"art-v102-14","meaning":["102|article|Kind|das"]}
+{"id":"art-v102-15","meaning":["102|article|Junge|der"]}
+{"id":"art-v102-16","meaning":["102|article|Mädchen|das"]}
+{"id":"art-v102-17","meaning":["102|article|Student|der"]}
+{"id":"art-v102-18","meaning":["102|article|Studentin|die"]}
+{"id":"art-v102-19","meaning":["102|article|Lehrer|der"]}
+{"id":"art-v102-20","meaning":["102|article|Lehrerin|die"]}
+{"id":"art-v102-21","meaning":["102|article|Freund|der"]}
+{"id":"art-v102-22","meaning":["102|article|Freundin|die"]}
+{"id":"art-v103-21","meaning":["103|article|Morgen|der"]}
+{"id":"art-v103-22","meaning":["103|article|Tag|der"]}
+{"id":"art-v103-23","meaning":["103|article|Abend|der"]}
+{"id":"art-v103-24","meaning":["103|article|Nacht|die"]}
+{"id":"art-v104-1","meaning":["104|article|Familie|die"]}
+{"id":"art-v104-2","meaning":["104|article|Mutter|die"]}
+{"id":"art-v104-3","meaning":["104|article|Vater|der"]}
+{"id":"art-v104-4","meaning":["104|article|Eltern|die"]}
+{"id":"art-v104-5","meaning":["104|article|Bruder|der"]}
+{"id":"art-v104-6","meaning":["104|article|Schwester|die"]}
+{"id":"art-v104-7","meaning":["104|article|Sohn|der"]}
+{"id":"art-v104-8","meaning":["104|article|Tochter|die"]}
+{"id":"art-v104-9","meaning":["104|article|Großmutter|die"]}
+{"id":"art-v104-10","meaning":["104|article|Großvater|der"]}
+{"id":"art-v104-11","meaning":["104|article|Großeltern|die"]}
+{"id":"art-v104-12","meaning":["104|article|Onkel|der"]}
+{"id":"art-v104-13","meaning":["104|article|Tante|die"]}
+{"id":"art-v104-14","meaning":["104|article|Cousin|der"]}
+{"id":"art-v104-15","meaning":["104|article|Cousine|die"]}
+{"id":"art-v104-16","meaning":["104|article|Ehemann|der"]}
+{"id":"art-v104-17","meaning":["104|article|Ehefrau|die"]}
+{"id":"art-v104-18","meaning":["104|article|Haustier|das"]}
+{"id":"art-v105-1","meaning":["105|article|Vorstellung|die"]}
+{"id":"art-v105-2","meaning":["105|article|Wohnort|der"]}
+{"id":"art-v105-3","meaning":["105|article|Herkunft|die"]}
+{"id":"art-v105-4","meaning":["105|article|Geburtsdatum|das"]}
+{"id":"art-v105-5","meaning":["105|article|Geburtstag|der"]}
+{"id":"art-v105-6","meaning":["105|article|Alter|das"]}
+{"id":"art-v105-7","meaning":["105|article|Adresse|die"]}
+{"id":"art-v105-8","meaning":["105|article|Telefonnummer|die"]}
+{"id":"art-v105-9","meaning":["105|article|E-Mail-Adresse|die"]}
+{"id":"art-v105-10","meaning":["105|article|Beruf|der"]}
+{"id":"art-v105-11","meaning":["105|article|Arbeit|die"]}
+{"id":"art-v105-12","meaning":["105|article|Schule|die"]}
+{"id":"art-v105-13","meaning":["105|article|Universität|die"]}
+{"id":"art-v105-14","meaning":["105|article|Sprache|die"]}
+{"id":"art-v105-18","meaning":["105|article|Stadt|die"]}
+{"id":"art-v105-19","meaning":["105|article|Land|das"]}
+{"id":"art-v105-20","meaning":["105|article|Familienstand|der"]}
+{"id":"art-v106-2","meaning":["106|article|Bundesrepublik|die"]}
+{"id":"art-v106-4","meaning":["106|article|Hauptstadt|die"]}
+{"id":"art-v106-5","meaning":["106|article|Straße|die"]}
+{"id":"art-v106-6","meaning":["106|article|Hausnummer|die"]}
+{"id":"art-v106-7","meaning":["106|article|Wohnung|die"]}
+{"id":"art-v106-8","meaning":["106|article|Haus|das"]}
+{"id":"art-v106-9","meaning":["106|article|Zimmer|das"]}
+{"id":"art-v106-10","meaning":["106|article|Bahnhof|der"]}
+{"id":"art-v106-11","meaning":["106|article|Haltestelle|die"]}
+{"id":"art-v106-12","meaning":["106|article|Supermarkt|der"]}
+{"id":"art-v106-13","meaning":["106|article|Apotheke|die"]}
+{"id":"art-v106-14","meaning":["106|article|Krankenhaus|das"]}
+{"id":"art-v106-15","meaning":["106|article|Schule|die"]}
+{"id":"art-v106-16","meaning":["106|article|Büro|das"]}
+{"id":"art-v106-17","meaning":["106|article|Firma|die"]}
+{"id":"art-v106-18","meaning":["106|article|Park|der"]}
+{"id":"art-v106-19","meaning":["106|article|Zentrum|das"]}
+{"id":"art-v107-11","meaning":["107|article|Kontakt|der"]}
+{"id":"art-v107-12","meaning":["107|article|Treffen|das"]}
+{"id":"art-v107-13","meaning":["107|article|Einladung|die"]}
+{"id":"art-v107-14","meaning":["107|article|Telefonnummer|die"]}
+{"id":"art-v107-15","meaning":["107|article|Nachricht|die"]}
+{"id":"art-v107-16","meaning":["107|article|Café|das"]}
+{"id":"art-v107-17","meaning":["107|article|Nachmittag|der"]}
+{"id":"art-v107-18","meaning":["107|article|Abend|der"]}
+{"id":"art-v108-15","meaning":["108|article|Grund|der"]}
+{"id":"art-v108-16","meaning":["108|article|Zeit|die"]}
+{"id":"art-v108-17","meaning":["108|article|Ort|der"]}
+{"id":"art-v108-18","meaning":["108|article|Entfernung|die"]}
+{"id":"art-v108-19","meaning":["108|article|Dauer|die"]}
+{"id":"art-v108-20","meaning":["108|article|Datum|das"]}
+{"id":"art-v108-21","meaning":["108|article|Uhrzeit|die"]}
+{"id":"art-v108-22","meaning":["108|article|Frage|die"]}
+{"id":"art-v108-23","meaning":["108|article|Antwort|die"]}
+{"id":"art-v109-15","meaning":["109|article|Sport|der"]}
+{"id":"art-v109-16","meaning":["109|article|Musik|die"]}
+{"id":"art-v109-17","meaning":["109|article|Buch|das"]}
+{"id":"art-v109-18","meaning":["109|article|Film|der"]}
+{"id":"art-v109-19","meaning":["109|article|Fahrrad|das"]}
+{"id":"art-v109-20","meaning":["109|article|Spaziergang|der"]}
+{"id":"art-v109-21","meaning":["109|article|Schwimmbad|das"]}
+{"id":"art-v109-25","meaning":["109|article|Wochenende|das"]}
+{"id":"art-v110-1","meaning":["110|article|Tisch|der"]}
+{"id":"art-v110-2","meaning":["110|article|Stuhl|der"]}
+{"id":"art-v110-3","meaning":["110|article|Buch|das"]}
+{"id":"art-v110-4","meaning":["110|article|Stift|der"]}
+{"id":"art-v110-5","meaning":["110|article|Tasche|die"]}
+{"id":"art-v110-6","meaning":["110|article|Handy|das"]}
+{"id":"art-v110-7","meaning":["110|article|Uhr|die"]}
+{"id":"art-v110-8","meaning":["110|article|Schlüssel|der"]}
+{"id":"art-v110-9","meaning":["110|article|Computer|der"]}
+{"id":"art-v110-10","meaning":["110|article|Flasche|die"]}
+{"id":"art-v110-11","meaning":["110|article|Heft|das"]}
+{"id":"art-v110-12","meaning":["110|article|Zeitung|die"]}
+{"id":"art-v110-13","meaning":["110|article|Rucksack|der"]}
+{"id":"art-v110-14","meaning":["110|article|Brille|die"]}
+{"id":"art-v110-15","meaning":["110|article|Foto|das"]}
+{"id":"art-v110-16","meaning":["110|article|Regenschirm|der"]}
+{"id":"art-v110-17","meaning":["110|article|Geldbörse|die"]}
+{"id":"art-v110-18","meaning":["110|article|Portemonnaie|das"]}
+{"id":"art-v110-19","meaning":["110|article|Ball|der"]}
+{"id":"art-v110-20","meaning":["110|article|Spielzeug|das"]}
+{"id":"art-v110-21","meaning":["110|article|Kleidung|die"]}
+{"id":"art-v110-22","meaning":["110|article|Gegenstand|der"]}
+{"id":"art-v110-23","meaning":["110|article|Ding|das"]}
+{"id":"art-v111-1","meaning":["111|article|Bett|das"]}
+{"id":"art-v111-2","meaning":["111|article|Schrank|der"]}
+{"id":"art-v111-3","meaning":["111|article|Lampe|die"]}
+{"id":"art-v111-4","meaning":["111|article|Fenster|das"]}
+{"id":"art-v111-5","meaning":["111|article|Tür|die"]}
+{"id":"art-v111-6","meaning":["111|article|Teppich|der"]}
+{"id":"art-v111-7","meaning":["111|article|Regal|das"]}
+{"id":"art-v111-8","meaning":["111|article|Spiegel|der"]}
+{"id":"art-v111-9","meaning":["111|article|Schreibtisch|der"]}
+{"id":"art-v111-10","meaning":["111|article|Sessel|der"]}
+{"id":"art-v111-11","meaning":["111|article|Sofa|das"]}
+{"id":"art-v111-12","meaning":["111|article|Kommode|die"]}
+{"id":"art-v111-13","meaning":["111|article|Decke|die"]}
+{"id":"art-v111-14","meaning":["111|article|Kissen|das"]}
+{"id":"art-v111-15","meaning":["111|article|Wand|die"]}
+{"id":"art-v111-16","meaning":["111|article|Boden|der"]}
+{"id":"art-v111-17","meaning":["111|article|Ecke|die"]}
+{"id":"art-v111-18","meaning":["111|article|Möbel|die"]}
+{"id":"art-v111-19","meaning":["111|article|Schlafzimmer|das"]}
+{"id":"art-v111-20","meaning":["111|article|Wohnzimmer|das"]}
+{"id":"art-v111-21","meaning":["111|article|Kinderzimmer|das"]}
+{"id":"art-v111-22","meaning":["111|article|Platz|der"]}
+{"id":"art-v111-23","meaning":["111|article|Einrichtung|die"]}
+{"id":"art-v112-1","meaning":["112|article|Kugelschreiber|der"]}
+{"id":"art-v112-2","meaning":["112|article|Bleistift|der"]}
+{"id":"art-v112-3","meaning":["112|article|Radiergummi|der"]}
+{"id":"art-v112-4","meaning":["112|article|Lineal|das"]}
+{"id":"art-v112-5","meaning":["112|article|Wörterbuch|das"]}
+{"id":"art-v112-6","meaning":["112|article|Laptop|der"]}
+{"id":"art-v112-7","meaning":["112|article|Drucker|der"]}
+{"id":"art-v112-8","meaning":["112|article|Kopfhörer|der"]}
+{"id":"art-v112-9","meaning":["112|article|Ladegerät|das"]}
+{"id":"art-v112-10","meaning":["112|article|Kabel|das"]}
+{"id":"art-v112-11","meaning":["112|article|Kamera|die"]}
+{"id":"art-v112-12","meaning":["112|article|Flasche|die"]}
+{"id":"art-v112-13","meaning":["112|article|Dose|die"]}
+{"id":"art-v112-14","meaning":["112|article|Tasse|die"]}
+{"id":"art-v112-15","meaning":["112|article|Glas|das"]}
+{"id":"art-v112-16","meaning":["112|article|Teller|der"]}
+{"id":"art-v112-17","meaning":["112|article|Gabel|die"]}
+{"id":"art-v112-18","meaning":["112|article|Messer|das"]}
+{"id":"art-v112-19","meaning":["112|article|Löffel|der"]}
+{"id":"art-v112-20","meaning":["112|article|Schere|die"]}
+{"id":"art-v112-21","meaning":["112|article|Paket|das"]}
+{"id":"art-v112-22","meaning":["112|article|Brief|der"]}
+{"id":"art-v112-23","meaning":["112|article|Schlüsselanhänger|der"]}
+{"id":"art-v112-24","meaning":["112|article|Gerät|das"]}
+{"id":"art-v112-25","meaning":["112|article|Material|das"]}
+{"id":"art-v113-1","meaning":["113|article|Brot|das"]}
+{"id":"art-v113-2","meaning":["113|article|Butter|die"]}
+{"id":"art-v113-3","meaning":["113|article|Käse|der"]}
+{"id":"art-v113-4","meaning":["113|article|Milch|die"]}
+{"id":"art-v113-5","meaning":["113|article|Kaffee|der"]}
+{"id":"art-v113-6","meaning":["113|article|Tee|der"]}
+{"id":"art-v113-7","meaning":["113|article|Wasser|das"]}
+{"id":"art-v113-8","meaning":["113|article|Zucker|der"]}
+{"id":"art-v113-9","meaning":["113|article|Salz|das"]}
+{"id":"art-v113-10","meaning":["113|article|Reis|der"]}
+{"id":"art-v113-11","meaning":["113|article|Nudeln|die"]}
+{"id":"art-v113-12","meaning":["113|article|Fleisch|das"]}
+{"id":"art-v113-13","meaning":["113|article|Gemüse|das"]}
+{"id":"art-v113-14","meaning":["113|article|Obst|das"]}
+{"id":"art-v113-15","meaning":["113|article|Obstsalat|der"]}
+{"id":"art-v113-16","meaning":["113|article|Frühstück|das"]}
+{"id":"art-v113-17","meaning":["113|article|Mittagessen|das"]}
+{"id":"art-v113-18","meaning":["113|article|Abendessen|das"]}
+{"id":"art-v113-19","meaning":["113|article|Hunger|der"]}
+{"id":"art-v113-20","meaning":["113|article|Durst|der"]}
+{"id":"art-v114-1","meaning":["114|article|Hund|der"]}
+{"id":"art-v114-2","meaning":["114|article|Katze|die"]}
+{"id":"art-v114-3","meaning":["114|article|Vogel|der"]}
+{"id":"art-v114-4","meaning":["114|article|Pferd|das"]}
+{"id":"art-v114-5","meaning":["114|article|Fisch|der"]}
+{"id":"art-v114-6","meaning":["114|article|Kaninchen|das"]}
+{"id":"art-v114-7","meaning":["114|article|Maus|die"]}
+{"id":"art-v114-8","meaning":["114|article|Hamster|der"]}
+{"id":"art-v114-9","meaning":["114|article|Schildkröte|die"]}
+{"id":"art-v114-10","meaning":["114|article|Papagei|der"]}
+{"id":"art-v114-11","meaning":["114|article|Schaf|das"]}
+{"id":"art-v114-12","meaning":["114|article|Ziege|die"]}
+{"id":"art-v114-13","meaning":["114|article|Kuh|die"]}
+{"id":"art-v114-14","meaning":["114|article|Schwein|das"]}
+{"id":"art-v114-15","meaning":["114|article|Ente|die"]}
+{"id":"art-v114-16","meaning":["114|article|Huhn|das"]}
+{"id":"art-v114-17","meaning":["114|article|Löwe|der"]}
+{"id":"art-v114-18","meaning":["114|article|Elefant|der"]}
+{"id":"art-v114-19","meaning":["114|article|Bär|der"]}
+{"id":"art-v114-20","meaning":["114|article|Affe|der"]}
+{"id":"art-v114-21","meaning":["114|article|Tier|das"]}
+{"id":"art-v114-22","meaning":["114|article|Haustier|das"]}
+{"id":"art-v115-1","meaning":["115|article|Wörterbuch|das"]}
+{"id":"art-v115-2","meaning":["115|article|Haustür|die"]}
+{"id":"art-v115-3","meaning":["115|article|Schlafzimmer|das"]}
+{"id":"art-v115-4","meaning":["115|article|Badezimmer|das"]}
+{"id":"art-v115-5","meaning":["115|article|Kühlschrank|der"]}
+{"id":"art-v115-6","meaning":["115|article|Zahnbürste|die"]}
+{"id":"art-v115-7","meaning":["115|article|Zahnpasta|die"]}
+{"id":"art-v115-8","meaning":["115|article|Handtasche|die"]}
+{"id":"art-v115-9","meaning":["115|article|Arbeitsplatz|der"]}
+{"id":"art-v115-10","meaning":["115|article|Schreibtisch|der"]}
+{"id":"art-v115-11","meaning":["115|article|Kinderzimmer|das"]}
+{"id":"art-v115-12","meaning":["115|article|Fußball|der"]}
+{"id":"art-v115-13","meaning":["115|article|Haustürnummer|die"]}
+{"id":"art-v115-14","meaning":["115|article|Bahnhof|der"]}
+{"id":"art-v115-15","meaning":["115|article|Straßenbahn|die"]}
+{"id":"art-v115-16","meaning":["115|article|Wohnzimmer|das"]}
+{"id":"art-v115-17","meaning":["115|article|Regenschirm|der"]}
+{"id":"art-v115-18","meaning":["115|article|Sonnenbrille|die"]}
+{"id":"art-v115-19","meaning":["115|article|Reisepass|der"]}
+{"id":"art-v115-20","meaning":["115|article|Telefonnummer|die"]}
+{"id":"art-v115-21","meaning":["115|article|Notizbuch|das"]}
+{"id":"art-v115-22","meaning":["115|article|Hausaufgabe|die"]}
+{"id":"art-v115-23","meaning":["115|article|Haustürschlüssel|der"]}
+{"id":"art-v115-25","meaning":["115|article|Lieblingswort|das"]}
+{"id":"art-v117-6","meaning":["117|article|Preis|der"]}
+{"id":"art-v117-7","meaning":["117|article|Größe|die"]}
+{"id":"art-v117-8","meaning":["117|article|Farbe|die"]}
+{"id":"art-v117-9","meaning":["117|article|Modell|das"]}
+{"id":"art-v117-10","meaning":["117|article|Marke|die"]}
+{"id":"art-v117-11","meaning":["117|article|Geschäft|das"]}
+{"id":"art-v117-12","meaning":["117|article|Laden|der"]}
+{"id":"art-v117-13","meaning":["117|article|Supermarkt|der"]}
+{"id":"art-v117-14","meaning":["117|article|Kleidung|die"]}
+{"id":"art-v117-15","meaning":["117|article|Schuhe|die"]}
+{"id":"art-v117-16","meaning":["117|article|Jacke|die"]}
+{"id":"art-v117-17","meaning":["117|article|Hemd|das"]}
+{"id":"art-v117-18","meaning":["117|article|Hose|die"]}
+{"id":"art-v117-19","meaning":["117|article|Kleid|das"]}
+{"id":"art-v117-20","meaning":["117|article|Pullover|der"]}
+{"id":"art-v119-16","meaning":["119|article|Lärm|der"]}
+{"id":"art-v119-17","meaning":["119|article|Zigarette|die"]}
+{"id":"art-v119-18","meaning":["119|article|Pause|die"]}
+{"id":"art-v119-19","meaning":["119|article|Freizeit|die"]}
+{"id":"art-v119-20","meaning":["119|article|Gewohnheit|die"]}
+{"id":"art-v120-1","meaning":["120|article|Auto|das"]}
+{"id":"art-v120-2","meaning":["120|article|Geld|das"]}
+{"id":"art-v120-3","meaning":["120|article|Zeit|die"]}
+{"id":"art-v120-4","meaning":["120|article|Hunger|der"]}
+{"id":"art-v120-5","meaning":["120|article|Durst|der"]}
+{"id":"art-v120-6","meaning":["120|article|Führerschein|der"]}
+{"id":"art-v120-7","meaning":["120|article|Ticket|das"]}
+{"id":"art-v120-8","meaning":["120|article|Fahrkarte|die"]}
+{"id":"art-v120-9","meaning":["120|article|Wohnung|die"]}
+{"id":"art-v120-10","meaning":["120|article|Garten|der"]}
+{"id":"art-v120-11","meaning":["120|article|Haustier|das"]}
+{"id":"art-v120-12","meaning":["120|article|Computer|der"]}
+{"id":"art-v120-13","meaning":["120|article|Fernseher|der"]}
+{"id":"art-v120-14","meaning":["120|article|Fahrrad|das"]}
+{"id":"art-v120-15","meaning":["120|article|Geschwister|die"]}
+{"id":"art-v120-16","meaning":["120|article|Bruder|der"]}
+{"id":"art-v120-17","meaning":["120|article|Schwester|die"]}
+{"id":"art-v120-18","meaning":["120|article|Kinder|die"]}
+{"id":"art-v120-19","meaning":["120|article|Besuch|der"]}
+{"id":"art-v120-20","meaning":["120|article|Möglichkeit|die"]}
+{"id":"art-v121-1","meaning":["121|article|Arzt|der"]}
+{"id":"art-v121-2","meaning":["121|article|Ärztin|die"]}
+{"id":"art-v121-3","meaning":["121|article|Verkäufer|der"]}
+{"id":"art-v121-4","meaning":["121|article|Verkäuferin|die"]}
+{"id":"art-v121-5","meaning":["121|article|Koch|der"]}
+{"id":"art-v121-6","meaning":["121|article|Köchin|die"]}
+{"id":"art-v121-7","meaning":["121|article|Fahrer|der"]}
+{"id":"art-v121-8","meaning":["121|article|Fahrerin|die"]}
+{"id":"art-v121-9","meaning":["121|article|Polizist|der"]}
+{"id":"art-v121-10","meaning":["121|article|Polizistin|die"]}
+{"id":"art-v121-11","meaning":["121|article|Student|der"]}
+{"id":"art-v121-12","meaning":["121|article|Studentin|die"]}
+{"id":"art-v121-13","meaning":["121|article|Lehrer|der"]}
+{"id":"art-v121-14","meaning":["121|article|Lehrerin|die"]}
+{"id":"art-v121-15","meaning":["121|article|Nachbar|der"]}
+{"id":"art-v121-16","meaning":["121|article|Nachbarin|die"]}
+{"id":"art-v121-17","meaning":["121|article|Mitarbeiter|der"]}
+{"id":"art-v121-18","meaning":["121|article|Mitarbeiterin|die"]}
+{"id":"art-v121-19","meaning":["121|article|Chef|der"]}
+{"id":"art-v121-20","meaning":["121|article|Chefin|die"]}
+{"id":"art-v121-21","meaning":["121|article|Beruf|der"]}
+{"id":"art-v121-22","meaning":["121|article|Person|die"]}
+{"id":"art-v121-23","meaning":["121|article|Berufstätige|der"]}
+{"id":"art-v121-24","meaning":["121|article|Mensch|der"]}
+{"id":"art-v122-1","meaning":["122|article|Apfel|der"]}
+{"id":"art-v122-2","meaning":["122|article|Banane|die"]}
+{"id":"art-v122-3","meaning":["122|article|Brot|das"]}
+{"id":"art-v122-4","meaning":["122|article|Käse|der"]}
+{"id":"art-v122-5","meaning":["122|article|Tomate|die"]}
+{"id":"art-v122-6","meaning":["122|article|Gurke|die"]}
+{"id":"art-v122-7","meaning":["122|article|Kartoffel|die"]}
+{"id":"art-v122-8","meaning":["122|article|Orange|die"]}
+{"id":"art-v122-9","meaning":["122|article|Joghurt|der"]}
+{"id":"art-v122-10","meaning":["122|article|Saft|der"]}
+{"id":"art-v122-11","meaning":["122|article|Wasser|das"]}
+{"id":"art-v122-12","meaning":["122|article|Ei|das"]}
+{"id":"art-v122-13","meaning":["122|article|Hähnchen|das"]}
+{"id":"art-v122-14","meaning":["122|article|Reis|der"]}
+{"id":"art-v122-15","meaning":["122|article|Suppe|die"]}
+{"id":"art-v122-16","meaning":["122|article|Salat|der"]}
+{"id":"art-v122-17","meaning":["122|article|Sandwich|das"]}
+{"id":"art-v122-18","meaning":["122|article|Kuchen|der"]}
+{"id":"art-v122-19","meaning":["122|article|Schokolade|die"]}
+{"id":"art-v122-20","meaning":["122|article|Eis|das"]}
+{"id":"art-v123-10","meaning":["123|article|Wecker|der"]}
+{"id":"art-v123-11","meaning":["123|article|Dusche|die"]}
+{"id":"art-v123-12","meaning":["123|article|Gesicht|das"]}
+{"id":"art-v123-13","meaning":["123|article|Zähne|die"]}
+{"id":"art-v123-14","meaning":["123|article|Haare|die"]}
+{"id":"art-v123-15","meaning":["123|article|Kleidung|die"]}
+{"id":"art-v123-16","meaning":["123|article|Mantel|der"]}
+{"id":"art-v123-17","meaning":["123|article|Jacke|die"]}
+{"id":"art-v123-18","meaning":["123|article|Schuhe|die"]}
+{"id":"art-v123-19","meaning":["123|article|Bus|der"]}
+{"id":"art-v123-20","meaning":["123|article|Straßenbahn|die"]}
+{"id":"art-v124-16","meaning":["124|article|Besitzer|der"]}
+{"id":"art-v124-17","meaning":["124|article|Besitzerin|die"]}
+{"id":"art-v124-18","meaning":["124|article|Eigentum|das"]}
+{"id":"art-v124-19","meaning":["124|article|Schlüssel|der"]}
+{"id":"art-v124-20","meaning":["124|article|Sache|die"]}
+{"id":"art-v124-21","meaning":["124|article|Handy|das"]}
+{"id":"art-v124-22","meaning":["124|article|Tasche|die"]}
+{"id":"art-v124-23","meaning":["124|article|Fahrrad|das"]}
+{"id":"art-v124-24","meaning":["124|article|Nachbar|der"]}
+{"id":"art-v124-25","meaning":["124|article|Nachbarin|die"]}
+{"id":"art-v125-9","meaning":["125|article|Geschenk|das"]}
+{"id":"art-v125-10","meaning":["125|article|Geburtstag|der"]}
+{"id":"art-v125-11","meaning":["125|article|Einladung|die"]}
+{"id":"art-v125-12","meaning":["125|article|Karte|die"]}
+{"id":"art-v125-13","meaning":["125|article|Blumen|die"]}
+{"id":"art-v125-14","meaning":["125|article|Schokolade|die"]}
+{"id":"art-v125-15","meaning":["125|article|Parfüm|das"]}
+{"id":"art-v125-16","meaning":["125|article|Buch|das"]}
+{"id":"art-v125-17","meaning":["125|article|Spiel|das"]}
+{"id":"art-v125-18","meaning":["125|article|Überraschung|die"]}
+{"id":"art-v125-19","meaning":["125|article|Feier|die"]}
+{"id":"art-v125-20","meaning":["125|article|Gast|der"]}
+{"id":"art-v126-11","meaning":["126|article|Paket|das"]}
+{"id":"art-v126-12","meaning":["126|article|Brief|der"]}
+{"id":"art-v126-13","meaning":["126|article|Nachricht|die"]}
+{"id":"art-v126-14","meaning":["126|article|Foto|das"]}
+{"id":"art-v126-15","meaning":["126|article|Adresse|die"]}
+{"id":"art-v126-16","meaning":["126|article|Freund|der"]}
+{"id":"art-v126-17","meaning":["126|article|Freundin|die"]}
+{"id":"art-v126-18","meaning":["126|article|Kollege|der"]}
+{"id":"art-v126-19","meaning":["126|article|Kollegin|die"]}
+{"id":"art-v126-20","meaning":["126|article|Kind|das"]}
+{"id":"art-v127-11","meaning":["127|article|Pflicht|die"]}
+{"id":"art-v127-12","meaning":["127|article|Regel|die"]}
+{"id":"art-v127-13","meaning":["127|article|Erlaubnis|die"]}
+{"id":"art-v127-14","meaning":["127|article|Verbot|das"]}
+{"id":"art-v127-15","meaning":["127|article|Fähigkeit|die"]}
+{"id":"art-v127-16","meaning":["127|article|Prüfung|die"]}
+{"id":"art-v127-17","meaning":["127|article|Hausaufgabe|die"]}
+{"id":"art-v127-18","meaning":["127|article|Termin|der"]}
+{"id":"art-v127-19","meaning":["127|article|Arbeit|die"]}
+{"id":"art-v127-20","meaning":["127|article|Führerschein|der"]}
+{"id":"art-v128-8","meaning":["128|article|Möglichkeit|die"]}
+{"id":"art-v128-9","meaning":["128|article|Wunsch|der"]}
+{"id":"art-v128-10","meaning":["128|article|Plan|der"]}
+{"id":"art-v128-11","meaning":["128|article|Ziel|das"]}
+{"id":"art-v128-12","meaning":["128|article|Traum|der"]}
+{"id":"art-v128-13","meaning":["128|article|Reise|die"]}
+{"id":"art-v128-14","meaning":["128|article|Urlaub|der"]}
+{"id":"art-v128-15","meaning":["128|article|Zukunft|die"]}
+{"id":"art-v128-16","meaning":["128|article|Ausbildung|die"]}
+{"id":"art-v128-17","meaning":["128|article|Sprachkurs|der"]}
+{"id":"art-v128-18","meaning":["128|article|Prüfung|die"]}
+{"id":"art-v128-19","meaning":["128|article|Wunschberuf|der"]}
+{"id":"art-v128-20","meaning":["128|article|Freizeit|die"]}
+{"id":"art-v129-16","meaning":["129|article|Wecker|der"]}
+{"id":"art-v129-17","meaning":["129|article|Frühstück|das"]}
+{"id":"art-v129-18","meaning":["129|article|Pause|die"]}
+{"id":"art-v129-19","meaning":["129|article|Feierabend|der"]}
+{"id":"art-v129-20","meaning":["129|article|Haushalt|der"]}
+{"id":"art-v130-11","meaning":["130|article|Speisekarte|die"]}
+{"id":"art-v130-12","meaning":["130|article|Rechnung|die"]}
+{"id":"art-v130-13","meaning":["130|article|Glas|das"]}
+{"id":"art-v130-14","meaning":["130|article|Tasse|die"]}
+{"id":"art-v130-15","meaning":["130|article|Teller|der"]}
+{"id":"art-v130-16","meaning":["130|article|Gabel|die"]}
+{"id":"art-v130-17","meaning":["130|article|Messer|das"]}
+{"id":"art-v130-18","meaning":["130|article|Löffel|der"]}
+{"id":"art-v130-19","meaning":["130|article|Bedienung|die"]}
+{"id":"art-v130-20","meaning":["130|article|Kellner|der"]}
+{"id":"art-v130-21","meaning":["130|article|Kellnerin|die"]}
+{"id":"art-v130-22","meaning":["130|article|Trinkgeld|das"]}
+{"id":"art-v131-1","meaning":["131|article|Hobby|das"]}
+{"id":"art-v131-2","meaning":["131|article|Sport|der"]}
+{"id":"art-v131-3","meaning":["131|article|Musik|die"]}
+{"id":"art-v131-4","meaning":["131|article|Kino|das"]}
+{"id":"art-v131-5","meaning":["131|article|Film|der"]}
+{"id":"art-v131-6","meaning":["131|article|Konzert|das"]}
+{"id":"art-v131-7","meaning":["131|article|Museum|das"]}
+{"id":"art-v131-8","meaning":["131|article|Theater|das"]}
+{"id":"art-v131-9","meaning":["131|article|Spiel|das"]}
+{"id":"art-v131-10","meaning":["131|article|Computerspiel|das"]}
+{"id":"art-v131-11","meaning":["131|article|Wochenende|das"]}
+{"id":"art-v131-12","meaning":["131|article|Freundeskreis|der"]}
+{"id":"art-v131-13","meaning":["131|article|Party|die"]}
+{"id":"art-v131-14","meaning":["131|article|Picknick|das"]}
+{"id":"art-v131-15","meaning":["131|article|Ausflug|der"]}
+{"id":"art-v132-1","meaning":["132|article|Uhr|die"]}
+{"id":"art-v132-2","meaning":["132|article|Stunde|die"]}
+{"id":"art-v132-3","meaning":["132|article|Minute|die"]}
+{"id":"art-v132-4","meaning":["132|article|Kalender|der"]}
+{"id":"art-v132-5","meaning":["132|article|Termin|der"]}
+{"id":"art-v132-6","meaning":["132|article|Montag|der"]}
+{"id":"art-v132-7","meaning":["132|article|Dienstag|der"]}
+{"id":"art-v132-8","meaning":["132|article|Mittwoch|der"]}
+{"id":"art-v132-9","meaning":["132|article|Donnerstag|der"]}
+{"id":"art-v132-10","meaning":["132|article|Freitag|der"]}
+{"id":"art-v132-11","meaning":["132|article|Samstag|der"]}
+{"id":"art-v132-12","meaning":["132|article|Sonntag|der"]}
+{"id":"art-v132-13","meaning":["132|article|Woche|die"]}
+{"id":"art-v132-14","meaning":["132|article|Monat|der"]}
+{"id":"art-v132-15","meaning":["132|article|Jahr|das"]}
+{"id":"art-v132-16","meaning":["132|article|Morgen|der"]}
+{"id":"art-v132-17","meaning":["132|article|Mittag|der"]}
+{"id":"art-v132-18","meaning":["132|article|Nachmittag|der"]}
+{"id":"art-v132-19","meaning":["132|article|Abend|der"]}
+{"id":"art-v132-20","meaning":["132|article|Nacht|die"]}
+{"id":"art-v133-12","meaning":["133|article|Park|der"]}
+{"id":"art-v133-13","meaning":["133|article|Kino|das"]}
+{"id":"art-v133-14","meaning":["133|article|Schule|die"]}
+{"id":"art-v133-15","meaning":["133|article|Supermarkt|der"]}
+{"id":"art-v133-16","meaning":["133|article|Markt|der"]}
+{"id":"art-v133-17","meaning":["133|article|See|der"]}
+{"id":"art-v133-18","meaning":["133|article|Strand|der"]}
+{"id":"art-v133-19","meaning":["133|article|Museum|das"]}
+{"id":"art-v133-20","meaning":["133|article|Bibliothek|die"]}
+{"id":"art-v134-11","meaning":["134|article|Park|der"]}
+{"id":"art-v134-12","meaning":["134|article|Kino|das"]}
+{"id":"art-v134-13","meaning":["134|article|Schule|die"]}
+{"id":"art-v134-14","meaning":["134|article|Supermarkt|der"]}
+{"id":"art-v134-15","meaning":["134|article|Markt|der"]}
+{"id":"art-v134-16","meaning":["134|article|See|der"]}
+{"id":"art-v134-17","meaning":["134|article|Strand|der"]}
+{"id":"art-v134-18","meaning":["134|article|Arzt|der"]}
+{"id":"art-v134-19","meaning":["134|article|Freundin|die"]}
+{"id":"art-v134-20","meaning":["134|article|Freund|der"]}
+{"id":"art-v135-11","meaning":["135|article|Sofa|das"]}
+{"id":"art-v135-12","meaning":["135|article|Schrank|der"]}
+{"id":"art-v135-13","meaning":["135|article|Tisch|der"]}
+{"id":"art-v135-14","meaning":["135|article|Stuhl|der"]}
+{"id":"art-v135-15","meaning":["135|article|Bett|das"]}
+{"id":"art-v135-16","meaning":["135|article|Lampe|die"]}
+{"id":"art-v135-17","meaning":["135|article|Bild|das"]}
+{"id":"art-v135-18","meaning":["135|article|Pflanze|die"]}
+{"id":"art-v135-19","meaning":["135|article|Schublade|die"]}
+{"id":"art-v135-20","meaning":["135|article|Wand|die"]}
+{"id":"art-v135-21","meaning":["135|article|Fenster|das"]}
+{"id":"art-v135-22","meaning":["135|article|Tür|die"]}
+{"id":"art-v136-6","meaning":["136|article|Kindheit|die"]}
+{"id":"art-v136-7","meaning":["136|article|Jugend|die"]}
+{"id":"art-v136-8","meaning":["136|article|Grundschule|die"]}
+{"id":"art-v136-9","meaning":["136|article|Kindergarten|der"]}
+{"id":"art-v136-10","meaning":["136|article|Dorf|das"]}
+{"id":"art-v136-11","meaning":["136|article|Heimat|die"]}
+{"id":"art-v136-12","meaning":["136|article|Erinnerung|die"]}
+{"id":"art-v136-13","meaning":["136|article|Fotoalbum|das"]}
+{"id":"art-v136-14","meaning":["136|article|Spielzeug|das"]}
+{"id":"art-v136-15","meaning":["136|article|Lieblingsort|der"]}
+{"id":"art-v136-16","meaning":["136|article|Lieblingsfilm|der"]}
+{"id":"art-v136-17","meaning":["136|article|Lieblingssport|der"]}
+{"id":"art-v136-18","meaning":["136|article|Schule|die"]}
+{"id":"art-v136-19","meaning":["136|article|Lehrer|der"]}
+{"id":"art-v136-20","meaning":["136|article|Freundin|die"]}
+{"id":"art-v137-24","meaning":["137|article|Reise|die"]}
+{"id":"art-v137-25","meaning":["137|article|Ausflug|der"]}
+{"id":"art-v138-11","meaning":["138|article|Haltestelle|die"]}
+{"id":"art-v138-12","meaning":["138|article|Fahrplan|der"]}
+{"id":"art-v138-13","meaning":["138|article|Fahrkarte|die"]}
+{"id":"art-v138-14","meaning":["138|article|Fahrkartenautomat|der"]}
+{"id":"art-v138-15","meaning":["138|article|Bus|der"]}
+{"id":"art-v138-16","meaning":["138|article|U-Bahn|die"]}
+{"id":"art-v138-17","meaning":["138|article|S-Bahn|die"]}
+{"id":"art-v138-18","meaning":["138|article|Straßenbahn|die"]}
+{"id":"art-v138-19","meaning":["138|article|Zug|der"]}
+{"id":"art-v138-20","meaning":["138|article|Bahnsteig|der"]}
+{"id":"art-v138-21","meaning":["138|article|Richtung|die"]}
+{"id":"art-v138-22","meaning":["138|article|Verbindung|die"]}
+{"id":"art-v138-23","meaning":["138|article|Verspätung|die"]}
+{"id":"a2-ex-11-01","meaning":["11|fill|Meine Eltern ___ vor fünf Jahren nach Almaty gezogen.|sind"]}
+{"id":"a2-ex-11-02","meaning":["11|choice|Wie heißt das Partizip II von „abschließen“?|abgeschlossen"]}
+{"id":"a2-ex-11-03","meaning":["11|order|Bilde den Satz.|Ich habe zwei Jahre in Osch gelebt."]}
+{"id":"a2-ex-11-04","meaning":["11|fill|Früher ___ ich kein Wort Deutsch sprechen.|konnte"]}
+{"id":"a2-ex-11-05","meaning":["11|choice|Wir ___ damals wenig Geld.|hatten"]}
+{"id":"a2-ex-11-06","meaning":["11|order|Bilde den Satz.|Ich bin umgezogen, weil ich Arbeit gefunden habe."]}
+{"id":"a2-ex-11-07","meaning":["11|choice|Welcher Satz ist richtig?|Danach habe ich eine Stelle gefunden."]}
+{"id":"a2-ex-11-08","meaning":["11|fill|Ich glaube, dass Erfahrungen für den Beruf sehr wichtig ___.|sind"]}
+{"id":"a2-ex-12-01","meaning":["12|fill|Meine Schwester hat Geburtstag. Ich schenke ___ ein Buch.|ihr"]}
+{"id":"a2-ex-12-02","meaning":["12|choice|Dein Freund fragt: „Kannst du mir helfen?“ Was antwortest du?|Ja, ich helfe dir gern."]}
+{"id":"a2-ex-12-03","meaning":["12|order|Bilde den Satz.|Ich besuche dich am Samstag."]}
+{"id":"a2-ex-12-04","meaning":["12|fill|Das Fahrrad gehört mein___ Bruder.|em"]}
+{"id":"a2-ex-12-05","meaning":["12|choice|Welcher Satz ist richtig?|Ich helfe meiner Mutter oft."]}
+{"id":"a2-ex-12-06","meaning":["12|fill|Wir treffen ___ am Samstag.|uns"]}
+{"id":"a2-ex-12-07","meaning":["12|order|Bilde den Satz.|Wir haben uns im Deutschkurs kennengelernt."]}
+{"id":"a2-ex-12-08","meaning":["12|choice|Welcher Satz ist richtig?|Am Sonntag treffen wir uns."]}
+{"id":"a2-ex-13-01","meaning":["13|fill|Das ist eine hell___ Wohnung.|e"]}
+{"id":"a2-ex-13-02","meaning":["13|choice|Welcher Satz ist richtig?|Die Wohnung hat einen kleinen Balkon."]}
+{"id":"a2-ex-13-03","meaning":["13|order|Bilde den Satz.|Ich suche eine helle Wohnung."]}
+{"id":"a2-ex-13-04","meaning":["13|fill|Wohnung A kostet 900 Euro, Wohnung B nur 600 Euro. Wohnung B ist ___ als Wohnung A.|billiger"]}
+{"id":"a2-ex-13-05","meaning":["13|choice|Welcher Satz ist richtig?|Meine neue Wohnung ist größer als meine alte Wohnung."]}
+{"id":"a2-ex-13-06","meaning":["13|order|Bilde den Satz.|Mein Zimmer ist am gemütlichsten."]}
+{"id":"a2-ex-13-07","meaning":["13|fill|Ich ___ den Stuhl neben das Fenster.|stelle"]}
+{"id":"a2-ex-13-08","meaning":["13|choice|Wo ist das Buch?|Es liegt auf dem Sofa."]}
+{"id":"a2-ex-14-01","meaning":["14|fill|Du hast Fieber. ___ bitte eine Tablette!|Nimm"]}
+{"id":"a2-ex-14-02","meaning":["14|choice|Welcher Satz ist richtig?|Nehmen Sie bitte die Tablette!"]}
+{"id":"a2-ex-14-03","meaning":["14|order|Bilde den Satz.|Ruh dich bitte aus."]}
+{"id":"a2-ex-14-04","meaning":["14|fill|Der Arzt sagt: Du ___ viel Wasser trinken.|sollst"]}
+{"id":"a2-ex-14-05","meaning":["14|choice|Ihr Chef sagt: „Sie dürfen heute nicht arbeiten.“ Was bedeutet das?|Sie bleiben zu Hause, Arbeiten geht heute nicht."]}
+{"id":"a2-ex-14-06","meaning":["14|order|Bilde den Satz.|Wenn ich müde bin, ruhe ich mich aus."]}
+{"id":"a2-ex-14-07","meaning":["14|fill|Ich bleibe zu Hause, wenn ich Fieber ___.|habe"]}
+{"id":"a2-ex-14-08","meaning":["14|choice|Welcher Satz ist richtig?|Wenn ich Husten habe, trinke ich Tee."]}
+{"id":"a2-ex-15-01","meaning":["15|fill|Ich nehme die rot___ Jacke.|e"]}
+{"id":"a2-ex-15-02","meaning":["15|choice|Welcher Satz ist richtig?|Die schwarzen Hosen sind zu lang."]}
+{"id":"a2-ex-15-03","meaning":["15|order|Bilde den Satz.|Welchen Mantel möchten Sie?"]}
+{"id":"a2-ex-15-04","meaning":["15|fill|Ich möchte drei ___ Äpfel.|Kilo"]}
+{"id":"a2-ex-15-05","meaning":["15|choice|Haben Sie Tomaten? Welche Antwort ist richtig?|Ja, ich habe welche."]}
+{"id":"a2-ex-15-06","meaning":["15|order|Bilde den Satz.|Wie viele Flaschen Wasser brauchen Sie?"]}
+{"id":"a2-ex-15-07","meaning":["15|fill|Können Sie ___ bitte helfen?|mir"]}
+{"id":"a2-ex-15-08","meaning":["15|choice|Sie sind im Café. Was sagen Sie höflich?|Ich möchte bitte einen Tee."]}
+{"id":"a2-ex-16-01","meaning":["16|fill|Ich lese gern, ich spiele lieber Fußball, aber ___ tanze ich.|am liebsten"]}
+{"id":"a2-ex-16-02","meaning":["16|choice|Welcher Satz ist richtig?|Ich gehe lieber ins Kino als ins Theater."]}
+{"id":"a2-ex-16-03","meaning":["16|order|Bilde den Satz.|Am liebsten wandere ich."]}
+{"id":"a2-ex-16-04","meaning":["16|fill|Ich interessiere mich ___ Musik.|für"]}
+{"id":"a2-ex-16-05","meaning":["16|choice|Welcher Satz ist richtig?|Ich warte auf den Bus."]}
+{"id":"a2-ex-16-06","meaning":["16|order|Bilde den Satz.|Ich freue mich auf das Fest."]}
+{"id":"a2-ex-16-07","meaning":["16|fill|Das Konzert ist am ___ Mai.|dritten"]}
+{"id":"a2-ex-16-08","meaning":["16|choice|Wie liest du „am 12. Mai“?|am zwölften Mai"]}
+{"id":"a2-ex-17-01","meaning":["17|fill|Ich habe keine Erfahrung, ___ mache ich ein Praktikum.|deshalb"]}
+{"id":"a2-ex-17-02","meaning":["17|choice|Welcher Satz ist richtig?|Ich bin müde, deshalb gehe ich ins Bett."]}
+{"id":"a2-ex-17-03","meaning":["17|order|Bilde den Satz.|Ich möchte arbeiten, deshalb suche ich eine Stelle."]}
+{"id":"a2-ex-17-04","meaning":["17|choice|Wie verbindest du die Sätze? „Ich arbeite in Teilzeit.“ – „Ich habe mehr Zeit.“|Ich arbeite in Teilzeit, deshalb habe ich mehr Zeit."]}
+{"id":"a2-ex-17-05","meaning":["17|fill|Jeden Montag, ___ ich Frühschicht habe, stehe ich um fünf Uhr auf.|wenn"]}
+{"id":"a2-ex-17-06","meaning":["17|choice|Welcher Satz ist richtig?|Als ich 20 war, habe ich die Ausbildung beendet."]}
+{"id":"a2-ex-17-07","meaning":["17|order|Bilde den Satz.|Als ich 19 war, habe ich in einer Werkstatt angefangen."]}
+{"id":"a2-ex-17-08","meaning":["17|fill|Wenn der Chef Zeit ___, spricht er mit dem Team.|hat"]}
+{"id":"a2-ex-18-01","meaning":["18|fill|Im Sommer fahre ich ___ Italien.|nach"]}
+{"id":"a2-ex-18-02","meaning":["18|choice|Wohin fahrt ihr im Sommer? Welche Antwort ist richtig?|Wir fahren ans Meer."]}
+{"id":"a2-ex-18-03","meaning":["18|order|Bilde den Satz.|Wir fahren in die Schweiz."]}
+{"id":"a2-ex-18-04","meaning":["18|choice|Wo wohnst du im Urlaub? Welche Antwort ist richtig?|Ich wohne bei meiner Tante."]}
+{"id":"a2-ex-18-05","meaning":["18|fill|Nächste Woche ___ ich nach Hamburg.|fahre"]}
+{"id":"a2-ex-18-06","meaning":["18|choice|Welcher Satz spricht über die Zukunft?|Morgen fahre ich ans Meer."]}
+{"id":"a2-ex-18-07","meaning":["18|order|Bilde den Satz.|Im Sommer fahre ich ans Meer."]}
+{"id":"a2-ex-18-08","meaning":["18|fill|Morgen ___ es regnen.|wird"]}
+{"id":"a2-ex-19-01","meaning":["19|fill|Hier ___ man nicht parken.|darf"]}
+{"id":"a2-ex-19-02","meaning":["19|choice|Hier ist das Rauchen verboten. Welcher Satz passt?|Man darf hier nicht rauchen."]}
+{"id":"a2-ex-19-03","meaning":["19|order|Bilde den Satz.|Können Sie mir sagen, wo das Bürgeramt ist?"]}
+{"id":"a2-ex-19-04","meaning":["19|fill|Ich möchte wissen, ___ ich einen Termin brauche.|ob"]}
+{"id":"a2-ex-19-05","meaning":["19|choice|Welcher Satz ist richtig?|Können Sie mir sagen, wann das Amt geöffnet ist?"]}
+{"id":"a2-ex-19-06","meaning":["19|order|Bilde den Satz.|Gehen Sie an der Bank vorbei."]}
+{"id":"a2-ex-19-07","meaning":["19|fill|Die Post ist gegenüber von ___ Apotheke.|der"]}
+{"id":"a2-ex-19-08","meaning":["19|choice|Wie komme ich zur Post? Welche Antwort ist richtig?|Gehen Sie bis zur Kreuzung, dann links."]}
+{"id":"a2-ex-20-01","meaning":["20|fill|Wollen wir heute Abend ins Kino ___?|gehen"]}
+{"id":"a2-ex-20-02","meaning":["20|choice|Dein Freund fragt: „Wollen wir morgen schwimmen gehen?“ Du hast Zeit und Lust. Welche Antwort passt?|Ja, gern. Gute Idee!"]}
+{"id":"a2-ex-20-03","meaning":["20|order|Bilde den Satz.|Wie wäre es mit einem Kaffee?"]}
+{"id":"a2-ex-20-04","meaning":["20|fill|Was ___ du am Samstag vor?|hast"]}
+{"id":"a2-ex-20-05","meaning":["20|choice|Welcher Satz ist richtig?|Ich habe am Sonntag nichts vor."]}
+{"id":"a2-ex-20-06","meaning":["20|order|Bilde den Satz.|Übermorgen plane ich eine Party."]}
+{"id":"a2-ex-20-07","meaning":["20|fill|Ich bleibe zu Hause, ___ ich krank bin.|weil"]}
+{"id":"a2-ex-20-08","meaning":["20|choice|Welcher Satz ist richtig?|Ich bin müde, deshalb gehe ich nach Hause."]}
+{"id":"b1-ex-21-01","meaning":["21|choice|Bringe die Sätze in die richtige Reihenfolge: (1) Schließlich holte mich mein Bruder ab. (2) Ich landete am Abend in Frankfurt. (3) Dann nahm ich den Zug nach Kassel.|2 – 3 – 1"]}
+{"id":"b1-ex-21-02","meaning":["21|choice|Welcher Satz ist richtig?|Dann nahm ich den Zug."]}
+{"id":"b1-ex-21-03","meaning":["21|order|Bilde den Satz.|Ich lief eine Stunde durch den Flughafen."]}
+{"id":"b1-ex-21-04","meaning":["21|fill|Als ich aufwachte, ___ der Zug schon in Göttingen.|stand"]}
+{"id":"b1-ex-21-05","meaning":["21|choice|Welche kleine Geschichte ist richtig und logisch erzählt?|Zuerst ging ich zum Bahnhof. Bevor ich den Zug nahm, kaufte ich eine Fahrkarte. Dann fuhr ich nach Köln."]}
+{"id":"b1-ex-21-06","meaning":["21|choice|Welcher Satz ist richtig?|Seitdem ich in Berlin wohne, lerne ich Deutsch."]}
+{"id":"b1-ex-21-07","meaning":["21|order|Bilde den Satz.|Bevor ich ging, rief ich an."]}
+{"id":"b1-ex-21-08","meaning":["21|choice|Zwei Dinge passierten gleichzeitig. Welches Wort passt? „___ ich schlief, kam er nach Hause.“|Während"]}
+{"id":"b1-ex-21-09","meaning":["21|fill|Gestern bin ich spät nach Hause ___.|gekommen"]}
+{"id":"b1-ex-21-10","meaning":["21|order|Bilde den Satz.|Ich war müde, weil ich schlecht geschlafen habe."]}
+{"id":"b1-ex-22-01","meaning":["22|fill|Ich gehe spazieren, ___ es regnet.|obwohl"]}
+{"id":"b1-ex-22-02","meaning":["22|choice|Welcher Satz ist richtig?|Ich bleibe hier, obwohl die Miete hoch ist."]}
+{"id":"b1-ex-22-03","meaning":["22|order|Bilde den Satz.|Zwar ist die Wohnung klein, aber hell."]}
+{"id":"b1-ex-22-04","meaning":["22|choice|Welcher kleine Text ist richtig und logisch?|Das Zimmer ist klein. Obwohl es teuer ist, nehme ich es. Trotzdem suche ich weiter."]}
+{"id":"b1-ex-22-05","meaning":["22|fill|Je länger ich hier wohne, ___ besser gefällt es mir.|desto"]}
+{"id":"b1-ex-22-06","meaning":["22|choice|Das Zimmer ist weder groß ___ hell.|noch"]}
+{"id":"b1-ex-22-07","meaning":["22|order|Bilde den Satz.|Je älter ich werde, desto ruhiger werde ich."]}
+{"id":"b1-ex-22-08","meaning":["22|choice|Welcher Satz ist richtig?|Er wohnt in einem kleinen Dorf."]}
+{"id":"b1-ex-22-09","meaning":["22|fill|Es regnet stark. ___ bleibe ich heute zu Hause.|Deshalb"]}
+{"id":"b1-ex-22-10","meaning":["22|choice|Im Vergleich zu Berlin ist Leipzig ___.|kleiner"]}
+{"id":"b1-ex-23-01","meaning":["23|fill|Das ist der Kollege, ___ mir bei der Arbeit hilft.|der"]}
+{"id":"b1-ex-23-02","meaning":["23|choice|Welcher Satz ist richtig?|Ich suche einen Chef, den alle respektieren."]}
+{"id":"b1-ex-23-03","meaning":["23|order|Bilde den Satz.|Ich habe eine Kollegin, die sehr hilfsbereit ist."]}
+{"id":"b1-ex-23-04","meaning":["23|choice|Welcher kleine Text ist richtig?|Ich arbeite in einer Firma. Die Firma, die Möbel baut, sitzt in Kassel. Mein Chef ist ein Mann, den alle mögen."]}
+{"id":"b1-ex-23-05","meaning":["23|fill|Es ist wichtig, pünktlich ___ sein.|zu"]}
+{"id":"b1-ex-23-06","meaning":["23|choice|Welcher Satz ist richtig?|Ich versuche, früh aufzustehen."]}
+{"id":"b1-ex-23-07","meaning":["23|order|Bilde den Satz.|Sie liest die Anzeige, um die Voraussetzungen zu prüfen."]}
+{"id":"b1-ex-23-08","meaning":["23|choice|Welcher Satz ist richtig?|Ich kann gut im Team arbeiten."]}
+{"id":"b1-ex-23-09","meaning":["23|fill|Ich suche eine ___ Stelle.|neue"]}
+{"id":"b1-ex-23-10","meaning":["23|choice|Welcher Satz ist richtig?|Gestern habe ich die Unterlagen eingereicht."]}
+{"id":"b1-ex-24-01","meaning":["24|fill|Der Müll ___ jeden Montag abgeholt.|wird"]}
+{"id":"b1-ex-24-02","meaning":["24|choice|Welcher Satz ist richtig?|Die Fenster werden gestrichen."]}
+{"id":"b1-ex-24-03","meaning":["24|order|Bilde den Satz.|Die Heizung wird morgen repariert."]}
+{"id":"b1-ex-24-04","meaning":["24|choice|Welcher kleine Text ist richtig?|Die Wohnung wird im Mai renoviert. Die Zimmer werden vor dem Einzug gestrichen. Der Müll wird getrennt."]}
+{"id":"b1-ex-24-05","meaning":["24|fill|Wir suchen ___ Zimmer in ruhiger Lage.|helle"]}
+{"id":"b1-ex-24-06","meaning":["24|choice|Welcher Satz ist richtig?|Im Keller ist kalte Luft."]}
+{"id":"b1-ex-24-07","meaning":["24|order|Bilde den Satz.|Er trinkt nie kalten Kaffee."]}
+{"id":"b1-ex-24-08","meaning":["24|choice|Welcher Satz ist richtig?|Im Altbau gibt es oft Wohnungen mit dicken Wänden."]}
+{"id":"b1-ex-24-09","meaning":["24|fill|Ich ___ die Umzugskartons in den Keller.|stelle"]}
+{"id":"b1-ex-24-10","meaning":["24|choice|Welcher Satz ist richtig?|Wenn der Wasserhahn undicht ist, rufe ich den Hausmeister an."]}
+{"id":"b1-ex-25-01","meaning":["25|fill|An deiner Stelle ___ ich früher ins Bett gehen.|würde"]}
+{"id":"b1-ex-25-02","meaning":["25|choice|Welcher Satz ist richtig?|Du solltest mehr Gemüse essen."]}
+{"id":"b1-ex-25-03","meaning":["25|order|Bilde den Satz.|Du könntest abends einen Spaziergang machen."]}
+{"id":"b1-ex-25-04","meaning":["25|choice|Welcher kleine Text ist richtig?|An deiner Stelle würde ich mit ihm reden. Du solltest ehrlich sein. Es wäre gut, ruhig zu bleiben."]}
+{"id":"b1-ex-25-05","meaning":["25|fill|Ich putze ___ jeden Abend die Zähne.|mir"]}
+{"id":"b1-ex-25-06","meaning":["25|choice|Welcher Satz ist richtig?|Hast du dir beim Sport wehgetan?"]}
+{"id":"b1-ex-25-07","meaning":["25|order|Bilde den Satz.|Sie nimmt sich am Wochenende viel Zeit."]}
+{"id":"b1-ex-25-08","meaning":["25|choice|Welcher Satz ist richtig?|Wir merken uns den Weg."]}
+{"id":"b1-ex-25-09","meaning":["25|fill|Anna, ___ bitte mehr Obst!|iss"]}
+{"id":"b1-ex-25-10","meaning":["25|choice|Welcher Satz ist richtig?|Die Praxis wird um acht Uhr geöffnet."]}
+{"id":"b1-ex-26-01","meaning":["26|fill|Das Handy muss repariert ___.|werden"]}
+{"id":"b1-ex-26-02","meaning":["26|choice|Welcher Satz ist richtig?|Der Artikel wurde gestern veröffentlicht."]}
+{"id":"b1-ex-26-03","meaning":["26|order|Bilde den Satz.|Das Passwort muss geändert werden."]}
+{"id":"b1-ex-26-04","meaning":["26|fill|Ich ___ mein Handy reparieren.|lasse"]}
+{"id":"b1-ex-26-05","meaning":["26|choice|Welcher Satz ist richtig?|Sie lässt ihr Fahrrad reparieren."]}
+{"id":"b1-ex-26-06","meaning":["26|fill|Tom sagt: „Ich lese die Zeitung.“ – Tom sagt, dass ___ die Zeitung liest.|er"]}
+{"id":"b1-ex-26-07","meaning":["26|order|Bilde den Satz.|Sie fragte, ob ich die Meldung gelesen habe."]}
+{"id":"b1-ex-26-08","meaning":["26|choice|Welcher kleine Text ist richtig?|Laut dem Bericht kommen mehr Besucher. Es heißt, dass die Bibliothek länger geöffnet ist. Jan sagt, dass er die Meldung gelesen hat."]}
+{"id":"b1-ex-26-09","meaning":["26|fill|Das ist der Film, ___ ich gestern gesehen habe.|den"]}
+{"id":"b1-ex-26-10","meaning":["26|choice|Welcher Satz ist richtig?|Die App wird morgen aktualisiert."]}
+{"id":"b1-ex-27-01","meaning":["27|fill|Wenn ich mehr Geld ___, würde ich ein neues Handy kaufen.|hätte"]}
+{"id":"b1-ex-27-02","meaning":["27|choice|Welcher Satz ist richtig?|Wenn ich du wäre, würde ich das Gerät zurückgeben."]}
+{"id":"b1-ex-27-03","meaning":["27|order|Bilde den Satz.|Könnten Sie mir bitte den Betrag erstatten?"]}
+{"id":"b1-ex-27-04","meaning":["27|choice|Welcher kleine Text ist richtig?|Ich wünschte, ich hätte mehr Geld. Wenn ich mehr Geld hätte, würde ich sparen. Dann wäre ich ruhiger."]}
+{"id":"b1-ex-27-05","meaning":["27|fill|Wegen ___ Defekts rufe ich den Händler an.|des"]}
+{"id":"b1-ex-27-06","meaning":["27|choice|Welcher Satz ist richtig?|Trotz des Regens gehen wir einkaufen."]}
+{"id":"b1-ex-27-07","meaning":["27|order|Bilde den Satz.|Während der Öffnungszeiten ist der Kundendienst erreichbar."]}
+{"id":"b1-ex-27-08","meaning":["27|fill|Statt ___ Geschenks bekomme ich einen Gutschein.|eines"]}
+{"id":"b1-ex-27-09","meaning":["27|choice|Welcher Satz ist richtig?|An deiner Stelle würde ich den Preis vergleichen."]}
+{"id":"b1-ex-27-10","meaning":["27|fill|Das Gerät muss ersetzt ___.|werden"]}
+{"id":"b1-ex-28-01","meaning":["28|fill|Nächstes Jahr ___ es mehr Studienplätze geben.|wird"]}
+{"id":"b1-ex-28-02","meaning":["28|choice|Welcher Satz drückt eine Vermutung aus?|Er wird wohl krank sein."]}
+{"id":"b1-ex-28-03","meaning":["28|order|Bilde den Satz.|Ich werde die Prüfung wohl bestehen."]}
+{"id":"b1-ex-28-04","meaning":["28|fill|___ ich die Prüfung vielleicht nicht bestehe, wiederhole ich sie im Herbst.|Falls"]}
+{"id":"b1-ex-28-05","meaning":["28|choice|Welcher Satz ist richtig?|Solange ich studiere, wohne ich bei meinen Eltern."]}
+{"id":"b1-ex-28-06","meaning":["28|fill|Sie träumt ___ einem Auslandsjahr.|von"]}
+{"id":"b1-ex-28-07","meaning":["28|order|Bilde den Satz.|Wir kümmern uns um die Anmeldung."]}
+{"id":"b1-ex-28-08","meaning":["28|choice|Welcher kleine Text ist richtig?|Worauf wartest du? Ich warte auf die Antwort. Darauf hoffe ich schon lange."]}
+{"id":"b1-ex-28-09","meaning":["28|fill|Es ist wichtig, regelmäßig ___ lernen.|zu"]}
+{"id":"b1-ex-28-10","meaning":["28|choice|Welcher Satz ist richtig?|Wenn ich müde bin, mache ich eine Pause."]}
+{"id":"b1-ex-29-01","meaning":["29|fill|Das ist der Kollege, ___ ich oft helfe.|dem"]}
+{"id":"b1-ex-29-02","meaning":["29|choice|Welcher Satz ist richtig?|Die Stadt, in der ich wohne, ist klein."]}
+{"id":"b1-ex-29-03","meaning":["29|order|Bilde den Satz.|Das ist die Freundin, mit der ich reise."]}
+{"id":"b1-ex-29-04","meaning":["29|fill|Die Leute, bei ___ wir wohnen, sind sehr nett.|denen"]}
+{"id":"b1-ex-29-05","meaning":["29|fill|Nachdem wir angekommen ___, sind wir essen gegangen.|waren"]}
+{"id":"b1-ex-29-06","meaning":["29|choice|Welcher Satz ist richtig?|Nachdem ich gegessen hatte, bin ich gegangen."]}
+{"id":"b1-ex-29-07","meaning":["29|order|Bilde den Satz.|Nachdem sie die Koffer gepackt hatte, hat sie ein Taxi gerufen."]}
+{"id":"b1-ex-29-08","meaning":["29|choice|Welcher Satz sagt dasselbe wie: „Das ist das Auto meines Bruders“?|Das Auto gehört meinem Bruder."]}
+{"id":"b1-ex-29-09","meaning":["29|choice|Welcher Satz erzählt von der Vergangenheit richtig?|Letzten Sommer waren wir in Dresden."]}
+{"id":"b1-ex-29-10","meaning":["29|fill|Die Freunde, ___ ich besucht habe, wohnen in Leipzig.|die"]}
+{"id":"b1-ex-30-01","meaning":["30|fill|Wir müssen heute eine Entscheidung ___.|treffen"]}
+{"id":"b1-ex-30-02","meaning":["30|choice|Welcher Satz ist richtig?|Ich nehme morgen Kontakt auf."]}
+{"id":"b1-ex-30-03","meaning":["30|order|Bilde den Satz.|Der Verein stellt den Raum zur Verfügung."]}
+{"id":"b1-ex-30-04","meaning":["30|fill|Wir sammeln Spenden, ___ die Kinder einen Spielplatz bekommen.|damit"]}
+{"id":"b1-ex-30-05","meaning":["30|choice|In welchem Satz steht im zweiten Teil die Folge (das Ergebnis)?|Es hat geregnet, sodass das Fest ausgefallen ist."]}
+{"id":"b1-ex-30-06","meaning":["30|order|Bilde den Satz.|Es war so laut, dass wir nichts verstanden haben."]}
+{"id":"b1-ex-30-07","meaning":["30|fill|___ ist der Platz zentral. Zweitens ist er ruhig.|Erstens"]}
+{"id":"b1-ex-30-08","meaning":["30|choice|Welcher Text ist logisch?|Es gibt Kritik. Dennoch machen viele mit."]}
+{"id":"b1-ex-30-09","meaning":["30|choice|Welcher Satz ist richtig?|Obwohl es regnet, kommen viele Nachbarn."]}
+{"id":"b1-ex-30-10","meaning":["30|fill|Der Spielplatz ___ gerade von Freiwilligen gebaut.|wird"]}
+{"id":"b1-ex-31-01","meaning":["31|fill|Ich möchte Sie bitten, den Antrag bis Freitag ___ bearbeiten.|zu"]}
+{"id":"b1-ex-31-02","meaning":["31|choice|Sie schreiben an ein Amt. Welcher Satz passt?|Könnten Sie mir bitte mitteilen, wann das Amt geöffnet ist?"]}
+{"id":"b1-ex-31-03","meaning":["31|order|Bilde den Satz.|Ich bitte um eine schriftliche Bestätigung."]}
+{"id":"b1-ex-31-04","meaning":["31|choice|Welche Anrede passt zu einem Brief an ein Amt, wenn Sie den Namen nicht kennen?|Sehr geehrte Damen und Herren,"]}
+{"id":"b1-ex-31-05","meaning":["31|fill|Der Antrag ___ gerade von der Behörde bearbeitet.|wird"]}
+{"id":"b1-ex-31-06","meaning":["31|choice|Welcher Satz ist die richtige Passiv-Form von „Die Behörde prüft die Unterlagen“?|Die Unterlagen werden von der Behörde geprüft."]}
+{"id":"b1-ex-31-07","meaning":["31|order|Bilde den Satz.|Das Formular muss bis Freitag eingereicht werden."]}
+{"id":"b1-ex-31-08","meaning":["31|fill|Die Tür ist zu: Das Amt ___ heute geschlossen.|ist"]}
+{"id":"b1-ex-31-09","meaning":["31|choice|Welcher Satz ist richtig?|Wenn ich mehr Zeit hätte, würde ich persönlich kommen."]}
+{"id":"b1-ex-31-10","meaning":["31|fill|Die Unterlagen ___ morgen per Post geschickt.|werden"]}
+{"id":"b1-ex-32-01","meaning":["32|fill|Ich lerne jeden Tag, ___ die Prüfung zu bestehen.|um"]}
+{"id":"b1-ex-32-02","meaning":["32|choice|Welcher Satz ist richtig?|Ich weiß nicht, ob er heute kommt."]}
+{"id":"b1-ex-32-03","meaning":["32|fill|___ ich 2019 in Berlin war, habe ich viel gesehen.|Als"]}
+{"id":"b1-ex-32-04","meaning":["32|choice|Welcher Satz ist richtig?|Obwohl es regnet, gehen wir zum Fest."]}
+{"id":"b1-ex-32-05","meaning":["32|order|Bilde den Satz.|Ich habe es ihm gestern gegeben."]}
+{"id":"b1-ex-32-06","meaning":["32|order|Bilde den Satz.|Er muss das Formular heute noch ausfüllen."]}
+{"id":"b1-ex-32-07","meaning":["32|order|Bilde den Satz.|Wir fahren morgen mit dem Zug nach Leipzig."]}
+{"id":"b1-ex-32-08","meaning":["32|choice|Welcher Satz ist richtig?|Ich gebe es ihm."]}
+{"id":"b1-ex-32-09","meaning":["32|fill|Das Formular ___ gerade ausgefüllt.|wird"]}
+{"id":"b1-ex-32-10","meaning":["32|choice|Welcher Satz ist richtig?|Das ist der Kollege, mit dem ich arbeite."]}
+{"id":"b1-ex-301-01","meaning":["301|fill|Gestern ___ wir einen Film im Kino.|sahen"]}
+{"id":"b1-ex-301-02","meaning":["301|fill|Mein Bruder ___ früher in einer Bäckerei.|arbeitete"]}
+{"id":"b1-ex-301-03","meaning":["301|fill|Wir ___ lange auf den Bus.|warteten"]}
+{"id":"b1-ex-301-04","meaning":["301|choice|Welche Form ist richtig? „kommen“ — Präteritum, ich …|kam"]}
+{"id":"b1-ex-301-05","meaning":["301|choice|Welcher Satz ist richtig?|Dann fuhren wir nach Köln."]}
+{"id":"b1-ex-301-06","meaning":["301|choice|Wo benutzt man das Präteritum besonders häufig?|in geschriebenen Erzählungen und Berichten"]}
+{"id":"b1-ex-301-07","meaning":["301|order|Bilde den Satz.|Ich ging gestern früh ins Bett."]}
+{"id":"b1-ex-301-08","meaning":["301|order|Bilde den Satz.|Sie schrieb ihm einen langen Brief."]}
+{"id":"b1-ex-302-01","meaning":["302|fill|Als ich ankam, ___ der Film schon begonnen.|hatte"]}
+{"id":"b1-ex-302-02","meaning":["302|fill|Nachdem wir gegessen ___, gingen wir spazieren.|hatten"]}
+{"id":"b1-ex-302-03","meaning":["302|fill|Er ___ schon nach Hause gegangen, als ich anrief.|war"]}
+{"id":"b1-ex-302-04","meaning":["302|choice|Welcher Satz ist richtig?|Nachdem sie gegessen hatte, ging sie nach Hause."]}
+{"id":"b1-ex-302-05","meaning":["302|choice|Was passierte zuerst? „Ich hatte gegessen, dann rief er an.“|Ich habe gegessen."]}
+{"id":"b1-ex-302-06","meaning":["302|choice|Welche Form ist richtig? „aufstehen“ im Plusquamperfekt: Er … schon …|war … aufgestanden"]}
+{"id":"b1-ex-302-07","meaning":["302|order|Bilde den Satz.|Ich war müde, weil ich schlecht geschlafen hatte."]}
+{"id":"b1-ex-302-08","meaning":["302|order|Bilde den Satz.|Als ich kam, war der Zug schon abgefahren."]}
+{"id":"b1-ex-303-01","meaning":["303|fill|Letztes Jahr ___ ich nach Spanien.|reiste"]}
+{"id":"b1-ex-303-02","meaning":["303|fill|Nächste Woche ___ ich meine Eltern besuchen.|werde"]}
+{"id":"b1-ex-303-03","meaning":["303|fill|Ich ___ schon gegessen, bevor er anrief.|hatte"]}
+{"id":"b1-ex-303-04","meaning":["303|choice|Welche Zeitform passt? „Morgen ___ ich zum Arzt.“|gehe"]}
+{"id":"b1-ex-303-05","meaning":["303|choice|Welcher Satz sagt eine Vermutung über die Zukunft?|Es wird morgen regnen."]}
+{"id":"b1-ex-303-06","meaning":["303|choice|Welcher Satz ist richtig?|Als er kam, hatte ich schon gegessen."]}
+{"id":"b1-ex-303-07","meaning":["303|order|Bilde den Satz.|Früher wohnten wir in einem kleinen Dorf."]}
+{"id":"b1-ex-303-08","meaning":["303|order|Bilde den Satz.|In zehn Jahren werden wir anders leben."]}
+{"id":"b1-ex-304-01","meaning":["304|fill|Morgen ___ es regnen.|wird"]}
+{"id":"b1-ex-304-02","meaning":["304|fill|In Zukunft ___ viele Menschen mit Robotern arbeiten.|werden"]}
+{"id":"b1-ex-304-03","meaning":["304|fill|Er ist nicht da. Er wird ___ krank sein.|wohl"]}
+{"id":"b1-ex-304-04","meaning":["304|choice|Welcher Satz ist richtig?|Ich werde dich morgen anrufen."]}
+{"id":"b1-ex-304-05","meaning":["304|choice|Was drückt „Er wird wohl schlafen“ aus?|eine Vermutung"]}
+{"id":"b1-ex-304-06","meaning":["304|choice|Welche Form ist richtig? „du“ im Futur I:|du wirst kommen"]}
+{"id":"b1-ex-304-07","meaning":["304|order|Bilde den Satz.|Die Preise werden weiter steigen."]}
+{"id":"b1-ex-304-08","meaning":["304|order|Bilde den Satz.|Wirst du nächstes Jahr umziehen?"]}
+{"id":"b1-ex-305-01","meaning":["305|fill|Ich ärgere mich ___ den Lärm.|über"]}
+{"id":"b1-ex-305-02","meaning":["305|fill|Er träumt ___ einem Urlaub am Meer.|von"]}
+{"id":"b1-ex-305-03","meaning":["305|fill|Wir haben uns ___ unseren Nachbarn verabredet.|mit"]}
+{"id":"b1-ex-305-04","meaning":["305|choice|Welcher Satz ist richtig?|Sie kümmert sich um ihre Eltern."]}
+{"id":"b1-ex-305-05","meaning":["305|choice|Welcher Kasus steht nach „träumen von“?|Dativ"]}
+{"id":"b1-ex-305-06","meaning":["305|choice|Welcher Satz ist richtig?|Ich entschuldige mich bei dir für den Fehler."]}
+{"id":"b1-ex-305-07","meaning":["305|order|Bilde den Satz.|Sie hat sich in ihren Kollegen verliebt."]}
+{"id":"b1-ex-305-08","meaning":["305|order|Bilde den Satz.|Wir diskutieren oft über Politik."]}
+{"id":"b1-ex-306-01","meaning":["306|fill|Wir müssen heute eine Entscheidung ___.|treffen"]}
+{"id":"b1-ex-306-02","meaning":["306|fill|Bitte ___ Sie bis Freitag einen Antrag.|stellen"]}
+{"id":"b1-ex-306-03","meaning":["306|fill|Er ___ Kontakt zu dem Kunden auf.|nimmt"]}
+{"id":"b1-ex-306-04","meaning":["306|choice|Welche Verbindung ist richtig?|Verantwortung übernehmen"]}
+{"id":"b1-ex-306-05","meaning":["306|choice|Was bedeutet „eine Entscheidung treffen“ mit einem Verb?|sich entscheiden"]}
+{"id":"b1-ex-306-06","meaning":["306|choice|Welcher Satz ist richtig?|Bitte nehmen Sie Rücksicht auf Ihre Nachbarn."]}
+{"id":"b1-ex-306-07","meaning":["306|order|Bilde den Satz.|Ich nehme morgen Kontakt mit der Firma auf."]}
+{"id":"b1-ex-306-08","meaning":["306|order|Bilde den Satz.|Der Chef gibt uns bald Bescheid."]}
+{"id":"b1-ex-307-01","meaning":["307|fill|___ ich esse, wasche ich die Hände.|Bevor"]}
+{"id":"b1-ex-307-02","meaning":["307|fill|Nachdem ich gegessen ___, gehe ich spazieren.|habe"]}
+{"id":"b1-ex-307-03","meaning":["307|fill|Nachdem er den Brief gelesen ___, rief er an.|hatte"]}
+{"id":"b1-ex-307-04","meaning":["307|choice|Welcher Satz ist richtig?|Bevor ich nach Hause gehe, kaufe ich ein."]}
+{"id":"b1-ex-307-05","meaning":["307|choice|Was passiert zuerst? „Bevor er schläft, liest er.“|Er liest."]}
+{"id":"b1-ex-307-06","meaning":["307|choice|Welche Zeitform steht nach „nachdem“, wenn der Hauptsatz im Präsens steht?|Perfekt"]}
+{"id":"b1-ex-307-07","meaning":["307|order|Bilde den Satz.|Bevor du gehst, mach bitte das Licht aus."]}
+{"id":"b1-ex-307-08","meaning":["307|order|Bilde den Satz.|Nachdem wir angekommen waren, riefen wir an."]}
+{"id":"b1-ex-308-01","meaning":["308|fill|Ich gehe zur Arbeit, ___ ich krank bin.|obwohl"]}
+{"id":"b1-ex-308-02","meaning":["308|fill|Obwohl es kalt ___, gehen wir spazieren.|ist"]}
+{"id":"b1-ex-308-03","meaning":["308|fill|Er hat die Stelle bekommen, obwohl er keine Erfahrung ___.|hatte"]}
+{"id":"b1-ex-308-04","meaning":["308|choice|Welcher Satz ist richtig?|Obwohl er müde ist, arbeitet er weiter."]}
+{"id":"b1-ex-308-05","meaning":["308|choice|Welches Wort drückt einen Gegensatz zur Erwartung aus?|obwohl"]}
+{"id":"b1-ex-308-06","meaning":["308|choice|Was passt? „Sie bleibt zu Hause, … sie krank ist.“|weil"]}
+{"id":"b1-ex-308-07","meaning":["308|order|Bilde den Satz.|Obwohl es regnet, gehen wir spazieren."]}
+{"id":"b1-ex-308-08","meaning":["308|order|Bilde den Satz.|Er lächelt, obwohl er müde ist."]}
+{"id":"b1-ex-309-01","meaning":["309|fill|___ ich koche, hört mein Mann Musik.|Während"]}
+{"id":"b1-ex-309-02","meaning":["309|fill|Ich lerne Vokabeln, während ich im Bus ___.|fahre"]}
+{"id":"b1-ex-309-03","meaning":["309|fill|Während wir ___, klingelte das Telefon.|aßen"]}
+{"id":"b1-ex-309-04","meaning":["309|choice|Welcher Satz ist richtig?|Während die Kinder spielen, kann ich arbeiten."]}
+{"id":"b1-ex-309-05","meaning":["309|choice|Was drückt „während“ in „Er liebt Sport, während ich lieber lese“ aus?|einen Gegensatz"]}
+{"id":"b1-ex-309-06","meaning":["309|choice|Welche Form ist richtig?|Während ich aß, rief er an."]}
+{"id":"b1-ex-309-07","meaning":["309|order|Bilde den Satz.|Sie telefoniert, während sie spazieren geht."]}
+{"id":"b1-ex-309-08","meaning":["309|order|Bilde den Satz.|Während ich lerne, hört er Musik."]}
+{"id":"b1-ex-310-01","meaning":["310|fill|___ ich hier wohne, lerne ich Deutsch.|Seitdem"]}
+{"id":"b1-ex-310-02","meaning":["310|fill|Ich warte, ___ du kommst.|bis"]}
+{"id":"b1-ex-310-03","meaning":["310|fill|Seitdem sie umgezogen ___, sieht sie Freunde seltener.|ist"]}
+{"id":"b1-ex-310-04","meaning":["310|choice|Welcher Satz ist richtig?|Ich bleibe hier, bis der Bus kommt."]}
+{"id":"b1-ex-310-05","meaning":["310|choice|Welcher Satz ist richtig?|Seitdem er Vater ist, schläft er weniger."]}
+{"id":"b1-ex-310-06","meaning":["310|choice|Was drückt „seitdem“ aus?|den Beginn einer Zeit bis heute"]}
+{"id":"b1-ex-310-07","meaning":["310|order|Bilde den Satz.|Bleib bitte, bis ich zurück bin."]}
+{"id":"b1-ex-310-08","meaning":["310|order|Bilde den Satz.|Seitdem ich arbeite, habe ich weniger Zeit."]}
+{"id":"b1-ex-311-01","meaning":["311|fill|Ich habe vor, nächstes Jahr ___.|umzuziehen"]}
+{"id":"b1-ex-311-02","meaning":["311|fill|Es ist wichtig, regelmäßig ___ üben.|zu"]}
+{"id":"b1-ex-311-03","meaning":["311|fill|Er hat vergessen, den Termin ___.|abzusagen"]}
+{"id":"b1-ex-311-04","meaning":["311|choice|Welcher Satz ist richtig?|Ich muss heute länger arbeiten."]}
+{"id":"b1-ex-311-05","meaning":["311|choice|Wo steht „zu“ bei trennbaren Verben?|zwischen Präfix und Verb"]}
+{"id":"b1-ex-311-06","meaning":["311|choice|Welcher Satz ist richtig?|Hast du Lust, mit uns zu essen?"]}
+{"id":"b1-ex-311-07","meaning":["311|order|Bilde den Satz.|Ich hoffe, bald eine Wohnung zu finden."]}
+{"id":"b1-ex-311-08","meaning":["311|order|Bilde den Satz.|Es ist schwer, früh aufzustehen."]}
+{"id":"b1-ex-312-01","meaning":["312|fill|Er spart Geld, ___ ein Auto zu kaufen.|um"]}
+{"id":"b1-ex-312-02","meaning":["312|fill|Sie ruft ihn an, ___ er pünktlich kommt.|damit"]}
+{"id":"b1-ex-312-03","meaning":["312|fill|Ich schreibe alles auf, damit ich nichts ___.|vergesse"]}
+{"id":"b1-ex-312-04","meaning":["312|choice|Welcher Satz ist richtig?|Ich lerne Deutsch, um hier zu arbeiten."]}
+{"id":"b1-ex-312-05","meaning":["312|choice|Wann braucht man „damit“?|wenn die Subjekte verschieden sind"]}
+{"id":"b1-ex-312-06","meaning":["312|choice|Welche Position hat das Verb im damit-Satz?|am Ende"]}
+{"id":"b1-ex-312-07","meaning":["312|order|Bilde den Satz.|Um gesund zu bleiben, treibt sie Sport."]}
+{"id":"b1-ex-312-08","meaning":["312|order|Bilde den Satz.|Ich gebe dir meine Nummer, damit du mich anrufen kannst."]}
+{"id":"b1-ex-313-01","meaning":["313|fill|Je länger ich hier wohne, ___ besser gefällt es mir.|desto"]}
+{"id":"b1-ex-313-02","meaning":["313|choice|Das Zimmer ist weder groß ___ hell.|noch"]}
+{"id":"b1-ex-313-03","meaning":["313|order|Bilde den Satz.|Je älter ich werde, desto ruhiger werde ich."]}
+{"id":"b1-ex-313-04","meaning":["313|fill|Sie hat ___ Zeit noch Geld für einen Urlaub.|weder"]}
+{"id":"b1-ex-313-05","meaning":["313|choice|Welcher Satz ist richtig?|Sowohl mein Bruder als auch meine Schwester wohnen in Berlin."]}
+{"id":"b1-ex-313-06","meaning":["313|choice|Was bedeutet „entweder … oder“?|eine von zwei Möglichkeiten"]}
+{"id":"b1-ex-313-07","meaning":["313|order|Bilde den Satz.|Entweder fahren wir mit dem Zug, oder wir nehmen das Auto."]}
+{"id":"b1-ex-313-08","meaning":["313|fill|Nicht nur die Preise, ___ auch die Mieten sind gestiegen.|sondern"]}
+{"id":"b1-ex-314-01","meaning":["314|fill|___ ist der Platz zentral. Zweitens ist er ruhig.|Erstens"]}
+{"id":"b1-ex-314-02","meaning":["314|choice|Welcher Text ist logisch?|Es gibt Kritik. Dennoch machen viele mit."]}
+{"id":"b1-ex-314-03","meaning":["314|fill|Es regnet. ___ nehme ich einen Schirm mit.|Deshalb"]}
+{"id":"b1-ex-314-04","meaning":["314|fill|Der Verein ist klein. ___ machen viele Leute mit.|Dennoch"]}
+{"id":"b1-ex-314-05","meaning":["314|fill|Ich muss lernen, ___ bestehe ich die Prüfung nicht.|sonst"]}
+{"id":"b1-ex-314-06","meaning":["314|choice|Welcher Satz ist richtig?|Außerdem hilft der Verein auch älteren Menschen."]}
+{"id":"b1-ex-314-07","meaning":["314|choice|Welches Wort passt? „Das Wetter ist schlecht. ___ gehen wir spazieren.“|Trotzdem"]}
+{"id":"b1-ex-314-08","meaning":["314|order|Bilde den Satz.|Allerdings kostet der Kurs sehr viel Geld."]}
+{"id":"b1-ex-315-01","meaning":["315|fill|Das ist die Kollegin, ___ ich oft helfe.|der"]}
+{"id":"b1-ex-315-02","meaning":["315|fill|Die Nachbarn, ___ wir geholfen haben, wohnen im Erdgeschoss.|denen"]}
+{"id":"b1-ex-315-03","meaning":["315|fill|Das Kind, ___ das Fahrrad gehört, ist sieben Jahre alt.|dem"]}
+{"id":"b1-ex-315-04","meaning":["315|choice|Welcher Satz ist richtig?|Die Frau, der ich begegnet bin, ist Ärztin."]}
+{"id":"b1-ex-315-05","meaning":["315|choice|Wovon hängt die Form des Relativpronomens ab?|vom Bezugswort (Genus, Zahl) und vom Kasus im Relativsatz"]}
+{"id":"b1-ex-315-06","meaning":["315|choice|Welches Verb verlangt im Relativsatz den Dativ?|danken"]}
+{"id":"b1-ex-315-07","meaning":["315|order|Bilde den Satz.|Der Kollege, dem ich vertraue, hilft mir immer."]}
+{"id":"b1-ex-315-08","meaning":["315|order|Bilde den Satz.|Das sind die Leute, denen das Haus gehört."]}
+{"id":"b1-ex-316-01","meaning":["316|fill|Die Stadt, in ___ ich wohne, ist klein.|der"]}
+{"id":"b1-ex-316-02","meaning":["316|fill|Das ist die Freundin, mit ___ ich reise.|der"]}
+{"id":"b1-ex-316-03","meaning":["316|fill|Der Film, über ___ alle sprechen, ist neu.|den"]}
+{"id":"b1-ex-316-04","meaning":["316|choice|Welcher Satz ist richtig?|Das Land, in das ich reisen möchte, liegt am Meer."]}
+{"id":"b1-ex-316-05","meaning":["316|choice|Wo steht die Präposition im Relativsatz?|vor dem Relativpronomen"]}
+{"id":"b1-ex-316-06","meaning":["316|choice|Welche Form ist richtig? „die Leute, … denen wir reisen“|mit"]}
+{"id":"b1-ex-316-07","meaning":["316|order|Bilde den Satz.|Der Chef, auf den wir warten, kommt gleich."]}
+{"id":"b1-ex-316-08","meaning":["316|order|Bilde den Satz.|Das ist das Hotel, in dem wir übernachtet haben."]}
+{"id":"b1-ex-317-01","meaning":["317|fill|Alles, ___ mir wichtig ist, steht in diesem Brief.|was"]}
+{"id":"b1-ex-317-02","meaning":["317|fill|Ich komme aus Osch, ___ ich studiert habe.|wo"]}
+{"id":"b1-ex-317-03","meaning":["317|fill|Das ist das Schönste, ___ ich je gesehen habe.|was"]}
+{"id":"b1-ex-317-04","meaning":["317|choice|Welcher Satz ist richtig?|Er hat nichts gesagt, was mich überrascht hat."]}
+{"id":"b1-ex-317-05","meaning":["317|choice|Wann benutzt man „was“ im Relativsatz?|nach alles, nichts, etwas oder wenn sich der Satz auf den ganzen Hauptsatz bezieht"]}
+{"id":"b1-ex-317-06","meaning":["317|choice|Welche Ergänzung passt? „Dort, … früher ein Park war, steht jetzt ein Hotel.“|wo"]}
+{"id":"b1-ex-317-07","meaning":["317|order|Bilde den Satz.|Es gibt viel, was ich noch lernen möchte."]}
+{"id":"b1-ex-317-08","meaning":["317|order|Bilde den Satz.|Er hat bestanden, was mich sehr freut."]}
+{"id":"b1-ex-318-01","meaning":["318|fill|Der Müll ___ jeden Montag abgeholt.|wird"]}
+{"id":"b1-ex-318-02","meaning":["318|choice|Welcher Satz ist richtig?|Die Fenster werden gestrichen."]}
+{"id":"b1-ex-318-03","meaning":["318|order|Bilde den Satz.|Die Heizung wird morgen repariert."]}
+{"id":"b1-ex-318-04","meaning":["318|choice|Welcher kleine Text ist richtig?|Die Wohnung wird im Mai renoviert. Die Zimmer werden vor dem Einzug gestrichen. Der Müll wird getrennt."]}
+{"id":"b1-ex-318-05","meaning":["318|fill|Das Brot ___ jeden Morgen frisch gebacken.|wird"]}
+{"id":"b1-ex-318-06","meaning":["318|fill|Die Rechnungen ___ per E-Mail verschickt.|werden"]}
+{"id":"b1-ex-318-07","meaning":["318|choice|Wie lautet das Passiv von „Man repariert das Fahrrad“?|Das Fahrrad wird repariert."]}
+{"id":"b1-ex-318-08","meaning":["318|order|Bilde den Satz.|Hier wird nicht geraucht."]}
+{"id":"b1-ex-319-01","meaning":["319|fill|Das Haus ___ 1990 gebaut.|wurde"]}
+{"id":"b1-ex-319-02","meaning":["319|fill|Damals ___ viele Briefe geschrieben.|wurden"]}
+{"id":"b1-ex-319-03","meaning":["319|fill|Die Fabrik wurde von einem Unternehmer ___.|gegründet"]}
+{"id":"b1-ex-319-04","meaning":["319|choice|Welcher Satz ist richtig?|Der Bericht wurde gestern veröffentlicht."]}
+{"id":"b1-ex-319-05","meaning":["319|choice|Was ist das Passiv von „Ein Architekt baute das Haus“?|Das Haus wurde von einem Architekten gebaut."]}
+{"id":"b1-ex-319-06","meaning":["319|choice|Wovon hängt wurde/wurden ab?|vom Subjekt des Passivsatzes (Singular/Plural)"]}
+{"id":"b1-ex-319-07","meaning":["319|order|Bilde den Satz.|Früher wurde die Wäsche mit der Hand gewaschen."]}
+{"id":"b1-ex-319-08","meaning":["319|order|Bilde den Satz.|Die Straßen wurden nachts gereinigt."]}
+{"id":"b1-ex-320-01","meaning":["320|fill|Das Amt ___ heute geschlossen.|ist"]}
+{"id":"b1-ex-320-02","meaning":["320|fill|Die Zimmer ___ schon gebucht.|sind"]}
+{"id":"b1-ex-320-03","meaning":["320|fill|Der Antrag ___ gerade von der Behörde bearbeitet.|wird"]}
+{"id":"b1-ex-320-04","meaning":["320|choice|Welcher Satz beschreibt einen Zustand?|Die Tür ist geöffnet."]}
+{"id":"b1-ex-320-05","meaning":["320|choice|Welches Hilfsverb braucht das Zustandspassiv?|sein"]}
+{"id":"b1-ex-320-06","meaning":["320|choice|Welcher Satz ist richtig?|Die Rechnung ist schon bezahlt."]}
+{"id":"b1-ex-320-07","meaning":["320|order|Bilde den Satz.|Das Formular ist ausgefüllt und unterschrieben."]}
+{"id":"b1-ex-320-08","meaning":["320|order|Bilde den Satz.|Die Straße ist wegen Bauarbeiten gesperrt."]}
+{"id":"b1-ex-321-01","meaning":["321|fill|Wenn ich mehr Geld ___, würde ich ein neues Handy kaufen.|hätte"]}
+{"id":"b1-ex-321-02","meaning":["321|choice|Welcher Satz ist richtig?|Wenn ich du wäre, würde ich das Gerät zurückgeben."]}
+{"id":"b1-ex-321-03","meaning":["321|order|Bilde den Satz.|Könnten Sie mir bitte den Betrag erstatten?"]}
+{"id":"b1-ex-321-04","meaning":["321|choice|Welcher kleine Text ist richtig?|Ich wünschte, ich hätte mehr Geld. Wenn ich mehr Geld hätte, würde ich sparen. Dann wäre ich ruhiger."]}
+{"id":"b1-ex-321-05","meaning":["321|fill|Wenn ich reich ___, würde ich um die Welt reisen.|wäre"]}
+{"id":"b1-ex-321-06","meaning":["321|fill|Ich wünschte, ich ___ mehr Zeit.|hätte"]}
+{"id":"b1-ex-321-07","meaning":["321|choice|Welcher Satz drückt einen Wunsch aus?|Ich wünschte, ich könnte fliegen."]}
+{"id":"b1-ex-321-08","meaning":["321|order|Bilde den Satz.|Wenn ich mehr Zeit hätte, würde ich reisen."]}
+{"id":"b1-ex-322-01","meaning":["322|fill|An deiner Stelle ___ ich früher ins Bett gehen.|würde"]}
+{"id":"b1-ex-322-02","meaning":["322|fill|Wenn ich du ___, würde ich mit ihm sprechen.|wäre"]}
+{"id":"b1-ex-322-03","meaning":["322|fill|Du ___ mehr Gemüse essen.|solltest"]}
+{"id":"b1-ex-322-04","meaning":["322|choice|Welcher Satz ist richtig?|Du könntest abends einen Spaziergang machen."]}
+{"id":"b1-ex-322-05","meaning":["322|choice|Welcher Satz klingt wie ein höflicher Rat?|Du solltest mehr schlafen."]}
+{"id":"b1-ex-322-06","meaning":["322|choice|Wo steht das Verb im wenn-Satz mit Konjunktiv II?|am Ende"]}
+{"id":"b1-ex-322-07","meaning":["322|order|Bilde den Satz.|Wenn ich du wäre, würde ich warten."]}
+{"id":"b1-ex-322-08","meaning":["322|order|Bilde den Satz.|Du solltest mehr Wasser trinken."]}
+{"id":"b1-ex-323-01","meaning":["323|fill|Tom sagt: „Ich lese die Zeitung.“ – Tom sagt, dass ___ die Zeitung liest.|er"]}
+{"id":"b1-ex-323-02","meaning":["323|order|Bilde den Satz.|Sie fragte, ob ich die Meldung gelesen habe."]}
+{"id":"b1-ex-323-03","meaning":["323|choice|Welcher kleine Text ist richtig?|Laut dem Bericht kommen mehr Besucher. Es heißt, dass die Bibliothek länger geöffnet ist. Jan sagt, dass er die Meldung gelesen hat."]}
+{"id":"b1-ex-323-04","meaning":["323|fill|Sie fragte, ___ ich Zeit habe.|ob"]}
+{"id":"b1-ex-323-05","meaning":["323|fill|Er sagt, dass das Konzert um acht ___.|beginnt"]}
+{"id":"b1-ex-323-06","meaning":["323|choice|Welcher Satz ist richtig?|Lena sagt, dass sie müde ist."]}
+{"id":"b1-ex-323-07","meaning":["323|choice|Was steht nach „fragen“, wenn die direkte Frage kein Fragewort hat?|ob"]}
+{"id":"b1-ex-323-08","meaning":["323|order|Bilde den Satz.|Er fragte, wann das Update kommt."]}
+{"id":"b1-ex-324-01","meaning":["324|fill|Der Minister sagt, er ___ keine Zeit.|habe"]}
+{"id":"b1-ex-324-02","meaning":["324|fill|Die Zeitung berichtet, der Preis ___ gestiegen.|sei"]}
+{"id":"b1-ex-324-03","meaning":["324|fill|Sie sagt, sie ___ morgen.|komme"]}
+{"id":"b1-ex-324-04","meaning":["324|choice|Wo findet man Konjunktiv I besonders oft?|in Zeitungen und Nachrichten"]}
+{"id":"b1-ex-324-05","meaning":["324|choice|Welche Form ist richtig? „er“ + sein im Konjunktiv I:|er sei"]}
+{"id":"b1-ex-324-06","meaning":["324|choice|Was nimmt man, wenn die Konjunktiv-I-Form gleich dem Indikativ ist (sie kommen)?|Konjunktiv II"]}
+{"id":"b1-ex-324-07","meaning":["324|order|Bilde den Satz.|Er sagt, er habe keine Zeit."]}
+{"id":"b1-ex-324-08","meaning":["324|order|Bilde den Satz.|Die Firma erklärt, sie habe alle Anträge geprüft."]}
+{"id":"b1-ex-325-01","meaning":["325|fill|Das ist das Auto mein___ Bruders.|es"]}
+{"id":"b1-ex-325-02","meaning":["325|fill|Die Hauptstadt ___ Landes ist groß.|des"]}
+{"id":"b1-ex-325-03","meaning":["325|fill|Der Name ___ Stadt steht auf dem Plan.|der"]}
+{"id":"b1-ex-325-04","meaning":["325|choice|Welche Frage führt zum Genitiv?|Wessen?"]}
+{"id":"b1-ex-325-05","meaning":["325|choice|Welcher Satz ist richtig?|Die Meinung eines Freundes hat mir geholfen."]}
+{"id":"b1-ex-325-06","meaning":["325|choice|Wie sagt man im Gespräch oft statt „das Haus meiner Eltern“?|das Haus von meinen Eltern"]}
+{"id":"b1-ex-325-07","meaning":["325|order|Bilde den Satz.|Das ist der Computer meines Bruders."]}
+{"id":"b1-ex-325-08","meaning":["325|order|Bilde den Satz.|Die Qualität des Produkts hat mich überzeugt."]}
+{"id":"b1-ex-326-01","meaning":["326|choice|Welcher Satz ist richtig?|Er wohnt in einem kleinen Dorf."]}
+{"id":"b1-ex-326-02","meaning":["326|fill|Ich suche einen ___ Job. (neu)|neuen"]}
+{"id":"b1-ex-326-03","meaning":["326|fill|Wir wohnen in einer ___ Wohnung. (klein)|kleinen"]}
+{"id":"b1-ex-326-04","meaning":["326|fill|Mit dem ___ Auto sind wir gefahren. (neu)|neuen"]}
+{"id":"b1-ex-326-05","meaning":["326|fill|Das ist das Haus meiner ___ Nachbarin. (nett)|netten"]}
+{"id":"b1-ex-326-06","meaning":["326|choice|Welcher Satz ist richtig?|Ich helfe den netten Kolleginnen."]}
+{"id":"b1-ex-326-07","meaning":["326|choice|Welche Endung steht nach „des“ (Genitiv Singular)?|-en"]}
+{"id":"b1-ex-326-08","meaning":["326|order|Bilde den Satz.|Trotz des schlechten Wetters sind wir gewandert."]}
+{"id":"b1-ex-327-01","meaning":["327|fill|Ich kenne den ___ gut.|Studenten"]}
+{"id":"b1-ex-327-02","meaning":["327|fill|Wir helfen dem ___.|Kollegen"]}
+{"id":"b1-ex-327-03","meaning":["327|fill|Der Name des ___ ist Tim.|Jungen"]}
+{"id":"b1-ex-327-04","meaning":["327|choice|Welcher Satz ist richtig?|Ich habe einen neuen Nachbarn."]}
+{"id":"b1-ex-327-05","meaning":["327|choice|Welches Wort gehört zur N-Deklination?|der Polizist"]}
+{"id":"b1-ex-327-06","meaning":["327|choice|Wie lautet der Genitiv von „der Name“?|des Namens"]}
+{"id":"b1-ex-327-07","meaning":["327|order|Bilde den Satz.|Ich spreche mit dem Herrn dort."]}
+{"id":"b1-ex-327-08","meaning":["327|order|Bilde den Satz.|Die Polizei hat den Touristen gefunden."]}
+{"id":"b1-ex-328-01","meaning":["328|fill|Das ___ Wasser ist sehr heiß. (kochen)|kochende"]}
+{"id":"b1-ex-328-02","meaning":["328|fill|Wir haben das ___ Ei gegessen. (kochen)|gekochte"]}
+{"id":"b1-ex-328-03","meaning":["328|fill|Die ___ Preise machen vielen Sorgen. (steigen)|steigenden"]}
+{"id":"b1-ex-328-04","meaning":["328|choice|Wie bildet man Partizip I?|Infinitiv + d"]}
+{"id":"b1-ex-328-05","meaning":["328|choice|Welcher Ausdruck bedeutet „das Kind, das schläft“?|das schlafende Kind"]}
+{"id":"b1-ex-328-06","meaning":["328|choice|Welcher Satz ist richtig?|Ein geöffnetes Fenster macht den Raum kalt."]}
+{"id":"b1-ex-328-07","meaning":["328|order|Bilde den Satz.|Das schlafende Kind darf nicht geweckt werden."]}
+{"id":"b1-ex-328-08","meaning":["328|order|Bilde den Satz.|Die geöffneten Fenster lassen frische Luft herein."]}
+{"id":"b1-ex-329-01","meaning":["329|order|Bilde den Satz.|Ich habe es ihm gestern gegeben."]}
+{"id":"b1-ex-329-02","meaning":["329|order|Bilde den Satz.|Er muss das Formular heute noch ausfüllen."]}
+{"id":"b1-ex-329-03","meaning":["329|order|Bilde den Satz.|Wir fahren morgen mit dem Zug nach Leipzig."]}
+{"id":"b1-ex-329-04","meaning":["329|choice|Welcher Satz ist richtig?|Ich gebe es ihm."]}
+{"id":"b1-ex-329-05","meaning":["329|fill|Ich gebe ___ ihm.|es"]}
+{"id":"b1-ex-329-06","meaning":["329|choice|Welche Reihenfolge ist richtig (TeKaMoLo)?|gestern – aus Neugier – zu Fuß – in die Stadt"]}
+{"id":"b1-ex-329-07","meaning":["329|choice|Welcher Satz ist richtig?|Wir haben dem Chef gestern die Unterlagen geschickt."]}
+{"id":"b1-ex-329-08","meaning":["329|order|Bilde den Satz.|Sie fährt jeden Tag wegen der Arbeit mit dem Bus ins Büro."]}
+{"id":"b1-ex-330-01","meaning":["330|fill|___ Lesen macht mir Spaß.|Das"]}
+{"id":"b1-ex-330-02","meaning":["330|fill|___ Planung der Reise hat lange gedauert.|Die"]}
+{"id":"b1-ex-330-03","meaning":["330|fill|Beim ___ höre ich gern Musik. (kochen)|Kochen"]}
+{"id":"b1-ex-330-04","meaning":["330|choice|Welches Suffix bildet aus „schwierig“ ein Nomen?|-keit"]}
+{"id":"b1-ex-330-05","meaning":["330|choice|Was ist das Nomen zu „anmelden“?|die Anmeldung"]}
+{"id":"b1-ex-330-06","meaning":["330|choice|Welcher Satz ist richtig?|Beim Einkaufen vergesse ich oft meine Tasche."]}
+{"id":"b1-ex-330-07","meaning":["330|order|Bilde den Satz.|Die Anmeldung ist bis Freitag möglich."]}
+{"id":"b1-ex-330-08","meaning":["330|order|Bilde den Satz.|Beim Kochen höre ich gern Musik."]}
+{"id":"b1-ex-331-01","meaning":["331|fill|___ der Prüfung entscheiden wir. (nachdem → …)|Nach"]}
+{"id":"b1-ex-331-02","meaning":["331|fill|___ des Regens fiel das Fest aus. (weil → …)|Wegen"]}
+{"id":"b1-ex-331-03","meaning":["331|fill|___ der Eröffnung eines Kontos braucht man einen Ausweis. (wenn → …)|Bei"]}
+{"id":"b1-ex-331-04","meaning":["331|choice|Was ist Nominalstil?|viele Nomen mit Präpositionen statt Nebensätzen"]}
+{"id":"b1-ex-331-05","meaning":["331|choice|Welcher Satz ist Nominalstil?|Nach der Prüfung gehen wir essen."]}
+{"id":"b1-ex-331-06","meaning":["331|choice|Welcher Stil passt zu einem offiziellen Brief?|Nominalstil"]}
+{"id":"b1-ex-331-07","meaning":["331|order|Bilde den Satz.|Zur Vorbereitung auf die Prüfung lernt er täglich."]}
+{"id":"b1-ex-331-08","meaning":["331|order|Bilde den Satz.|Nach der Prüfung der Unterlagen entscheiden wir."]}
+{"id":"b1-ex-332-01","meaning":["332|fill|Ich gehe spazieren, ___ es regnet.|obwohl"]}
+{"id":"b1-ex-332-02","meaning":["332|choice|Welcher Satz ist richtig?|Ich bleibe hier, obwohl die Miete hoch ist."]}
+{"id":"b1-ex-332-03","meaning":["332|order|Bilde den Satz.|Zwar ist die Wohnung klein, aber hell."]}
+{"id":"b1-ex-332-04","meaning":["332|choice|Welcher kleine Text ist richtig und logisch?|Das Zimmer ist klein. Obwohl es teuer ist, nehme ich es. Trotzdem suche ich weiter."]}
+{"id":"b1-ex-332-05","meaning":["332|fill|___ es regnet, gehen wir spazieren.|Obwohl"]}
+{"id":"b1-ex-332-06","meaning":["332|fill|Es regnet. ___ gehen wir spazieren.|Trotzdem"]}
+{"id":"b1-ex-332-07","meaning":["332|choice|Welcher Satz ist richtig?|Obwohl er müde ist, arbeitet er weiter."]}
+{"id":"b1-ex-332-08","meaning":["332|order|Bilde den Satz.|Das Hotel ist zwar teuer, aber es liegt zentral."]}
+{"id":"b1-ex-333-01","meaning":["333|fill|Es hat geregnet, ___ ist das Fest ausgefallen.|deshalb"]}
+{"id":"b1-ex-333-02","meaning":["333|fill|Es war so laut, ___ wir nichts verstanden haben.|dass"]}
+{"id":"b1-ex-333-03","meaning":["333|fill|Er hat viel gelernt, ___ hat er bestanden.|also"]}
+{"id":"b1-ex-333-04","meaning":["333|choice|Welcher Satz nennt die Folge?|Es hat geregnet, sodass das Fest ausgefallen ist."]}
+{"id":"b1-ex-333-05","meaning":["333|choice|Welcher Satz ist richtig?|Es regnet, deshalb bleiben wir zu Hause."]}
+{"id":"b1-ex-333-06","meaning":["333|choice|Was bedeutet „folglich“?|als Folge davon"]}
+{"id":"b1-ex-333-07","meaning":["333|order|Bilde den Satz.|Der Zug hatte Verspätung, sodass ich den Anschluss verpasst habe."]}
+{"id":"b1-ex-333-08","meaning":["333|order|Bilde den Satz.|Die Straße ist gesperrt. Folglich müssen wir einen Umweg fahren."]}
+{"id":"b1-ex-334-01","meaning":["334|fill|Sie spricht leise, ___ das Baby nicht aufwacht.|damit"]}
+{"id":"b1-ex-334-02","meaning":["334|fill|Er nimmt einen Schirm mit, um nicht nass ___ werden.|zu"]}
+{"id":"b1-ex-334-03","meaning":["334|fill|Ich lerne täglich, ___ ich die Prüfung bestehe.|damit"]}
+{"id":"b1-ex-334-04","meaning":["334|choice|Welcher Satz drückt ein Ziel aus?|Ich spare Geld, um eine Reise zu machen."]}
+{"id":"b1-ex-334-05","meaning":["334|choice|Welcher Satz ist richtig?|Sie spricht leise, damit das Baby nicht aufwacht."]}
+{"id":"b1-ex-334-06","meaning":["334|choice|Auf welche Frage antwortet ein finaler Konnektor?|Wozu?"]}
+{"id":"b1-ex-334-07","meaning":["334|order|Bilde den Satz.|Er nimmt einen Regenschirm mit, um nicht nass zu werden."]}
+{"id":"b1-ex-334-08","meaning":["334|order|Bilde den Satz.|Wir treffen uns früher, damit wir genug Zeit haben."]}
+{"id":"b1-ex-335-01","meaning":["335|fill|Wegen ___ Defekts rufe ich den Händler an.|des"]}
+{"id":"b1-ex-335-02","meaning":["335|choice|Welcher Satz ist richtig?|Trotz des Regens gehen wir einkaufen."]}
+{"id":"b1-ex-335-03","meaning":["335|order|Bilde den Satz.|Während der Öffnungszeiten ist der Kundendienst erreichbar."]}
+{"id":"b1-ex-335-04","meaning":["335|fill|Statt ___ Geschenks bekomme ich einen Gutschein.|eines"]}
+{"id":"b1-ex-335-05","meaning":["335|fill|Wegen ___ Regens bleiben wir zu Hause.|des"]}
+{"id":"b1-ex-335-06","meaning":["335|fill|Trotz ___ Verspätung kamen wir pünktlich an. (die Verspätung)|der"]}
+{"id":"b1-ex-335-07","meaning":["335|choice|Welche Präposition passt zu „Ersatz“?|statt"]}
+{"id":"b1-ex-335-08","meaning":["335|order|Bilde den Satz.|Außerhalb der Stadt gibt es viele Seen."]}
+{"id":"b1-ex-336-01","meaning":["336|fill|___ wartest du? — Auf den Bus.|Worauf"]}
+{"id":"b1-ex-336-02","meaning":["336|fill|Ich freue mich ___, dass du kommst.|darauf"]}
+{"id":"b1-ex-336-03","meaning":["336|fill|Er denkt oft ___, ins Ausland zu gehen.|daran"]}
+{"id":"b1-ex-336-04","meaning":["336|choice|Wann benutzt man „wo(r)-“?|für Fragen nach Sachen"]}
+{"id":"b1-ex-336-05","meaning":["336|choice|Welcher Satz ist richtig?|Es kommt darauf an, ob du Zeit hast."]}
+{"id":"b1-ex-336-06","meaning":["336|choice|Wie fragt man nach einer Person? „… wartest du? — Auf meine Schwester.“|Auf wen"]}
+{"id":"b1-ex-336-07","meaning":["336|order|Bilde den Satz.|Ich freue mich darauf, dich bald zu sehen."]}
+{"id":"b1-ex-336-08","meaning":["336|order|Bilde den Satz.|Es kommt darauf an, dass wir pünktlich sind."]}

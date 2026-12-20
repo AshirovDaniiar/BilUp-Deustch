@@ -92,9 +92,9 @@ const A1_ROUTES = [
   '/practice/listening/li16',
   '/practice/listening/li20',
   '/practice/reading',
-  '/practice/reading/re08',
-  '/practice/reading/re09',
-  '/practice/reading/re10',
+  '/practice/reading/a1-re-108-01',
+  '/practice/reading/a1-re-109-01',
+  '/practice/reading/a1-re-110-01',
   '/practice/writing',
   '/practice/writing/wr05',
   '/practice/writing/wr10',
@@ -313,7 +313,11 @@ describe("the four labs are scoped by the PARENT UNIT's level (decision D-1)", (
     for (const s of SPEAKING) expect(levelOfScenarioId(s.id), s.id).toBe('A1')
     // the legacy tags are untouched data: they are NOT what the labs use
     expect(LISTENING.filter(l => l.level !== 'A1').map(l => l.id)).toEqual(['li16', 'li18', 'li20'])
-    expect(READING.filter(r => ['re08', 're09', 're10'].includes(r.id)).map(r => r.level)).toEqual(['A1', 'A1', 'A1'])
+    expect(READING.filter(r => ['a1-re-108-01', 'a1-re-109-01', 'a1-re-110-01'].includes(r.id)).map(r => r.level)).toEqual([
+      'A1',
+      'A1',
+      'A1',
+    ])
   })
 
   it('Listening Lab lists all 21 A1-unit dialogues — including the three legacy A2-tagged ones — each labelled A1', async () => {
@@ -337,7 +341,7 @@ describe("the four labs are scoped by the PARENT UNIT's level (decision D-1)", (
         .sort(),
     )
     expect(hrefs(container, '#/practice/reading/')).toEqual(
-      expect.arrayContaining(['#/practice/reading/re08', '#/practice/reading/re09', '#/practice/reading/re10']),
+      expect.arrayContaining(['#/practice/reading/a1-re-108-01', '#/practice/reading/a1-re-109-01', '#/practice/reading/a1-re-110-01']),
     )
     expect(new Set([...container.querySelectorAll('a.conceptcard .chip--blue')].map(c => c.textContent))).toEqual(new Set(['A1']))
     expect(text()).not.toMatch(/\bB1\b/)
@@ -368,7 +372,7 @@ describe("the four labs are scoped by the PARENT UNIT's level (decision D-1)", (
   it("detail pages of legacy-tagged items show their unit's level (A1), never the legacy tag", async () => {
     for (const [route, expected] of [
       ['/practice/listening/li16', '🎧 A1 · Юнит 8'],
-      ['/practice/reading/re10', '📖 A1 · Юнит 110'],
+      ['/practice/reading/a1-re-110-01', '📖 A1 · Юнит 110'],
       ['/practice/writing/wr05', '✍️ A1 · Sie'],
       ['/speak/interview', '🤝 A1'],
       ['/learn/topic/genitiv', '· A1'],
