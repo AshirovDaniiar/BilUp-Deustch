@@ -116,7 +116,7 @@ describe('navigation, levels and the German interface', () => {
       }
     }
     expect(errors).toEqual([])
-  })
+  }, 20_000) // loads every A2 screen twice: about 5 s in a full run, over the 5 s default on a busy machine
   it('de interface: A2 Beta is NOT offered (only ru + ky); the A2 URLs are "not found"; a fully released level would be offered', async () => {
     release('beta', ['ru', 'ky'])
     expect(availableLevels('de')).toEqual(['A1'])

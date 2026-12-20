@@ -11,11 +11,12 @@
  */
 import { LEVELS } from '../data/types'
 import { migrationCompletion, pruneActivity, RETENTION, type Completion, type StoredResult } from '../storage/activity'
-import { award, validKey, type CreditState } from '../storage/credit'
+import { award, deriveCredited, validKey, type CreditState } from '../storage/credit'
 import type { Core } from '../storage/core'
 import { COURSE_ID } from '../storage/defaults'
 import { dayKey } from '../utils/date'
 import { POLICIES, policyFor } from './policy'
+import { predecessorKey } from './predecessors'
 import { ACTIVITY_KINDS, type ActivityResult, type ItemOutcome, type RecordOutcome, type RewardPolicy } from './types'
 
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v)
@@ -91,7 +92,11 @@ export function recordResult(
   let xp = 0
   const give = (key: string, amount: number) => {
     if (!validKey(key)) return
-    const r = award(credit, key, amount, now, policy.policyVersion)
+    // a renamed item counts what its old id was already paid (read-only, see ./predecessors)
+    const credited = deriveCredited(credit.entries)
+    const old = predecessorKey(key, core.progress.completed)
+    if (old) credited.set(key, Math.max(credited.get(key) ?? 0, credited.get(old) ?? 0))
+    const r = award(credit, key, amount, now, policy.policyVersion, credited)
     credit = r.state
     xp += r.awarded
   }

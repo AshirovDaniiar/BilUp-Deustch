@@ -183,11 +183,11 @@ describe('LIMITATIONS, measured on the real A1 German (all existing units relabe
     expect([...flagged(asStrict())].sort()).toEqual(['grammar:genitiv', 'writing:wr10'])
   })
 
-  it('the A1 reading text re10 is checked against its owning unit using the stable curriculum-v2 id', () => {
+  it('the A1 reading text a1-re-110-01 is checked against its owning unit using the stable curriculum-v2 id', () => {
     const b = asStrict()
     b.course = b.course?.map(level => ({ ...level, extraUnitIdRanges: [[110, 110]] }))
-    expect([...flagged(b)]).toContain('reading:re10')
-    expect(run(b).some(i => i.rule === 'cefr-level-mismatch' && i.where === 'reading:re10')).toBe(true)
+    expect([...flagged(b)]).toContain('reading:a1-re-110-01')
+    expect(run(b).some(i => i.rule === 'cefr-level-mismatch' && i.where === 'reading:a1-re-110-01')).toBe(true)
   })
 })
 

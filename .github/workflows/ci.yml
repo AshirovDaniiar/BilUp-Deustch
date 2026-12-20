@@ -9,8 +9,10 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  # only superseded pull request runs are cancelled. Every push gets its own group: a cancelled OR replaced-while-queued run on main would
+  # leave its ledger changes uncompared, because the next push is compared with that commit.
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   verify:
@@ -18,12 +20,22 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the id ledger is compared with the previous commit
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: ID ledger is append-only
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          # after a force-push the previous commit is on no branch, so the full clone does not have it: ask for it by id
+          git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null || git fetch --no-tags origin "$BASE_SHA" || true
+          npm run ids:append-only -- "$BASE_SHA"
       - name: TypeScript
         run: npm run typecheck
       - name: Lint

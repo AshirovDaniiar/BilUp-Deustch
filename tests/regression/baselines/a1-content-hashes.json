@@ -34,7 +34,7 @@
   },
   "READING": {
    "count": 38,
-   "sha256": "7927e8b4a0318a44e5f5355243c305618e27ce282b6ef1ee1526d0c56a5c97e5"
+   "sha256": "3322eba30f9b696212bc4e662e4d06ac63903b1087242964d9f9ce26618c69d5"
   },
   "SPEAKING": {
    "count": 11,
@@ -99,7 +99,7 @@
   "src/data/grammar.ts": "8e01319254305ac0c522acdfff0280b095d79110c857e753b881eb05af6efafc",
   "src/data/exercises.ts": "5342a7f7d585e57fed7d46da067ee4d5ea79917cd87a04bef2af89a7ea377a11",
   "src/data/listening.ts": "fe03ba2d7d5c213a9d62e1216284455a5b9691ca891ca90efec741f134a64d31",
-  "src/data/reading.ts": "255a01787539156cffc14f290769f66f286e47d92ac0c906e341de864a93b06d",
+  "src/data/reading.ts": "0a898740dd12db8afad8c093c9d216d0ccd9286822c6a7ee6d8e5e59bd30676b",
   "src/data/speaking.ts": "d2b407b91d85975518d1ae1bda2173ba066ae92238a6d1de26ed210fa7c20679",
   "src/data/writing.ts": "af0c25db8527566ff8aca8fff83789759f5a076d4f3cf3d510fae67d980e507b",
   "src/data/reallife.ts": "7ab40e910a49cf7c52dce1e78cc717ab27c78dfff1bf4f2efaf59a913114eb9f",
