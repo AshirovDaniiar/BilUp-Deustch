@@ -21,6 +21,7 @@
     "ids:retire": "vite-node scripts/identity/cli.ts retire",
     "ids:append-only": "vite-node scripts/identity/cli.ts append-only",
     "availability:check": "vite-node scripts/availability/cli.ts check",
+    "availability:bundle": "vite-node scripts/availability/check-bundle.ts",
     "availability:generate": "vite-node scripts/availability/cli.ts generate",
     "availability:generate-concepts": "vite-node scripts/availability/cli.ts generate-concepts",
     "content:validate": "vite-node scripts/content-validate/cli.ts",
