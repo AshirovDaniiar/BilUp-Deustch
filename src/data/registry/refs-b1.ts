@@ -1,0 +1,81 @@
+import type { UnitContentRefs } from './types'
+
+/**
+ * B1 unit content REFERENCES by unit id (P1 / S1, split from the identities in S2). They name lessons, a speaking scenario and a topic test, which are
+ * learning-content ids, so this module is deliberately NOT imported by the identity selectors, `course` or the curriculum builders: it never reaches the entry
+ * bundle. Only tests and tooling join it with the identities (records.ts).
+ */
+export const B1_UNIT_REFS: Readonly<Record<number, UnitContentRefs>> = {
+  '21': { grammar: ['b1-praeteritum-erzaehlen', 'b1-temporale-konnektoren'], speakingScenarioId: 'b1-sp-21-01', topicTestId: 'unit-21' },
+  '22': {
+    grammar: ['b1-konzessive-saetze', 'b1-doppelkonnektoren', 'b1-adjektive-dativ-genitiv'],
+    speakingScenarioId: 'b1-sp-22-01',
+    topicTestId: 'unit-22',
+  },
+  '23': { grammar: ['b1-relativsaetze-nom-akk', 'b1-infinitiv-mit-zu'], speakingScenarioId: 'b1-sp-23-01', topicTestId: 'unit-23' },
+  '24': { grammar: ['b1-passiv-praesens', 'b1-adjektive-ohne-artikel'], speakingScenarioId: 'b1-sp-24-01', topicTestId: 'unit-24' },
+  '25': { grammar: ['b1-konjunktiv2-ratschlaege', 'b1-reflexive-dativ'], speakingScenarioId: 'b1-sp-25-01', topicTestId: 'unit-25' },
+  '26': {
+    grammar: ['b1-passiv-praeteritum-modal', 'b1-lassen', 'b1-wiedergeben-indikativ'],
+    speakingScenarioId: 'b1-sp-26-01',
+    topicTestId: 'unit-26',
+  },
+  '27': {
+    grammar: ['b1-konjunktiv2-wuensche-irreal', 'b1-genitiv-praepositionen'],
+    speakingScenarioId: 'b1-sp-27-01',
+    topicTestId: 'unit-27',
+  },
+  '28': {
+    grammar: ['b1-futur1-vermutungen', 'b1-falls-sobald-solange', 'b1-verben-praepositionen'],
+    speakingScenarioId: 'b1-sp-28-01',
+    topicTestId: 'unit-28',
+  },
+  '29': {
+    grammar: ['b1-relativsaetze-dativ-praeposition', 'b1-genitivattribute', 'b1-plusquamperfekt-nachdem'],
+    speakingScenarioId: 'b1-sp-29-01',
+    topicTestId: 'unit-29',
+  },
+  '30': {
+    grammar: ['b1-nomen-verb-verbindungen', 'b1-konsekutiv-final', 'b1-textkohaesion'],
+    speakingScenarioId: 'b1-sp-30-01',
+    topicTestId: 'unit-30',
+  },
+  '31': { grammar: ['b1-formelle-sprache', 'b1-aktiv-passiv-zustandspassiv'], speakingScenarioId: 'b1-sp-31-01', topicTestId: 'unit-31' },
+  '32': { grammar: ['b1-nebensaetze-integration', 'b1-satzbau-mittelfeld'], speakingScenarioId: 'b1-sp-32-01', topicTestId: 'unit-32' },
+  '301': { grammar: ['b1-praeteritum-regelmaessig-unregelmaessig'], grammarTopic: 'Präteritum: regelmäßige und unregelmäßige Verben' },
+  '302': { grammar: ['b1-plusquamperfekt'], grammarTopic: 'Plusquamperfekt' },
+  '303': { grammar: ['b1-zeitformen-im-vergleich'], grammarTopic: 'Zeitformen im Vergleich' },
+  '304': { grammar: ['b1-futur-1-vermutungen-prognosen'], grammarTopic: 'Futur I: Vermutungen und Prognosen' },
+  '305': { grammar: ['b1-verben-mit-praepositionen-vertiefung'], grammarTopic: 'Verben mit Präpositionen: Vertiefung' },
+  '306': { grammar: ['b1-funktionsverbgefuege-grundlagen'], grammarTopic: 'Funktionsverbgefüge: Grundlagen' },
+  '307': { grammar: ['b1-temporalsaetze-bevor-nachdem'], grammarTopic: 'Temporalsätze mit bevor und nachdem' },
+  '308': { grammar: ['b1-nebensaetze-mit-obwohl'], grammarTopic: 'Nebensätze mit obwohl' },
+  '309': { grammar: ['b1-nebensaetze-mit-waehrend'], grammarTopic: 'Nebensätze mit während' },
+  '310': { grammar: ['b1-nebensaetze-mit-seitdem-und-bis'], grammarTopic: 'Nebensätze mit seitdem und bis' },
+  '311': { grammar: ['b1-infinitivkonstruktionen-mit-zu'], grammarTopic: 'Infinitivkonstruktionen mit zu' },
+  '312': { grammar: ['b1-um-zu-und-damit'], grammarTopic: 'Um … zu und damit' },
+  '313': { grammar: ['b1-zweiteilige-konnektoren'], grammarTopic: 'Zweiteilige Konnektoren' },
+  '314': { grammar: ['b1-erweiterte-satzverbindungen'], grammarTopic: 'Erweiterte Satzverbindungen' },
+  '315': { grammar: ['b1-relativsaetze-im-dativ'], grammarTopic: 'Relativsätze im Dativ' },
+  '316': { grammar: ['b1-relativsaetze-mit-praepositionen'], grammarTopic: 'Relativsätze mit Präpositionen' },
+  '317': { grammar: ['b1-relativsaetze-mit-was-und-wo'], grammarTopic: 'Relativsätze mit was und wo' },
+  '318': { grammar: ['b1-passiv-praesens-grundlagen'], grammarTopic: 'Passiv Präsens' },
+  '319': { grammar: ['b1-passiv-praeteritum'], grammarTopic: 'Passiv Präteritum' },
+  '320': { grammar: ['b1-zustandspassiv'], grammarTopic: 'Zustandspassiv' },
+  '321': { grammar: ['b1-konjunktiv-2-wuensche-irreale-situationen'], grammarTopic: 'Konjunktiv II: Wünsche und irreale Situationen' },
+  '322': { grammar: ['b1-konjunktiv-2-ratschlaege-bedingungen'], grammarTopic: 'Konjunktiv II: Ratschläge und Bedingungen' },
+  '323': { grammar: ['b1-indirekte-rede-grundlagen'], grammarTopic: 'Indirekte Rede: Grundlagen' },
+  '324': { grammar: ['b1-konjunktiv-1-einfuehrung'], grammarTopic: 'Konjunktiv I: Einführung' },
+  '325': { grammar: ['b1-genitiv-und-genitivpraepositionen'], grammarTopic: 'Genitiv und Genitivpräpositionen' },
+  '326': { grammar: ['b1-adjektivdeklination-vertiefung'], grammarTopic: 'Adjektivdeklination: Vertiefung' },
+  '327': { grammar: ['b1-n-deklination-vertiefung'], grammarTopic: 'N-Deklination: Vertiefung' },
+  '328': { grammar: ['b1-partizip-1-und-2-als-adjektive'], grammarTopic: 'Partizip I und II als Adjektive' },
+  '329': { grammar: ['b1-wortstellung-im-mittelfeld'], grammarTopic: 'Wortstellung im Mittelfeld' },
+  '330': { grammar: ['b1-nominalisierung-grundlagen'], grammarTopic: 'Nominalisierung: Grundlagen' },
+  '331': { grammar: ['b1-verbalstil-und-nominalstil-einfuehrung'], grammarTopic: 'Verbalstil und Nominalstil: Einführung' },
+  '332': { grammar: ['b1-konzessive-konnektoren'], grammarTopic: 'Konzessive Konnektoren' },
+  '333': { grammar: ['b1-konsekutive-konnektoren'], grammarTopic: 'Konsekutive Konnektoren' },
+  '334': { grammar: ['b1-finale-konnektoren'], grammarTopic: 'Finale Konnektoren' },
+  '335': { grammar: ['b1-praepositionen-mit-genitiv'], grammarTopic: 'Präpositionen mit Genitiv' },
+  '336': { grammar: ['b1-praepositionaladverbien-vertiefung'], grammarTopic: 'Präpositionaladverbien: Vertiefung' },
+}
