@@ -1,4 +1,5 @@
-import type { Lang, LanguageLevel } from './types'
+import { unitIdentity } from './registry/selectors'
+import { LEVELS, type Lang, type LanguageLevel } from './types'
 
 /**
  * Course registry — a deliberately tiny, in-code stand-in for the course manifest planned in docs/architecture/04.
@@ -72,11 +73,15 @@ export const availableLevels = (lang: Lang): LanguageLevel[] =>
 export const isLevelReleasedFor = (level: LanguageLevel, locale: ExplanationLocale): boolean =>
   isLevelVisible(level) && !!courseLevel(level)?.releasedLocales.includes(locale)
 
-/** Level that owns a unit id, from the unit id ranges (works before any unit of the level exists). */
-export const levelOfUnitId = (unit: number): LanguageLevel | undefined =>
-  Number.isInteger(unit)
-    ? COURSE.levels.find(l => [l.unitIdRange, ...(l.extraUnitIdRanges ?? [])].some(([lo, hi]) => unit >= lo && unit <= hi))?.id
-    : undefined
+/**
+ * Level that owns a unit id. Derived from the canonical unit registry (src/data/registry), the one source of unit identity; undefined for an id
+ * that no unit has. `unitIdRange` / `extraUnitIdRanges` stay as level metadata (validator, positional speaking, placement bands) and are
+ * asserted equal to the registry's ids in tests/data/registry-identity.test.ts.
+ */
+export const levelOfUnitId = (unit: number): LanguageLevel | undefined => {
+  const level = unitIdentity(unit)?.level
+  return level !== undefined && (LEVELS as readonly string[]).includes(level) ? (level as LanguageLevel) : undefined
+}
 
 /**
  * The level a learner is in when nothing else is known: the first RELEASED level (A1). Used as the explicit default of the

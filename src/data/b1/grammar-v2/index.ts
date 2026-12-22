@@ -1,3 +1,4 @@
+import { unitIdentity } from '../../registry/selectors'
 import type { Exercise, GrammarConcept } from '../../types'
 import { enrich, lesson, type LessonSpec } from './builder'
 import { DERIVED_01 } from './derived-01'
@@ -27,8 +28,12 @@ const built = [
 
 export const B1_V2_GRAMMAR: GrammarConcept[] = built.map(b => b.concept)
 export const B1_V2_EXERCISES: Exercise[] = built.flatMap(b => b.exercises)
-/** unit number (1–36) → id of its lesson */
-export const B1_V2_LESSON_OF_UNIT: Readonly<Record<number, string>> = Object.fromEntries(B1_V2_GRAMMAR.map(g => [g.unit - 300, g.id]))
+/** unit ID (301–336) → id of its lesson: the lesson names its unit (`concept.unit`), so this does not depend on the order or numbering of the units */
+export const B1_V2_LESSON_BY_UNIT_ID: Readonly<Record<number, string>> = Object.fromEntries(B1_V2_GRAMMAR.map(g => [g.unit, g.id]))
+/** unit number (1–36) → id of its lesson (kept for existing consumers; the number is the registry's, not an offset from the id) */
+export const B1_V2_LESSON_OF_UNIT: Readonly<Record<number, string>> = Object.fromEntries(
+  B1_V2_GRAMMAR.map(g => [unitIdentity(g.unit)?.number ?? Number.NaN, g.id]),
+)
 /** unit number → how its lesson was made: 'new' (written for the unit) or the id of the legacy lesson it is based on ('enriched') */
 export const B1_V2_ORIGIN: Readonly<Record<number, string>> = Object.fromEntries([
   ...SPECS.map(s => [s.n, 'new'] as const),

@@ -25,8 +25,10 @@ import { B1_UNIT_PLAN } from './b1/registry'
 import type { B1LevelAssessment } from './b1/types'
 import type { A2FinalTest } from './a2/tests'
 import type { A2PlacementItem, LearnerInstruction, PlannedUnit, TutorTemplate } from './a2/types'
-import { COURSE, courseLevel, isLevelVisible, levelOfUnitId } from './course'
+import { COURSE, isLevelVisible, levelOfUnitId } from './course'
 import { isPlaceholderUnit } from './curriculum'
+import { A1_UNIT_REFS } from './registry/refs-a1'
+import { isLegacyUnitId, registryOrderOf, speakingScenarioByUnit } from './registry/selectors'
 import { EXERCISES } from './exercises'
 import { GRAMMAR, WHY_NOTES } from './grammar'
 import { LISTENING } from './listening'
@@ -68,6 +70,8 @@ export interface LevelContent {
   tests: readonly TestDef[]
   /** speaking scenario id per unit; index 0 = first unit of the level */
   unitSpeaking: readonly string[]
+  /** speaking scenario id by UNIT ID (the registry references); what `speakingForUnit` and `unitOfScenario` read */
+  speakingByUnit: Readonly<Record<number, string>>
   /** authored final tests (A2 only; A1 has none) */
   finalTests: readonly A2FinalTest[]
   /** authored placement-test items of the level (A1's placement is built from its exercises, so none) */
@@ -95,6 +99,7 @@ const EMPTY: LevelContent = Object.freeze({
   merksaetze: [],
   tests: [],
   unitSpeaking: [],
+  speakingByUnit: {},
   finalTests: [],
   placement: [],
   tutorTemplates: [],
@@ -106,7 +111,7 @@ type Live<T> = { -readonly [K in keyof T]: T[K] }
 /** An empty, MUTABLE level slot (the loader assigns the level's collections into it). */
 const emptyLive = (plan: readonly PlannedUnit[]): Live<LevelContent> => ({
   units: [], vocabulary: [], grammar: [], whyNotes: [], exercises: [], listening: [], reading: [], speaking: [], writing: [], merksaetze: [], tests: [],
-  unitSpeaking: [], finalTests: [], placement: [], tutorTemplates: [], instructions: [], plan,
+  unitSpeaking: [], speakingByUnit: {}, finalTests: [], placement: [], tutorTemplates: [], instructions: [], plan,
 })
 
 /**
@@ -138,6 +143,7 @@ const CONTENT: Partial<Record<LanguageLevel, LevelContent>> = {
     merksaetze: A1_MERKSATZE,
     tests: TESTS,
     unitSpeaking: UNIT_SPEAKING,
+    speakingByUnit: speakingScenarioByUnit(A1_UNIT_REFS),
     finalTests: [],
     placement: [],
     tutorTemplates: [],
@@ -196,11 +202,13 @@ export const writingForUnit = (unit: number) => unitContent(unit).writing.filter
 export const merksaetzeForUnit = (unit: number) => unitContent(unit).merksaetze.filter(m => m.unit === unit)
 export const finalTestOfUnit = (unit: number) => unitContent(unit).finalTests.find(t => t.unit === unit)
 
-/** Speaking scenario id for a unit. Replaces `UNIT_SPEAKING[unit - 1]`, which cannot address A2 unit ids. */
+/**
+ * Speaking scenario id for a unit, looked up BY UNIT ID in the owning level's `speakingByUnit` (the registry references); a unit without a scenario, an
+ * unknown id and a level that is not loaded yet all answer undefined. (Before S3 this was `unitSpeaking[unit - unitIdRange[0]]`.)
+ */
 export const speakingForUnit = (unit: number): string | undefined => {
   const level = levelOfUnit(unit)
-  const range = level ? courseLevel(level)?.unitIdRange : undefined
-  return level && range ? contentOf(level).unitSpeaking[unit - range[0]] : undefined
+  return level ? contentOf(level).speakingByUnit[unit] : undefined
 }
 
 // ───────────── cross-level lookups (ids are globally unique across levels) ─────────────
@@ -211,7 +219,27 @@ const buildIndex = <T extends { id: string }>(pick: Pick<T>): Map<string, T> =>
 // The indexes and flat lists below are exported read-only, but a level that is loaded later adds its items IN PLACE (same objects).
 // (hidden pre-v2 A1 units stay addressable by id so old links and saved progress keep resolving; they are not listed by `unitsOfLevel`)
 export const allUnits: readonly LearningUnit[] = CONTENT_LEVELS.flatMap(l => [...contentOf(l).units, ...(l === 'A1' ? A1_LEGACY_UNITS : [])])
+/**
+ * Put `allUnits` into the canonical registry order, IN PLACE (the exported array keeps its identity). Lazy levels register in whatever order their chunks
+ * arrive, so the order is restored after every registration. The sort is stable: a unit the registry does not know (a test fixture) keeps its relative
+ * place after the registered ones, and units with the same registry position (a fixture reusing an id) keep their order. Membership never changes.
+ */
+function sortAllUnits(): void {
+  const rank = (u: LearningUnit) => registryOrderOf(u.id) ?? Number.POSITIVE_INFINITY
+  ;(allUnits as LearningUnit[]).sort((a, b) => {
+    const x = rank(a)
+    const y = rank(b)
+    return x === y ? 0 : x < y ? -1 : 1
+  })
+}
 export const unitById = (id: number): LearningUnit | undefined => allUnits.find(u => u.id === id)
+
+// ───────────── current vs legacy (identity comes from the canonical registry, src/data/registry) ─────────────
+// `unitsOfLevel` is the CURRENT curriculum of a level (built from the registry's current units, in curriculum order). The helpers below answer the
+// legacy side from the same registry; a legacy unit stays in `allUnits` and addressable by id, and content it owns is not moved or reclassified.
+export { isCurrentUnitId, isLegacyUnitId, trackOfUnit } from './registry/selectors'
+/** The hidden pre-v2 units of a level that are loaded now (registry track `legacy`), in `allUnits` order. */
+export const legacyUnitsOf = (level: LanguageLevel): LearningUnit[] => allUnits.filter(u => levelOfUnit(u.id) === level && isLegacyUnitId(u.id))
 const vocabularyMap = buildIndex(c => c.vocabulary)
 const grammarMap = buildIndex(c => c.grammar)
 const exerciseMap = buildIndex(c => c.exercises)
@@ -249,6 +277,7 @@ export function registerLevelContent(level: LanguageLevel, content: LevelPayload
   const { legacyUnits, ...slot } = content
   Object.assign(LIVE[level], slot)
   ;(allUnits as LearningUnit[]).push(...content.units, ...(legacyUnits ?? []))
+  sortAllUnits()
   ;(allVocabulary as VocabularyItem[]).push(...content.vocabulary)
   for (const [map, items] of [
     [vocabularyMap, content.vocabulary],
@@ -286,10 +315,8 @@ export function loadLevelContent(level: LanguageLevel, options: { preview?: bool
 
 /** Unit a speaking scenario belongs to; 0 when it belongs to none (same contract as the legacy `unitOfScenario`). */
 export const unitOfScenario = (id: string): number => {
-  for (const level of COURSE.levels) {
-    const i = contentOf(level.id).unitSpeaking.indexOf(id)
-    if (i >= 0) return level.unitIdRange[0] + i
-  }
+  for (const level of COURSE.levels)
+    for (const [unit, scenario] of Object.entries(contentOf(level.id).speakingByUnit)) if (scenario === id) return Number(unit)
   return 0
 }
 

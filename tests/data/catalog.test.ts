@@ -289,14 +289,21 @@ describe('A2 selectors return only A2 data (and are empty until content is autho
   it('levels without a content module (B2, C1) are empty and shared by reference-free empties', () => {
     for (const l of ['B2', 'C1'] as const) {
       const c = contentOf(l)
-      for (const v of Object.values(c)) expect(v).toHaveLength(0)
+      for (const [k, v] of Object.entries(c)) {
+        if (k === 'speakingByUnit')
+          expect(v, k).toEqual({}) // the by-unit-id map is an object, empty for a level without content
+        else expect(v, k).toHaveLength(0)
+      }
     }
     expect(Object.isFrozen(contentOf('B2'))).toBe(true)
   })
 
   it('B1 is a registered LAZY level: a mutable slot holding the approved unit PLAN (12 identities) but no content — never frozen-shared with B2', () => {
     const c = contentOf('B1')
-    for (const [k, v] of Object.entries(c)) expect(v, k).toHaveLength(k === 'plan' ? 12 : 0)
+    for (const [k, v] of Object.entries(c)) {
+      if (k === 'speakingByUnit') expect(v, k).toEqual({})
+      else expect(v, k).toHaveLength(k === 'plan' ? 12 : 0)
+    }
     expect(Object.isFrozen(c)).toBe(false)
     expect(contentOf('B1')).not.toBe(contentOf('B2'))
     expect(contentOf('B1')).not.toBe(contentOf('A2'))

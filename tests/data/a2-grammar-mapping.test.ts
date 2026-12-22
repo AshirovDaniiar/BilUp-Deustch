@@ -31,7 +31,9 @@ describe('A2 grammar mapping: existing lessons are REFERENCED, never created or 
     }
   })
   it('the new units reference exactly those lessons and keep their authored sections registered', () => {
-    A2_GRAMMAR_TOPICS.forEach((t, i) => expect(A2_VISIBLE_UNITS[i].grammarIds).toEqual(t.concept ? [t.concept] : []))
+    A2_GRAMMAR_TOPICS.forEach(t =>
+      expect(A2_VISIBLE_UNITS.find(u => u.id === t.unit)!.grammarIds, `unit ${t.unit}`).toEqual(t.concept ? [t.concept] : []),
+    )
     expect(A2_VISIBLE_UNITS.filter(u => u.grammarIds.length > 0)).toHaveLength(13)
     expect(A2_VISIBLE_UNITS.filter(u => u.grammarIds.length === 0)).toHaveLength(30)
     for (const u of A2_VISIBLE_UNITS) {

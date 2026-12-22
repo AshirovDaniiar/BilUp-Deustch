@@ -14,6 +14,8 @@ import { A2_UNIT_SPEAKING } from './units'
 import { A2_VOCABULARY } from './vocabulary'
 import { A2_WRITING } from './writing'
 import { A2_MERKSATZE } from './a2-merksaetze'
+import { A2_UNIT_REFS } from '../registry/refs-a2'
+import { speakingScenarioByUnit } from '../registry/selectors'
 
 /**
  * The LOADABLE A2 content: every A2 collection in one module, so the bundler puts all of it (and only it) into ONE separate chunk
@@ -37,6 +39,8 @@ export interface A2Content {
   merksaetze: MerksatzUnit[]
   tests: A2TestDef[]
   unitSpeaking: string[]
+  /** the same scenarios addressed by unit ID (from the registry references); `unitSpeaking` stays for the validator */
+  speakingByUnit: Readonly<Record<number, string>>
   finalTests: A2FinalTest[]
   placement: A2PlacementItem[]
   tutorTemplates: TutorTemplate[]
@@ -57,6 +61,7 @@ export const A2_CONTENT: A2Content = {
   merksaetze: A2_MERKSATZE,
   tests: A2_TESTS,
   unitSpeaking: A2_UNIT_SPEAKING,
+  speakingByUnit: speakingScenarioByUnit(A2_UNIT_REFS),
   finalTests: A2_FINAL_TESTS,
   placement: A2_PLACEMENT_ITEMS,
   tutorTemplates: A2_TUTOR_TEMPLATES,

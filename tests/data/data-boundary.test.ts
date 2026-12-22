@@ -139,13 +139,18 @@ describe('src/data layering', () => {
     expect(importsOf(dataFile('types.ts'))).toEqual([])
   })
 
-  it('A2 modules import only data types and sibling A2 modules — never A1 content, the catalog or the registry', () => {
+  it('A2 modules import only data types, sibling A2 modules and the unit identity selectors — never A1 content, the catalog or the course registry', () => {
     const dir = join(src, 'data/a2')
     for (const f of walk(dir).map(p => norm(relative(dir, p)))) {
       for (const i of importsOf(join(dir, f))) {
-        // `data/curriculum` is the shared, content-free curriculum-v2 builder (the same one A1 uses)
+        // `data/curriculum` is the shared, content-free curriculum-v2 builder (the same one A1 uses); `data/registry/selectors` is the identity-only
+        // canonical unit registry (no content references; never its records or refs modules)
         const ok =
-          i.target === 'data/types' || i.target === 'data/curriculum' || (i.target.startsWith('data/a2/') && !i.target.includes('..'))
+          i.target === 'data/types' ||
+          i.target === 'data/curriculum' ||
+          i.target === 'data/registry/selectors' ||
+          i.target === 'data/registry/refs-a2' || // its own unit references, loaded inside the lazy A2 chunk only
+          (i.target.startsWith('data/a2/') && !i.target.includes('..'))
         expect(ok, `data/a2/${f} imports ${i.spec}`).toBe(true)
       }
     }
@@ -158,7 +163,7 @@ describe('src/data layering', () => {
     expect(importers.map(rel)).toEqual(['data/catalog.ts'])
   })
 
-  it('B1 modules import only data types, sibling B1 modules and TYPE-ONLY A2 schema types — never A1 content, the catalog, the registry or A2 runtime code', () => {
+  it('B1 modules import only data types, sibling B1 modules, the unit identity selectors and TYPE-ONLY A2 schema types — never A1 content, the catalog, the course registry or A2 runtime code', () => {
     const dir = join(src, 'data/b1')
     for (const f of walk(dir).map(p => norm(relative(dir, p)))) {
       for (const i of importsOf(join(dir, f))) {
@@ -166,6 +171,8 @@ describe('src/data layering', () => {
         const ok =
           i.target === 'data/types' ||
           i.target === 'data/curriculum' ||
+          i.target === 'data/registry/selectors' ||
+          i.target === 'data/registry/refs-b1' || // its own unit references, loaded inside the lazy B1 chunk only
           i.target.startsWith('data/b1/') ||
           (i.target.startsWith('data/a2/') && i.typeOnly)
         expect(ok, `data/b1/${f} imports ${i.spec}`).toBe(true)
@@ -200,7 +207,11 @@ describe('src/data layering', () => {
     expect(offenders).toEqual([])
   })
 
-  it('the course registry depends only on data types', () => {
-    expect(importsOf(dataFile('course.ts')).map(i => i.target)).toEqual(['data/types'])
+  it('the course registry depends only on data types and the unit identity selectors', () => {
+    expect(
+      importsOf(dataFile('course.ts'))
+        .map(i => i.target)
+        .sort(),
+    ).toEqual(['data/registry/selectors', 'data/types'])
   })
 })

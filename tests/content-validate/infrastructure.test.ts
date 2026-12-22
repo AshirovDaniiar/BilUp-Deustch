@@ -324,7 +324,8 @@ describe('every A2 module is part of the validated bundle automatically', () => 
     const b = fullBundle() as unknown as Record<string, unknown>
     const bundleKey: Record<string, string> = { placement: 'placementItems' }
     for (const key of Object.keys(content)) {
-      if (key === 'unitSpeaking') continue
+      // both name the same scenarios; the validator still reads the positional list (moving it to unit ids is S5)
+      if (key === 'unitSpeaking' || key === 'speakingByUnit') continue
       expect(b[bundleKey[key] ?? key], `fullBundle() has no "${key}"`).toBeDefined()
     }
   })

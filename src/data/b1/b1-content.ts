@@ -78,6 +78,8 @@ import { UNIT_32_VOCABULARY } from './unit32/vocabulary'
 import { LEVEL_B1_ASSESSMENT, LEVEL_B1_TEST } from './level-test'
 import type { B1LevelAssessment } from './types'
 import { B1_MERKSATZE } from './b1-merksaetze'
+import { B1_UNIT_REFS } from '../registry/refs-b1'
+import { speakingScenarioByUnit } from '../registry/selectors'
 import { B1_LESETEXTE } from './b1-lesetexte'
 import { B1_V2_VOCABULARY } from './v2-vocabulary-units-01-10'
 import { B1_V2_VOCABULARY_11_20 } from './v2-vocabulary-units-11-20'
@@ -108,6 +110,8 @@ export interface B1Content {
   merksaetze: MerksatzUnit[]
   tests: B1TestDef[]
   unitSpeaking: string[]
+  /** the same scenarios addressed by unit ID (from the registry references); `unitSpeaking` stays for the validator */
+  speakingByUnit: Readonly<Record<number, string>>
   finalTests: A2FinalTest[]
   placement: A2PlacementItem[]
   tutorTemplates: TutorTemplate[]
@@ -131,6 +135,7 @@ export const B1_CONTENT: B1Content = {
   tests: [UNIT_21_TEST, UNIT_22_TEST, UNIT_23_TEST, UNIT_24_TEST, UNIT_25_TEST, UNIT_26_TEST, UNIT_27_TEST, UNIT_28_TEST, UNIT_29_TEST, UNIT_30_TEST, UNIT_31_TEST, UNIT_32_TEST, LEVEL_B1_TEST],
   /** speaking scenario per B1 unit; index 0 = Unit 21, index 1 = Unit 22, index 2 = Unit 23, index 3 = Unit 24, index 4 = Unit 25, index 5 = Unit 26, index 6 = Unit 27, index 7 = Unit 28, index 8 = Unit 29, index 9 = Unit 30, index 10 = Unit 31, index 11 = Unit 32 */
   unitSpeaking: [UNIT_21_SPEAKING_ID, UNIT_22_SPEAKING_ID, UNIT_23_SPEAKING_ID, UNIT_24_SPEAKING_ID, UNIT_25_SPEAKING_ID, UNIT_26_SPEAKING_ID, UNIT_27_SPEAKING_ID, UNIT_28_SPEAKING_ID, UNIT_29_SPEAKING_ID, UNIT_30_SPEAKING_ID, UNIT_31_SPEAKING_ID, UNIT_32_SPEAKING_ID],
+  speakingByUnit: speakingScenarioByUnit(B1_UNIT_REFS),
   finalTests: [
     { unit: 21, questions: UNIT_21_FINAL },
     { unit: 22, questions: UNIT_22_FINAL },

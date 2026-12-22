@@ -23,10 +23,11 @@ describe('A1 grammar mapping: existing lessons are REFERENCED, never created or 
       expect(g!.level, `${c} must be an A1-tagged lesson`).toBe('A1')
     }
   })
-  it('the new units reference exactly those lessons, in their approved positions', () => {
-    A1_GRAMMAR_TOPICS.forEach((t, i) => {
-      const unit = A1_UNITS[i]
-      if (i === 0) return // Unit 01 is the reused legacy unit and keeps its own lessons
+  it('the new units reference exactly those lessons, matched by unit id', () => {
+    A1_GRAMMAR_TOPICS.forEach(t => {
+      const unit = A1_UNITS.find(u => u.id === t.unit)!
+      expect(unit, `unit ${t.unit}`).toBeDefined()
+      if (t.unit === 1) return // Unit 01 is the reused legacy unit and keeps its own lessons
       expect(unit.grammarIds).toEqual(t.concept ? [t.concept] : [])
     })
     expect(A1_UNITS.slice(1).filter(u => u.grammarIds.length > 0)).toHaveLength(16)
