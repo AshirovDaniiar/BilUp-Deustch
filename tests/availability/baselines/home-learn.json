@@ -1,0 +1,3367 @@
+{
+ "currentUnit A1 empty": 1,
+ "home A1 empty": {
+  "where": [
+   "A1 · Юнит 1 · 0/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Hallo & Ich",
+   "Начните с первого урока."
+  ],
+  "href": "#/learn/unit/1/vocabulary"
+ },
+ "currentUnit A1 all": 138,
+ "home A1 all": {
+  "where": [
+   "A1 · Юнит 138 · 4/4"
+  ],
+  "title": [
+   "Unterwegs in der Stadt"
+  ],
+  "steps": [
+   "Обзор юнита",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/138"
+ },
+ "currentUnit A1 even-sections": 1,
+ "home A1 even-sections": {
+  "where": [
+   "A1 · Юнит 1 · 5/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Грамматика · Артикли der / die / das",
+   "Каждое существительное в немецком имеет род. Артикль пок…",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/topic/articles?unit=1"
+ },
+ "currentUnit A1 odd-sections": 1,
+ "home A1 odd-sections": {
+  "where": [
+   "A1 · Юнит 1 · 4/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Hallo & Ich",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/1/vocabulary"
+ },
+ "currentUnit A1 all-but-test": 1,
+ "home A1 all-but-test": {
+  "where": [
+   "A1 · Юнит 1 · 8/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Мини-тест · 8 вопросов",
+   "Юнит 1",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/practice/tests/unit-1"
+ },
+ "currentUnit A1 first-three": 1,
+ "home A1 first-three": {
+  "where": [
+   "A1 · Юнит 1 · 3/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Аудирование · Sich kennenlernen",
+   "A1 · 🎧 5",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/practice/listening/li01"
+ },
+ "currentUnit A1 vocabulary-only": 1,
+ "home A1 vocabulary-only": {
+  "where": [
+   "A1 · Юнит 1 · 1/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Грамматика · Артикли der / die / das",
+   "Каждое существительное в немецком имеет род. Артикль пок…",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/topic/articles?unit=1"
+ },
+ "currentUnit A1 first-1-done": 102,
+ "home A1 first-1-done": {
+  "where": [
+   "A1 · Юнит 102 · 0/4"
+  ],
+  "title": [
+   "Wer bin ich?"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Wer bin ich?",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/102/vocabulary"
+ },
+ "currentUnit A1 first-5-done": 106,
+ "home A1 first-5-done": {
+  "where": [
+   "A1 · Юнит 106 · 0/5"
+  ],
+  "title": [
+   "Mein Leben in Deutschland"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Mein Leben in Deutschland",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/106/vocabulary"
+ },
+ "currentUnit A1 all-but-last-done": 138,
+ "home A1 all-but-last-done": {
+  "where": [
+   "A1 · Юнит 138 · 0/4"
+  ],
+  "title": [
+   "Unterwegs in der Stadt"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Unterwegs in der Stadt",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/138/vocabulary"
+ },
+ "currentUnit A1 first-unit-vocab-grammar": 1,
+ "home A1 first-unit-vocab-grammar": {
+  "where": [
+   "A1 · Юнит 1 · 2/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Merksätze · Примеры: 5",
+   "Hallo & Ich",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/1/merksaetze"
+ },
+ "currentUnit A1 topic-keys": 1,
+ "home A1 topic-keys": {
+  "where": [
+   "A1 · Юнит 1 · 0/9"
+  ],
+  "title": [
+   "Hallo & Ich"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Hallo & Ich",
+   "Начните с первого урока."
+  ],
+  "href": "#/learn/unit/1/vocabulary"
+ },
+ "learn A1 empty": [
+  {
+   "href": "#/learn/unit/1",
+   "eyebrow": "ЮНИТ 01 · A1",
+   "title": "Hallo & Ich",
+   "text": "ЮНИТ 01 · A1Hallo & IchЗнакомство, приветствия, первые фразы23 слов·0/9 пройдено"
+  },
+  {
+   "href": "#/learn/unit/102",
+   "eyebrow": "ЮНИТ 02 · A1",
+   "title": "Wer bin ich?",
+   "text": "ЮНИТ 02 · A1Wer bin ich?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/103",
+   "eyebrow": "ЮНИТ 03 · A1",
+   "title": "Mein Tagesablauf",
+   "text": "ЮНИТ 03 · A1Mein Tagesablauf25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/104",
+   "eyebrow": "ЮНИТ 04 · A1",
+   "title": "Familie und Freunde",
+   "text": "ЮНИТ 04 · A1Familie und Freunde25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/105",
+   "eyebrow": "ЮНИТ 05 · A1",
+   "title": "Ich stelle mich vor",
+   "text": "ЮНИТ 05 · A1Ich stelle mich vor25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/106",
+   "eyebrow": "ЮНИТ 06 · A1",
+   "title": "Mein Leben in Deutschland",
+   "text": "ЮНИТ 06 · A1Mein Leben in Deutschland25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/107",
+   "eyebrow": "ЮНИТ 07 · A1",
+   "title": "Neue Bekanntschaften",
+   "text": "ЮНИТ 07 · A1Neue Bekanntschaften25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/108",
+   "eyebrow": "ЮНИТ 08 · A1",
+   "title": "Fragen über mich",
+   "text": "ЮНИТ 08 · A1Fragen über mich25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/109",
+   "eyebrow": "ЮНИТ 09 · A1",
+   "title": "Was machst du gern?",
+   "text": "ЮНИТ 09 · A1Was machst du gern?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/110",
+   "eyebrow": "ЮНИТ 10 · A1",
+   "title": "Dinge und Gegenstände",
+   "text": "ЮНИТ 10 · A1Dinge und Gegenstände25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/111",
+   "eyebrow": "ЮНИТ 11 · A1",
+   "title": "In meinem Zimmer",
+   "text": "ЮНИТ 11 · A1In meinem Zimmer25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/112",
+   "eyebrow": "ЮНИТ 12 · A1",
+   "title": "Was ist das?",
+   "text": "ЮНИТ 12 · A1Was ist das?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/113",
+   "eyebrow": "ЮНИТ 13 · A1",
+   "title": "Frühstück und Mahlzeiten",
+   "text": "ЮНИТ 13 · A1Frühstück und Mahlzeiten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/114",
+   "eyebrow": "ЮНИТ 14 · A1",
+   "title": "Meine Haustiere und Tiere",
+   "text": "ЮНИТ 14 · A1Meine Haustiere und Tiere25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/115",
+   "eyebrow": "ЮНИТ 15 · A1",
+   "title": "Zusammengesetzte Wörter im Alltag",
+   "text": "ЮНИТ 15 · A1Zusammengesetzte Wörter im Alltag25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/116",
+   "eyebrow": "ЮНИТ 16 · A1",
+   "title": "Meine Familie und meine Sachen",
+   "text": "ЮНИТ 16 · A1Meine Familie und meine Sachen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/117",
+   "eyebrow": "ЮНИТ 17 · A1",
+   "title": "Fragen beim Einkaufen",
+   "text": "ЮНИТ 17 · A1Fragen beim Einkaufen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/118",
+   "eyebrow": "ЮНИТ 18 · A1",
+   "title": "Menschen und Dinge beschreiben",
+   "text": "ЮНИТ 18 · A1Menschen und Dinge beschreiben25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/119",
+   "eyebrow": "ЮНИТ 19 · A1",
+   "title": "Was mache ich nicht?",
+   "text": "ЮНИТ 19 · A1Was mache ich nicht?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/120",
+   "eyebrow": "ЮНИТ 20 · A1",
+   "title": "Was habe ich nicht?",
+   "text": "ЮНИТ 20 · A1Was habe ich nicht?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/121",
+   "eyebrow": "ЮНИТ 21 · A1",
+   "title": "Wer oder was?",
+   "text": "ЮНИТ 21 · A1Wer oder was?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/122",
+   "eyebrow": "ЮНИТ 22 · A1",
+   "title": "Was kaufe und esse ich?",
+   "text": "ЮНИТ 22 · A1Was kaufe und esse ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/123",
+   "eyebrow": "ЮНИТ 23 · A1",
+   "title": "Meine täglichen Aktivitäten",
+   "text": "ЮНИТ 23 · A1Meine täglichen Aktivitäten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/124",
+   "eyebrow": "ЮНИТ 24 · A1",
+   "title": "Wem gehört das?",
+   "text": "ЮНИТ 24 · A1Wem gehört das?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/125",
+   "eyebrow": "ЮНИТ 25 · A1",
+   "title": "Geschenke für Freunde",
+   "text": "ЮНИТ 25 · A1Geschenke für Freunde25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/126",
+   "eyebrow": "ЮНИТ 26 · A1",
+   "title": "Freunde und Geschenke",
+   "text": "ЮНИТ 26 · A1Freunde und Geschenke25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/127",
+   "eyebrow": "ЮНИТ 27 · A1",
+   "title": "Was kann und muss ich?",
+   "text": "ЮНИТ 27 · A1Was kann und muss ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/128",
+   "eyebrow": "ЮНИТ 28 · A1",
+   "title": "Meine Wünsche und Möglichkeiten",
+   "text": "ЮНИТ 28 · A1Meine Wünsche und Möglichkeiten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/129",
+   "eyebrow": "ЮНИТ 29 · A1",
+   "title": "Mein Morgen und mein Alltag",
+   "text": "ЮНИТ 29 · A1Mein Morgen und mein Alltag25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/130",
+   "eyebrow": "ЮНИТ 30 · A1",
+   "title": "Im Restaurant und zu Hause",
+   "text": "ЮНИТ 30 · A1Im Restaurant und zu Hause25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/131",
+   "eyebrow": "ЮНИТ 31 · A1",
+   "title": "Meine Freizeit und Hobbys",
+   "text": "ЮНИТ 31 · A1Meine Freizeit und Hobbys25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/132",
+   "eyebrow": "ЮНИТ 32 · A1",
+   "title": "Uhrzeit, Tage und Termine",
+   "text": "ЮНИТ 32 · A1Uhrzeit, Tage und Termine25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/133",
+   "eyebrow": "ЮНИТ 33 · A1",
+   "title": "Wohin gehe ich?",
+   "text": "ЮНИТ 33 · A1Wohin gehe ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/134",
+   "eyebrow": "ЮНИТ 34 · A1",
+   "title": "Wo bin ich?",
+   "text": "ЮНИТ 34 · A1Wo bin ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/135",
+   "eyebrow": "ЮНИТ 35 · A1",
+   "title": "Meine Wohnung und Möbel",
+   "text": "ЮНИТ 35 · A1Meine Wohnung und Möbel25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/136",
+   "eyebrow": "ЮНИТ 36 · A1",
+   "title": "Früher und heute",
+   "text": "ЮНИТ 36 · A1Früher und heute25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/137",
+   "eyebrow": "ЮНИТ 37 · A1",
+   "title": "Was habe ich gemacht?",
+   "text": "ЮНИТ 37 · A1Was habe ich gemacht?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/138",
+   "eyebrow": "ЮНИТ 38 · A1",
+   "title": "Unterwegs in der Stadt",
+   "text": "ЮНИТ 38 · A1Unterwegs in der Stadt25 слов·0/4 пройдено"
+  }
+ ],
+ "learn A1 all": [
+  {
+   "href": "#/learn/unit/1",
+   "eyebrow": "ЮНИТ 01 · A1",
+   "title": "Hallo & Ich",
+   "text": "ЮНИТ 01 · A1Hallo & IchЗнакомство, приветствия, первые фразы23 слов·9/9 пройдено"
+  },
+  {
+   "href": "#/learn/unit/102",
+   "eyebrow": "ЮНИТ 02 · A1",
+   "title": "Wer bin ich?",
+   "text": "ЮНИТ 02 · A1Wer bin ich?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/103",
+   "eyebrow": "ЮНИТ 03 · A1",
+   "title": "Mein Tagesablauf",
+   "text": "ЮНИТ 03 · A1Mein Tagesablauf25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/104",
+   "eyebrow": "ЮНИТ 04 · A1",
+   "title": "Familie und Freunde",
+   "text": "ЮНИТ 04 · A1Familie und Freunde25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/105",
+   "eyebrow": "ЮНИТ 05 · A1",
+   "title": "Ich stelle mich vor",
+   "text": "ЮНИТ 05 · A1Ich stelle mich vor25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/106",
+   "eyebrow": "ЮНИТ 06 · A1",
+   "title": "Mein Leben in Deutschland",
+   "text": "ЮНИТ 06 · A1Mein Leben in Deutschland25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/107",
+   "eyebrow": "ЮНИТ 07 · A1",
+   "title": "Neue Bekanntschaften",
+   "text": "ЮНИТ 07 · A1Neue Bekanntschaften25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/108",
+   "eyebrow": "ЮНИТ 08 · A1",
+   "title": "Fragen über mich",
+   "text": "ЮНИТ 08 · A1Fragen über mich25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/109",
+   "eyebrow": "ЮНИТ 09 · A1",
+   "title": "Was machst du gern?",
+   "text": "ЮНИТ 09 · A1Was machst du gern?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/110",
+   "eyebrow": "ЮНИТ 10 · A1",
+   "title": "Dinge und Gegenstände",
+   "text": "ЮНИТ 10 · A1Dinge und Gegenstände25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/111",
+   "eyebrow": "ЮНИТ 11 · A1",
+   "title": "In meinem Zimmer",
+   "text": "ЮНИТ 11 · A1In meinem Zimmer25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/112",
+   "eyebrow": "ЮНИТ 12 · A1",
+   "title": "Was ist das?",
+   "text": "ЮНИТ 12 · A1Was ist das?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/113",
+   "eyebrow": "ЮНИТ 13 · A1",
+   "title": "Frühstück und Mahlzeiten",
+   "text": "ЮНИТ 13 · A1Frühstück und Mahlzeiten25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/114",
+   "eyebrow": "ЮНИТ 14 · A1",
+   "title": "Meine Haustiere und Tiere",
+   "text": "ЮНИТ 14 · A1Meine Haustiere und Tiere25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/115",
+   "eyebrow": "ЮНИТ 15 · A1",
+   "title": "Zusammengesetzte Wörter im Alltag",
+   "text": "ЮНИТ 15 · A1Zusammengesetzte Wörter im Alltag25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/116",
+   "eyebrow": "ЮНИТ 16 · A1",
+   "title": "Meine Familie und meine Sachen",
+   "text": "ЮНИТ 16 · A1Meine Familie und meine Sachen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/117",
+   "eyebrow": "ЮНИТ 17 · A1",
+   "title": "Fragen beim Einkaufen",
+   "text": "ЮНИТ 17 · A1Fragen beim Einkaufen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/118",
+   "eyebrow": "ЮНИТ 18 · A1",
+   "title": "Menschen und Dinge beschreiben",
+   "text": "ЮНИТ 18 · A1Menschen und Dinge beschreiben25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/119",
+   "eyebrow": "ЮНИТ 19 · A1",
+   "title": "Was mache ich nicht?",
+   "text": "ЮНИТ 19 · A1Was mache ich nicht?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/120",
+   "eyebrow": "ЮНИТ 20 · A1",
+   "title": "Was habe ich nicht?",
+   "text": "ЮНИТ 20 · A1Was habe ich nicht?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/121",
+   "eyebrow": "ЮНИТ 21 · A1",
+   "title": "Wer oder was?",
+   "text": "ЮНИТ 21 · A1Wer oder was?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/122",
+   "eyebrow": "ЮНИТ 22 · A1",
+   "title": "Was kaufe und esse ich?",
+   "text": "ЮНИТ 22 · A1Was kaufe und esse ich?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/123",
+   "eyebrow": "ЮНИТ 23 · A1",
+   "title": "Meine täglichen Aktivitäten",
+   "text": "ЮНИТ 23 · A1Meine täglichen Aktivitäten25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/124",
+   "eyebrow": "ЮНИТ 24 · A1",
+   "title": "Wem gehört das?",
+   "text": "ЮНИТ 24 · A1Wem gehört das?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/125",
+   "eyebrow": "ЮНИТ 25 · A1",
+   "title": "Geschenke für Freunde",
+   "text": "ЮНИТ 25 · A1Geschenke für Freunde25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/126",
+   "eyebrow": "ЮНИТ 26 · A1",
+   "title": "Freunde und Geschenke",
+   "text": "ЮНИТ 26 · A1Freunde und Geschenke25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/127",
+   "eyebrow": "ЮНИТ 27 · A1",
+   "title": "Was kann und muss ich?",
+   "text": "ЮНИТ 27 · A1Was kann und muss ich?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/128",
+   "eyebrow": "ЮНИТ 28 · A1",
+   "title": "Meine Wünsche und Möglichkeiten",
+   "text": "ЮНИТ 28 · A1Meine Wünsche und Möglichkeiten25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/129",
+   "eyebrow": "ЮНИТ 29 · A1",
+   "title": "Mein Morgen und mein Alltag",
+   "text": "ЮНИТ 29 · A1Mein Morgen und mein Alltag25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/130",
+   "eyebrow": "ЮНИТ 30 · A1",
+   "title": "Im Restaurant und zu Hause",
+   "text": "ЮНИТ 30 · A1Im Restaurant und zu Hause25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/131",
+   "eyebrow": "ЮНИТ 31 · A1",
+   "title": "Meine Freizeit und Hobbys",
+   "text": "ЮНИТ 31 · A1Meine Freizeit und Hobbys25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/132",
+   "eyebrow": "ЮНИТ 32 · A1",
+   "title": "Uhrzeit, Tage und Termine",
+   "text": "ЮНИТ 32 · A1Uhrzeit, Tage und Termine25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/133",
+   "eyebrow": "ЮНИТ 33 · A1",
+   "title": "Wohin gehe ich?",
+   "text": "ЮНИТ 33 · A1Wohin gehe ich?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/134",
+   "eyebrow": "ЮНИТ 34 · A1",
+   "title": "Wo bin ich?",
+   "text": "ЮНИТ 34 · A1Wo bin ich?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/135",
+   "eyebrow": "ЮНИТ 35 · A1",
+   "title": "Meine Wohnung und Möbel",
+   "text": "ЮНИТ 35 · A1Meine Wohnung und Möbel25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/136",
+   "eyebrow": "ЮНИТ 36 · A1",
+   "title": "Früher und heute",
+   "text": "ЮНИТ 36 · A1Früher und heute25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/137",
+   "eyebrow": "ЮНИТ 37 · A1",
+   "title": "Was habe ich gemacht?",
+   "text": "ЮНИТ 37 · A1Was habe ich gemacht?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/138",
+   "eyebrow": "ЮНИТ 38 · A1",
+   "title": "Unterwegs in der Stadt",
+   "text": "ЮНИТ 38 · A1Unterwegs in der Stadt25 слов·4/4 пройдено"
+  }
+ ],
+ "learn A1 even-sections": [
+  {
+   "href": "#/learn/unit/1",
+   "eyebrow": "ЮНИТ 01 · A1",
+   "title": "Hallo & Ich",
+   "text": "ЮНИТ 01 · A1Hallo & IchЗнакомство, приветствия, первые фразы23 слов·5/9 пройдено"
+  },
+  {
+   "href": "#/learn/unit/102",
+   "eyebrow": "ЮНИТ 02 · A1",
+   "title": "Wer bin ich?",
+   "text": "ЮНИТ 02 · A1Wer bin ich?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/103",
+   "eyebrow": "ЮНИТ 03 · A1",
+   "title": "Mein Tagesablauf",
+   "text": "ЮНИТ 03 · A1Mein Tagesablauf25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/104",
+   "eyebrow": "ЮНИТ 04 · A1",
+   "title": "Familie und Freunde",
+   "text": "ЮНИТ 04 · A1Familie und Freunde25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/105",
+   "eyebrow": "ЮНИТ 05 · A1",
+   "title": "Ich stelle mich vor",
+   "text": "ЮНИТ 05 · A1Ich stelle mich vor25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/106",
+   "eyebrow": "ЮНИТ 06 · A1",
+   "title": "Mein Leben in Deutschland",
+   "text": "ЮНИТ 06 · A1Mein Leben in Deutschland25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/107",
+   "eyebrow": "ЮНИТ 07 · A1",
+   "title": "Neue Bekanntschaften",
+   "text": "ЮНИТ 07 · A1Neue Bekanntschaften25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/108",
+   "eyebrow": "ЮНИТ 08 · A1",
+   "title": "Fragen über mich",
+   "text": "ЮНИТ 08 · A1Fragen über mich25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/109",
+   "eyebrow": "ЮНИТ 09 · A1",
+   "title": "Was machst du gern?",
+   "text": "ЮНИТ 09 · A1Was machst du gern?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/110",
+   "eyebrow": "ЮНИТ 10 · A1",
+   "title": "Dinge und Gegenstände",
+   "text": "ЮНИТ 10 · A1Dinge und Gegenstände25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/111",
+   "eyebrow": "ЮНИТ 11 · A1",
+   "title": "In meinem Zimmer",
+   "text": "ЮНИТ 11 · A1In meinem Zimmer25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/112",
+   "eyebrow": "ЮНИТ 12 · A1",
+   "title": "Was ist das?",
+   "text": "ЮНИТ 12 · A1Was ist das?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/113",
+   "eyebrow": "ЮНИТ 13 · A1",
+   "title": "Frühstück und Mahlzeiten",
+   "text": "ЮНИТ 13 · A1Frühstück und Mahlzeiten25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/114",
+   "eyebrow": "ЮНИТ 14 · A1",
+   "title": "Meine Haustiere und Tiere",
+   "text": "ЮНИТ 14 · A1Meine Haustiere und Tiere25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/115",
+   "eyebrow": "ЮНИТ 15 · A1",
+   "title": "Zusammengesetzte Wörter im Alltag",
+   "text": "ЮНИТ 15 · A1Zusammengesetzte Wörter im Alltag25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/116",
+   "eyebrow": "ЮНИТ 16 · A1",
+   "title": "Meine Familie und meine Sachen",
+   "text": "ЮНИТ 16 · A1Meine Familie und meine Sachen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/117",
+   "eyebrow": "ЮНИТ 17 · A1",
+   "title": "Fragen beim Einkaufen",
+   "text": "ЮНИТ 17 · A1Fragen beim Einkaufen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/118",
+   "eyebrow": "ЮНИТ 18 · A1",
+   "title": "Menschen und Dinge beschreiben",
+   "text": "ЮНИТ 18 · A1Menschen und Dinge beschreiben25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/119",
+   "eyebrow": "ЮНИТ 19 · A1",
+   "title": "Was mache ich nicht?",
+   "text": "ЮНИТ 19 · A1Was mache ich nicht?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/120",
+   "eyebrow": "ЮНИТ 20 · A1",
+   "title": "Was habe ich nicht?",
+   "text": "ЮНИТ 20 · A1Was habe ich nicht?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/121",
+   "eyebrow": "ЮНИТ 21 · A1",
+   "title": "Wer oder was?",
+   "text": "ЮНИТ 21 · A1Wer oder was?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/122",
+   "eyebrow": "ЮНИТ 22 · A1",
+   "title": "Was kaufe und esse ich?",
+   "text": "ЮНИТ 22 · A1Was kaufe und esse ich?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/123",
+   "eyebrow": "ЮНИТ 23 · A1",
+   "title": "Meine täglichen Aktivitäten",
+   "text": "ЮНИТ 23 · A1Meine täglichen Aktivitäten25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/124",
+   "eyebrow": "ЮНИТ 24 · A1",
+   "title": "Wem gehört das?",
+   "text": "ЮНИТ 24 · A1Wem gehört das?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/125",
+   "eyebrow": "ЮНИТ 25 · A1",
+   "title": "Geschenke für Freunde",
+   "text": "ЮНИТ 25 · A1Geschenke für Freunde25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/126",
+   "eyebrow": "ЮНИТ 26 · A1",
+   "title": "Freunde und Geschenke",
+   "text": "ЮНИТ 26 · A1Freunde und Geschenke25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/127",
+   "eyebrow": "ЮНИТ 27 · A1",
+   "title": "Was kann und muss ich?",
+   "text": "ЮНИТ 27 · A1Was kann und muss ich?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/128",
+   "eyebrow": "ЮНИТ 28 · A1",
+   "title": "Meine Wünsche und Möglichkeiten",
+   "text": "ЮНИТ 28 · A1Meine Wünsche und Möglichkeiten25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/129",
+   "eyebrow": "ЮНИТ 29 · A1",
+   "title": "Mein Morgen und mein Alltag",
+   "text": "ЮНИТ 29 · A1Mein Morgen und mein Alltag25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/130",
+   "eyebrow": "ЮНИТ 30 · A1",
+   "title": "Im Restaurant und zu Hause",
+   "text": "ЮНИТ 30 · A1Im Restaurant und zu Hause25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/131",
+   "eyebrow": "ЮНИТ 31 · A1",
+   "title": "Meine Freizeit und Hobbys",
+   "text": "ЮНИТ 31 · A1Meine Freizeit und Hobbys25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/132",
+   "eyebrow": "ЮНИТ 32 · A1",
+   "title": "Uhrzeit, Tage und Termine",
+   "text": "ЮНИТ 32 · A1Uhrzeit, Tage und Termine25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/133",
+   "eyebrow": "ЮНИТ 33 · A1",
+   "title": "Wohin gehe ich?",
+   "text": "ЮНИТ 33 · A1Wohin gehe ich?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/134",
+   "eyebrow": "ЮНИТ 34 · A1",
+   "title": "Wo bin ich?",
+   "text": "ЮНИТ 34 · A1Wo bin ich?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/135",
+   "eyebrow": "ЮНИТ 35 · A1",
+   "title": "Meine Wohnung und Möbel",
+   "text": "ЮНИТ 35 · A1Meine Wohnung und Möbel25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/136",
+   "eyebrow": "ЮНИТ 36 · A1",
+   "title": "Früher und heute",
+   "text": "ЮНИТ 36 · A1Früher und heute25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/137",
+   "eyebrow": "ЮНИТ 37 · A1",
+   "title": "Was habe ich gemacht?",
+   "text": "ЮНИТ 37 · A1Was habe ich gemacht?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/138",
+   "eyebrow": "ЮНИТ 38 · A1",
+   "title": "Unterwegs in der Stadt",
+   "text": "ЮНИТ 38 · A1Unterwegs in der Stadt25 слов·3/4 пройдено"
+  }
+ ],
+ "learn A1 first-5-done": [
+  {
+   "href": "#/learn/unit/1",
+   "eyebrow": "ЮНИТ 01 · A1",
+   "title": "Hallo & Ich",
+   "text": "ЮНИТ 01 · A1Hallo & IchЗнакомство, приветствия, первые фразы23 слов·9/9 пройдено"
+  },
+  {
+   "href": "#/learn/unit/102",
+   "eyebrow": "ЮНИТ 02 · A1",
+   "title": "Wer bin ich?",
+   "text": "ЮНИТ 02 · A1Wer bin ich?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/103",
+   "eyebrow": "ЮНИТ 03 · A1",
+   "title": "Mein Tagesablauf",
+   "text": "ЮНИТ 03 · A1Mein Tagesablauf25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/104",
+   "eyebrow": "ЮНИТ 04 · A1",
+   "title": "Familie und Freunde",
+   "text": "ЮНИТ 04 · A1Familie und Freunde25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/105",
+   "eyebrow": "ЮНИТ 05 · A1",
+   "title": "Ich stelle mich vor",
+   "text": "ЮНИТ 05 · A1Ich stelle mich vor25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/106",
+   "eyebrow": "ЮНИТ 06 · A1",
+   "title": "Mein Leben in Deutschland",
+   "text": "ЮНИТ 06 · A1Mein Leben in Deutschland25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/107",
+   "eyebrow": "ЮНИТ 07 · A1",
+   "title": "Neue Bekanntschaften",
+   "text": "ЮНИТ 07 · A1Neue Bekanntschaften25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/108",
+   "eyebrow": "ЮНИТ 08 · A1",
+   "title": "Fragen über mich",
+   "text": "ЮНИТ 08 · A1Fragen über mich25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/109",
+   "eyebrow": "ЮНИТ 09 · A1",
+   "title": "Was machst du gern?",
+   "text": "ЮНИТ 09 · A1Was machst du gern?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/110",
+   "eyebrow": "ЮНИТ 10 · A1",
+   "title": "Dinge und Gegenstände",
+   "text": "ЮНИТ 10 · A1Dinge und Gegenstände25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/111",
+   "eyebrow": "ЮНИТ 11 · A1",
+   "title": "In meinem Zimmer",
+   "text": "ЮНИТ 11 · A1In meinem Zimmer25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/112",
+   "eyebrow": "ЮНИТ 12 · A1",
+   "title": "Was ist das?",
+   "text": "ЮНИТ 12 · A1Was ist das?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/113",
+   "eyebrow": "ЮНИТ 13 · A1",
+   "title": "Frühstück und Mahlzeiten",
+   "text": "ЮНИТ 13 · A1Frühstück und Mahlzeiten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/114",
+   "eyebrow": "ЮНИТ 14 · A1",
+   "title": "Meine Haustiere und Tiere",
+   "text": "ЮНИТ 14 · A1Meine Haustiere und Tiere25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/115",
+   "eyebrow": "ЮНИТ 15 · A1",
+   "title": "Zusammengesetzte Wörter im Alltag",
+   "text": "ЮНИТ 15 · A1Zusammengesetzte Wörter im Alltag25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/116",
+   "eyebrow": "ЮНИТ 16 · A1",
+   "title": "Meine Familie und meine Sachen",
+   "text": "ЮНИТ 16 · A1Meine Familie und meine Sachen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/117",
+   "eyebrow": "ЮНИТ 17 · A1",
+   "title": "Fragen beim Einkaufen",
+   "text": "ЮНИТ 17 · A1Fragen beim Einkaufen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/118",
+   "eyebrow": "ЮНИТ 18 · A1",
+   "title": "Menschen und Dinge beschreiben",
+   "text": "ЮНИТ 18 · A1Menschen und Dinge beschreiben25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/119",
+   "eyebrow": "ЮНИТ 19 · A1",
+   "title": "Was mache ich nicht?",
+   "text": "ЮНИТ 19 · A1Was mache ich nicht?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/120",
+   "eyebrow": "ЮНИТ 20 · A1",
+   "title": "Was habe ich nicht?",
+   "text": "ЮНИТ 20 · A1Was habe ich nicht?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/121",
+   "eyebrow": "ЮНИТ 21 · A1",
+   "title": "Wer oder was?",
+   "text": "ЮНИТ 21 · A1Wer oder was?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/122",
+   "eyebrow": "ЮНИТ 22 · A1",
+   "title": "Was kaufe und esse ich?",
+   "text": "ЮНИТ 22 · A1Was kaufe und esse ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/123",
+   "eyebrow": "ЮНИТ 23 · A1",
+   "title": "Meine täglichen Aktivitäten",
+   "text": "ЮНИТ 23 · A1Meine täglichen Aktivitäten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/124",
+   "eyebrow": "ЮНИТ 24 · A1",
+   "title": "Wem gehört das?",
+   "text": "ЮНИТ 24 · A1Wem gehört das?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/125",
+   "eyebrow": "ЮНИТ 25 · A1",
+   "title": "Geschenke für Freunde",
+   "text": "ЮНИТ 25 · A1Geschenke für Freunde25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/126",
+   "eyebrow": "ЮНИТ 26 · A1",
+   "title": "Freunde und Geschenke",
+   "text": "ЮНИТ 26 · A1Freunde und Geschenke25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/127",
+   "eyebrow": "ЮНИТ 27 · A1",
+   "title": "Was kann und muss ich?",
+   "text": "ЮНИТ 27 · A1Was kann und muss ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/128",
+   "eyebrow": "ЮНИТ 28 · A1",
+   "title": "Meine Wünsche und Möglichkeiten",
+   "text": "ЮНИТ 28 · A1Meine Wünsche und Möglichkeiten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/129",
+   "eyebrow": "ЮНИТ 29 · A1",
+   "title": "Mein Morgen und mein Alltag",
+   "text": "ЮНИТ 29 · A1Mein Morgen und mein Alltag25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/130",
+   "eyebrow": "ЮНИТ 30 · A1",
+   "title": "Im Restaurant und zu Hause",
+   "text": "ЮНИТ 30 · A1Im Restaurant und zu Hause25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/131",
+   "eyebrow": "ЮНИТ 31 · A1",
+   "title": "Meine Freizeit und Hobbys",
+   "text": "ЮНИТ 31 · A1Meine Freizeit und Hobbys25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/132",
+   "eyebrow": "ЮНИТ 32 · A1",
+   "title": "Uhrzeit, Tage und Termine",
+   "text": "ЮНИТ 32 · A1Uhrzeit, Tage und Termine25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/133",
+   "eyebrow": "ЮНИТ 33 · A1",
+   "title": "Wohin gehe ich?",
+   "text": "ЮНИТ 33 · A1Wohin gehe ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/134",
+   "eyebrow": "ЮНИТ 34 · A1",
+   "title": "Wo bin ich?",
+   "text": "ЮНИТ 34 · A1Wo bin ich?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/135",
+   "eyebrow": "ЮНИТ 35 · A1",
+   "title": "Meine Wohnung und Möbel",
+   "text": "ЮНИТ 35 · A1Meine Wohnung und Möbel25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/136",
+   "eyebrow": "ЮНИТ 36 · A1",
+   "title": "Früher und heute",
+   "text": "ЮНИТ 36 · A1Früher und heute25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/137",
+   "eyebrow": "ЮНИТ 37 · A1",
+   "title": "Was habe ich gemacht?",
+   "text": "ЮНИТ 37 · A1Was habe ich gemacht?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/138",
+   "eyebrow": "ЮНИТ 38 · A1",
+   "title": "Unterwegs in der Stadt",
+   "text": "ЮНИТ 38 · A1Unterwegs in der Stadt25 слов·0/4 пройдено"
+  }
+ ],
+ "currentUnit A2 empty": 201,
+ "home A2 empty": {
+  "where": [
+   "A2 · Юнит 201 · 0/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Mein letztes Jahr",
+   "Начните с первого урока."
+  ],
+  "href": "#/learn/unit/201/vocabulary"
+ },
+ "currentUnit A2 all": 243,
+ "home A2 all": {
+  "where": [
+   "A2 · Юнит 243 · 5/5"
+  ],
+  "title": [
+   "Ratschläge und Anweisungen"
+  ],
+  "steps": [
+   "Обзор юнита",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/243"
+ },
+ "currentUnit A2 even-sections": 201,
+ "home A2 even-sections": {
+  "where": [
+   "A2 · Юнит 201 · 3/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Грамматика · Perfekt: что я пережил и сделал",
+   "В разговоре о прошлом немцы используют Perfekt: вспомога…",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/topic/a2-perfekt-erfahrungen?unit=201"
+ },
+ "currentUnit A2 odd-sections": 201,
+ "home A2 odd-sections": {
+  "where": [
+   "A2 · Юнит 201 · 2/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Mein letztes Jahr",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/201/vocabulary"
+ },
+ "currentUnit A2 all-but-test": 243,
+ "home A2 all-but-test": {
+  "where": [
+   "A2 · Юнит 243 · 5/5"
+  ],
+  "title": [
+   "Ratschläge und Anweisungen"
+  ],
+  "steps": [
+   "Обзор юнита",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/243"
+ },
+ "currentUnit A2 first-three": 201,
+ "home A2 first-three": {
+  "where": [
+   "A2 · Юнит 201 · 3/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Чтение · Mein letztes Jahr",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/practice/reading/a2-re-201-01"
+ },
+ "currentUnit A2 vocabulary-only": 201,
+ "home A2 vocabulary-only": {
+  "where": [
+   "A2 · Юнит 201 · 1/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Грамматика · Perfekt: что я пережил и сделал",
+   "В разговоре о прошлом немцы используют Perfekt: вспомога…",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/topic/a2-perfekt-erfahrungen?unit=201"
+ },
+ "currentUnit A2 first-1-done": 202,
+ "home A2 first-1-done": {
+  "where": [
+   "A2 · Юнит 202 · 0/4"
+  ],
+  "title": [
+   "Besondere Erlebnisse und Erinnerungen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Besondere Erlebnisse und Erinnerungen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/202/vocabulary"
+ },
+ "currentUnit A2 first-5-done": 206,
+ "home A2 first-5-done": {
+  "where": [
+   "A2 · Юнит 206 · 0/4"
+  ],
+  "title": [
+   "Menschen helfen und begegnen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Menschen helfen und begegnen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/206/vocabulary"
+ },
+ "currentUnit A2 all-but-last-done": 243,
+ "home A2 all-but-last-done": {
+  "where": [
+   "A2 · Юнит 243 · 0/5"
+  ],
+  "title": [
+   "Ratschläge und Anweisungen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Ratschläge und Anweisungen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/243/vocabulary"
+ },
+ "currentUnit A2 first-unit-vocab-grammar": 201,
+ "home A2 first-unit-vocab-grammar": {
+  "where": [
+   "A2 · Юнит 201 · 2/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Merksätze · Примеры: 6",
+   "Mein letztes Jahr",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/201/merksaetze"
+ },
+ "currentUnit A2 topic-keys": 201,
+ "home A2 topic-keys": {
+  "where": [
+   "A2 · Юнит 201 · 0/5"
+  ],
+  "title": [
+   "Mein letztes Jahr"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Mein letztes Jahr",
+   "Начните с первого урока."
+  ],
+  "href": "#/learn/unit/201/vocabulary"
+ },
+ "learn A2 empty": [
+  {
+   "href": "#/learn/unit/201",
+   "eyebrow": "ЮНИТ 01 · A2",
+   "title": "Mein letztes Jahr",
+   "text": "ЮНИТ 01 · A2Mein letztes Jahr25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/202",
+   "eyebrow": "ЮНИТ 02 · A2",
+   "title": "Besondere Erlebnisse und Erinnerungen",
+   "text": "ЮНИТ 02 · A2Besondere Erlebnisse und Erinnerungen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/203",
+   "eyebrow": "ЮНИТ 03 · A2",
+   "title": "Als ich ein Kind war",
+   "text": "ЮНИТ 03 · A2Als ich ein Kind war25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/204",
+   "eyebrow": "ЮНИТ 04 · A2",
+   "title": "Meine tägliche Routine",
+   "text": "ЮНИТ 04 · A2Meine tägliche Routine25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/205",
+   "eyebrow": "ЮНИТ 05 · A2",
+   "title": "Körperpflege und Gesundheit",
+   "text": "ЮНИТ 05 · A2Körperpflege und Gesundheit25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/206",
+   "eyebrow": "ЮНИТ 06 · A2",
+   "title": "Menschen helfen und begegnen",
+   "text": "ЮНИТ 06 · A2Menschen helfen und begegnen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/207",
+   "eyebrow": "ЮНИТ 07 · A2",
+   "title": "Geschenke und Überraschungen",
+   "text": "ЮНИТ 07 · A2Geschenke und Überraschungen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/208",
+   "eyebrow": "ЮНИТ 08 · A2",
+   "title": "Worüber sprechen wir?",
+   "text": "ЮНИТ 08 · A2Worüber sprechen wir?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/209",
+   "eyebrow": "ЮНИТ 09 · A2",
+   "title": "Meine Zukunftspläne",
+   "text": "ЮНИТ 09 · A2Meine Zukunftspläne25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/210",
+   "eyebrow": "ЮНИТ 10 · A2",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 10 · A2Geschichten und Erlebnisse erzählen23 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/211",
+   "eyebrow": "ЮНИТ 11 · A2",
+   "title": "Warum ist das so?",
+   "text": "ЮНИТ 11 · A2Warum ist das so?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/212",
+   "eyebrow": "ЮНИТ 12 · A2",
+   "title": "Was ich denke und glaube",
+   "text": "ЮНИТ 12 · A2Was ich denke und glaube25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/213",
+   "eyebrow": "ЮНИТ 13 · A2",
+   "title": "Was mache ich, wenn …?",
+   "text": "ЮНИТ 13 · A2Was mache ich, wenn …?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/214",
+   "eyebrow": "ЮНИТ 14 · A2",
+   "title": "Besondere Momente im Leben",
+   "text": "ЮНИТ 14 · A2Besondere Momente im Leben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/215",
+   "eyebrow": "ЮНИТ 15 · A2",
+   "title": "Höflich nachfragen",
+   "text": "ЮНИТ 15 · A2Höflich nachfragen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/216",
+   "eyebrow": "ЮНИТ 16 · A2",
+   "title": "Wünsche und persönliche Ziele",
+   "text": "ЮНИТ 16 · A2Wünsche und persönliche Ziele25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/217",
+   "eyebrow": "ЮНИТ 17 · A2",
+   "title": "Gründe und Folgen",
+   "text": "ЮНИТ 17 · A2Gründe und Folgen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/218",
+   "eyebrow": "ЮНИТ 18 · A2",
+   "title": "Menschen beschreiben",
+   "text": "ЮНИТ 18 · A2Menschen beschreiben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/219",
+   "eyebrow": "ЮНИТ 19 · A2",
+   "title": "Neue Menschen kennenlernen",
+   "text": "ЮНИТ 19 · A2Neue Menschen kennenlernen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/220",
+   "eyebrow": "ЮНИТ 20 · A2",
+   "title": "Eigenschaften und Charakter",
+   "text": "ЮНИТ 20 · A2Eigenschaften und Charakter25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/221",
+   "eyebrow": "ЮНИТ 21 · A2",
+   "title": "Familie und Besitz",
+   "text": "ЮНИТ 21 · A2Familie und Besitz25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/222",
+   "eyebrow": "ЮНИТ 22 · A2",
+   "title": "Menschen und Berufe",
+   "text": "ЮНИТ 22 · A2Menschen und Berufe25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/223",
+   "eyebrow": "ЮНИТ 23 · A2",
+   "title": "Beziehungen und Kommunikation",
+   "text": "ЮНИТ 23 · A2Beziehungen und Kommunikation25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/224",
+   "eyebrow": "ЮНИТ 24 · A2",
+   "title": "Jeder, niemand und etwas",
+   "text": "ЮНИТ 24 · A2Jeder, niemand und etwas25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/225",
+   "eyebrow": "ЮНИТ 25 · A2",
+   "title": "Menschen, die ich kenne",
+   "text": "ЮНИТ 25 · A2Menschen, die ich kenne25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/226",
+   "eyebrow": "ЮНИТ 26 · A2",
+   "title": "Dinge, die ich brauche",
+   "text": "ЮНИТ 26 · A2Dinge, die ich brauche25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/227",
+   "eyebrow": "ЮНИТ 27 · A2",
+   "title": "Stadt oder Land?",
+   "text": "ЮНИТ 27 · A2Stadt oder Land?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/228",
+   "eyebrow": "ЮНИТ 28 · A2",
+   "title": "Das Beste in meinem Leben",
+   "text": "ЮНИТ 28 · A2Das Beste in meinem Leben25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/229",
+   "eyebrow": "ЮНИТ 29 · A2",
+   "title": "Früher und heute im Vergleich",
+   "text": "ЮНИТ 29 · A2Früher und heute im Vergleich25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/230",
+   "eyebrow": "ЮНИТ 30 · A2",
+   "title": "Gute und schlechte Eigenschaften",
+   "text": "ЮНИТ 30 · A2Gute und schlechte Eigenschaften26 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/231",
+   "eyebrow": "ЮНИТ 31 · A2",
+   "title": "Mein Alltag und meine Umgebung",
+   "text": "ЮНИТ 31 · A2Mein Alltag und meine Umgebung25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/232",
+   "eyebrow": "ЮНИТ 32 · A2",
+   "title": "Meine Wohnung und mein Wohnort",
+   "text": "ЮНИТ 32 · A2Meine Wohnung und mein Wohnort25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/233",
+   "eyebrow": "ЮНИТ 33 · A2",
+   "title": "Gespräche und Reaktionen",
+   "text": "ЮНИТ 33 · A2Gespräche und Reaktionen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/234",
+   "eyebrow": "ЮНИТ 34 · A2",
+   "title": "Die Umgebung und ihre Besonderheiten",
+   "text": "ЮНИТ 34 · A2Die Umgebung und ihre Besonderheiten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/235",
+   "eyebrow": "ЮНИТ 35 · A2",
+   "title": "Schwierigkeiten im Alltag",
+   "text": "ЮНИТ 35 · A2Schwierigkeiten im Alltag25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/236",
+   "eyebrow": "ЮНИТ 36 · A2",
+   "title": "Entscheidungen und Konsequenzen",
+   "text": "ЮНИТ 36 · A2Entscheidungen und Konsequenzen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/237",
+   "eyebrow": "ЮНИТ 37 · A2",
+   "title": "Was macht meine Stadt besonders?",
+   "text": "ЮНИТ 37 · A2Was macht meine Stadt besonders?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/238",
+   "eyebrow": "ЮНИТ 38 · A2",
+   "title": "Entscheidungen treffen",
+   "text": "ЮНИТ 38 · A2Entscheidungen treffen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/239",
+   "eyebrow": "ЮНИТ 39 · A2",
+   "title": "Zwei Möglichkeiten verbinden",
+   "text": "ЮНИТ 39 · A2Zwei Möglichkeiten verbinden24 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/240",
+   "eyebrow": "ЮНИТ 40 · A2",
+   "title": "Was ist mir wichtig?",
+   "text": "ЮНИТ 40 · A2Was ist mir wichtig?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/241",
+   "eyebrow": "ЮНИТ 41 · A2",
+   "title": "Im Hotel und im Restaurant",
+   "text": "ЮНИТ 41 · A2Im Hotel und im Restaurant25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/242",
+   "eyebrow": "ЮНИТ 42 · A2",
+   "title": "Wenn ich mehr Zeit hätte …",
+   "text": "ЮНИТ 42 · A2Wenn ich mehr Zeit hätte …25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/243",
+   "eyebrow": "ЮНИТ 43 · A2",
+   "title": "Ratschläge und Anweisungen",
+   "text": "ЮНИТ 43 · A2Ratschläge und Anweisungen25 слов·0/5 пройдено"
+  }
+ ],
+ "learn A2 all": [
+  {
+   "href": "#/learn/unit/201",
+   "eyebrow": "ЮНИТ 01 · A2",
+   "title": "Mein letztes Jahr",
+   "text": "ЮНИТ 01 · A2Mein letztes Jahr25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/202",
+   "eyebrow": "ЮНИТ 02 · A2",
+   "title": "Besondere Erlebnisse und Erinnerungen",
+   "text": "ЮНИТ 02 · A2Besondere Erlebnisse und Erinnerungen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/203",
+   "eyebrow": "ЮНИТ 03 · A2",
+   "title": "Als ich ein Kind war",
+   "text": "ЮНИТ 03 · A2Als ich ein Kind war25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/204",
+   "eyebrow": "ЮНИТ 04 · A2",
+   "title": "Meine tägliche Routine",
+   "text": "ЮНИТ 04 · A2Meine tägliche Routine25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/205",
+   "eyebrow": "ЮНИТ 05 · A2",
+   "title": "Körperpflege und Gesundheit",
+   "text": "ЮНИТ 05 · A2Körperpflege und Gesundheit25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/206",
+   "eyebrow": "ЮНИТ 06 · A2",
+   "title": "Menschen helfen und begegnen",
+   "text": "ЮНИТ 06 · A2Menschen helfen und begegnen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/207",
+   "eyebrow": "ЮНИТ 07 · A2",
+   "title": "Geschenke und Überraschungen",
+   "text": "ЮНИТ 07 · A2Geschenke und Überraschungen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/208",
+   "eyebrow": "ЮНИТ 08 · A2",
+   "title": "Worüber sprechen wir?",
+   "text": "ЮНИТ 08 · A2Worüber sprechen wir?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/209",
+   "eyebrow": "ЮНИТ 09 · A2",
+   "title": "Meine Zukunftspläne",
+   "text": "ЮНИТ 09 · A2Meine Zukunftspläne25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/210",
+   "eyebrow": "ЮНИТ 10 · A2",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 10 · A2Geschichten und Erlebnisse erzählen23 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/211",
+   "eyebrow": "ЮНИТ 11 · A2",
+   "title": "Warum ist das so?",
+   "text": "ЮНИТ 11 · A2Warum ist das so?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/212",
+   "eyebrow": "ЮНИТ 12 · A2",
+   "title": "Was ich denke und glaube",
+   "text": "ЮНИТ 12 · A2Was ich denke und glaube25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/213",
+   "eyebrow": "ЮНИТ 13 · A2",
+   "title": "Was mache ich, wenn …?",
+   "text": "ЮНИТ 13 · A2Was mache ich, wenn …?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/214",
+   "eyebrow": "ЮНИТ 14 · A2",
+   "title": "Besondere Momente im Leben",
+   "text": "ЮНИТ 14 · A2Besondere Momente im Leben25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/215",
+   "eyebrow": "ЮНИТ 15 · A2",
+   "title": "Höflich nachfragen",
+   "text": "ЮНИТ 15 · A2Höflich nachfragen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/216",
+   "eyebrow": "ЮНИТ 16 · A2",
+   "title": "Wünsche und persönliche Ziele",
+   "text": "ЮНИТ 16 · A2Wünsche und persönliche Ziele25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/217",
+   "eyebrow": "ЮНИТ 17 · A2",
+   "title": "Gründe und Folgen",
+   "text": "ЮНИТ 17 · A2Gründe und Folgen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/218",
+   "eyebrow": "ЮНИТ 18 · A2",
+   "title": "Menschen beschreiben",
+   "text": "ЮНИТ 18 · A2Menschen beschreiben25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/219",
+   "eyebrow": "ЮНИТ 19 · A2",
+   "title": "Neue Menschen kennenlernen",
+   "text": "ЮНИТ 19 · A2Neue Menschen kennenlernen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/220",
+   "eyebrow": "ЮНИТ 20 · A2",
+   "title": "Eigenschaften und Charakter",
+   "text": "ЮНИТ 20 · A2Eigenschaften und Charakter25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/221",
+   "eyebrow": "ЮНИТ 21 · A2",
+   "title": "Familie und Besitz",
+   "text": "ЮНИТ 21 · A2Familie und Besitz25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/222",
+   "eyebrow": "ЮНИТ 22 · A2",
+   "title": "Menschen und Berufe",
+   "text": "ЮНИТ 22 · A2Menschen und Berufe25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/223",
+   "eyebrow": "ЮНИТ 23 · A2",
+   "title": "Beziehungen und Kommunikation",
+   "text": "ЮНИТ 23 · A2Beziehungen und Kommunikation25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/224",
+   "eyebrow": "ЮНИТ 24 · A2",
+   "title": "Jeder, niemand und etwas",
+   "text": "ЮНИТ 24 · A2Jeder, niemand und etwas25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/225",
+   "eyebrow": "ЮНИТ 25 · A2",
+   "title": "Menschen, die ich kenne",
+   "text": "ЮНИТ 25 · A2Menschen, die ich kenne25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/226",
+   "eyebrow": "ЮНИТ 26 · A2",
+   "title": "Dinge, die ich brauche",
+   "text": "ЮНИТ 26 · A2Dinge, die ich brauche25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/227",
+   "eyebrow": "ЮНИТ 27 · A2",
+   "title": "Stadt oder Land?",
+   "text": "ЮНИТ 27 · A2Stadt oder Land?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/228",
+   "eyebrow": "ЮНИТ 28 · A2",
+   "title": "Das Beste in meinem Leben",
+   "text": "ЮНИТ 28 · A2Das Beste in meinem Leben25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/229",
+   "eyebrow": "ЮНИТ 29 · A2",
+   "title": "Früher und heute im Vergleich",
+   "text": "ЮНИТ 29 · A2Früher und heute im Vergleich25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/230",
+   "eyebrow": "ЮНИТ 30 · A2",
+   "title": "Gute und schlechte Eigenschaften",
+   "text": "ЮНИТ 30 · A2Gute und schlechte Eigenschaften26 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/231",
+   "eyebrow": "ЮНИТ 31 · A2",
+   "title": "Mein Alltag und meine Umgebung",
+   "text": "ЮНИТ 31 · A2Mein Alltag und meine Umgebung25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/232",
+   "eyebrow": "ЮНИТ 32 · A2",
+   "title": "Meine Wohnung und mein Wohnort",
+   "text": "ЮНИТ 32 · A2Meine Wohnung und mein Wohnort25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/233",
+   "eyebrow": "ЮНИТ 33 · A2",
+   "title": "Gespräche und Reaktionen",
+   "text": "ЮНИТ 33 · A2Gespräche und Reaktionen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/234",
+   "eyebrow": "ЮНИТ 34 · A2",
+   "title": "Die Umgebung und ihre Besonderheiten",
+   "text": "ЮНИТ 34 · A2Die Umgebung und ihre Besonderheiten25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/235",
+   "eyebrow": "ЮНИТ 35 · A2",
+   "title": "Schwierigkeiten im Alltag",
+   "text": "ЮНИТ 35 · A2Schwierigkeiten im Alltag25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/236",
+   "eyebrow": "ЮНИТ 36 · A2",
+   "title": "Entscheidungen und Konsequenzen",
+   "text": "ЮНИТ 36 · A2Entscheidungen und Konsequenzen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/237",
+   "eyebrow": "ЮНИТ 37 · A2",
+   "title": "Was macht meine Stadt besonders?",
+   "text": "ЮНИТ 37 · A2Was macht meine Stadt besonders?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/238",
+   "eyebrow": "ЮНИТ 38 · A2",
+   "title": "Entscheidungen treffen",
+   "text": "ЮНИТ 38 · A2Entscheidungen treffen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/239",
+   "eyebrow": "ЮНИТ 39 · A2",
+   "title": "Zwei Möglichkeiten verbinden",
+   "text": "ЮНИТ 39 · A2Zwei Möglichkeiten verbinden24 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/240",
+   "eyebrow": "ЮНИТ 40 · A2",
+   "title": "Was ist mir wichtig?",
+   "text": "ЮНИТ 40 · A2Was ist mir wichtig?25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/241",
+   "eyebrow": "ЮНИТ 41 · A2",
+   "title": "Im Hotel und im Restaurant",
+   "text": "ЮНИТ 41 · A2Im Hotel und im Restaurant25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/242",
+   "eyebrow": "ЮНИТ 42 · A2",
+   "title": "Wenn ich mehr Zeit hätte …",
+   "text": "ЮНИТ 42 · A2Wenn ich mehr Zeit hätte …25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/243",
+   "eyebrow": "ЮНИТ 43 · A2",
+   "title": "Ratschläge und Anweisungen",
+   "text": "ЮНИТ 43 · A2Ratschläge und Anweisungen25 слов·5/5 пройдено"
+  }
+ ],
+ "learn A2 even-sections": [
+  {
+   "href": "#/learn/unit/201",
+   "eyebrow": "ЮНИТ 01 · A2",
+   "title": "Mein letztes Jahr",
+   "text": "ЮНИТ 01 · A2Mein letztes Jahr25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/202",
+   "eyebrow": "ЮНИТ 02 · A2",
+   "title": "Besondere Erlebnisse und Erinnerungen",
+   "text": "ЮНИТ 02 · A2Besondere Erlebnisse und Erinnerungen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/203",
+   "eyebrow": "ЮНИТ 03 · A2",
+   "title": "Als ich ein Kind war",
+   "text": "ЮНИТ 03 · A2Als ich ein Kind war25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/204",
+   "eyebrow": "ЮНИТ 04 · A2",
+   "title": "Meine tägliche Routine",
+   "text": "ЮНИТ 04 · A2Meine tägliche Routine25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/205",
+   "eyebrow": "ЮНИТ 05 · A2",
+   "title": "Körperpflege und Gesundheit",
+   "text": "ЮНИТ 05 · A2Körperpflege und Gesundheit25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/206",
+   "eyebrow": "ЮНИТ 06 · A2",
+   "title": "Menschen helfen und begegnen",
+   "text": "ЮНИТ 06 · A2Menschen helfen und begegnen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/207",
+   "eyebrow": "ЮНИТ 07 · A2",
+   "title": "Geschenke und Überraschungen",
+   "text": "ЮНИТ 07 · A2Geschenke und Überraschungen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/208",
+   "eyebrow": "ЮНИТ 08 · A2",
+   "title": "Worüber sprechen wir?",
+   "text": "ЮНИТ 08 · A2Worüber sprechen wir?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/209",
+   "eyebrow": "ЮНИТ 09 · A2",
+   "title": "Meine Zukunftspläne",
+   "text": "ЮНИТ 09 · A2Meine Zukunftspläne25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/210",
+   "eyebrow": "ЮНИТ 10 · A2",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 10 · A2Geschichten und Erlebnisse erzählen23 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/211",
+   "eyebrow": "ЮНИТ 11 · A2",
+   "title": "Warum ist das so?",
+   "text": "ЮНИТ 11 · A2Warum ist das so?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/212",
+   "eyebrow": "ЮНИТ 12 · A2",
+   "title": "Was ich denke und glaube",
+   "text": "ЮНИТ 12 · A2Was ich denke und glaube25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/213",
+   "eyebrow": "ЮНИТ 13 · A2",
+   "title": "Was mache ich, wenn …?",
+   "text": "ЮНИТ 13 · A2Was mache ich, wenn …?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/214",
+   "eyebrow": "ЮНИТ 14 · A2",
+   "title": "Besondere Momente im Leben",
+   "text": "ЮНИТ 14 · A2Besondere Momente im Leben25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/215",
+   "eyebrow": "ЮНИТ 15 · A2",
+   "title": "Höflich nachfragen",
+   "text": "ЮНИТ 15 · A2Höflich nachfragen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/216",
+   "eyebrow": "ЮНИТ 16 · A2",
+   "title": "Wünsche und persönliche Ziele",
+   "text": "ЮНИТ 16 · A2Wünsche und persönliche Ziele25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/217",
+   "eyebrow": "ЮНИТ 17 · A2",
+   "title": "Gründe und Folgen",
+   "text": "ЮНИТ 17 · A2Gründe und Folgen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/218",
+   "eyebrow": "ЮНИТ 18 · A2",
+   "title": "Menschen beschreiben",
+   "text": "ЮНИТ 18 · A2Menschen beschreiben25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/219",
+   "eyebrow": "ЮНИТ 19 · A2",
+   "title": "Neue Menschen kennenlernen",
+   "text": "ЮНИТ 19 · A2Neue Menschen kennenlernen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/220",
+   "eyebrow": "ЮНИТ 20 · A2",
+   "title": "Eigenschaften und Charakter",
+   "text": "ЮНИТ 20 · A2Eigenschaften und Charakter25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/221",
+   "eyebrow": "ЮНИТ 21 · A2",
+   "title": "Familie und Besitz",
+   "text": "ЮНИТ 21 · A2Familie und Besitz25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/222",
+   "eyebrow": "ЮНИТ 22 · A2",
+   "title": "Menschen und Berufe",
+   "text": "ЮНИТ 22 · A2Menschen und Berufe25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/223",
+   "eyebrow": "ЮНИТ 23 · A2",
+   "title": "Beziehungen und Kommunikation",
+   "text": "ЮНИТ 23 · A2Beziehungen und Kommunikation25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/224",
+   "eyebrow": "ЮНИТ 24 · A2",
+   "title": "Jeder, niemand und etwas",
+   "text": "ЮНИТ 24 · A2Jeder, niemand und etwas25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/225",
+   "eyebrow": "ЮНИТ 25 · A2",
+   "title": "Menschen, die ich kenne",
+   "text": "ЮНИТ 25 · A2Menschen, die ich kenne25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/226",
+   "eyebrow": "ЮНИТ 26 · A2",
+   "title": "Dinge, die ich brauche",
+   "text": "ЮНИТ 26 · A2Dinge, die ich brauche25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/227",
+   "eyebrow": "ЮНИТ 27 · A2",
+   "title": "Stadt oder Land?",
+   "text": "ЮНИТ 27 · A2Stadt oder Land?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/228",
+   "eyebrow": "ЮНИТ 28 · A2",
+   "title": "Das Beste in meinem Leben",
+   "text": "ЮНИТ 28 · A2Das Beste in meinem Leben25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/229",
+   "eyebrow": "ЮНИТ 29 · A2",
+   "title": "Früher und heute im Vergleich",
+   "text": "ЮНИТ 29 · A2Früher und heute im Vergleich25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/230",
+   "eyebrow": "ЮНИТ 30 · A2",
+   "title": "Gute und schlechte Eigenschaften",
+   "text": "ЮНИТ 30 · A2Gute und schlechte Eigenschaften26 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/231",
+   "eyebrow": "ЮНИТ 31 · A2",
+   "title": "Mein Alltag und meine Umgebung",
+   "text": "ЮНИТ 31 · A2Mein Alltag und meine Umgebung25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/232",
+   "eyebrow": "ЮНИТ 32 · A2",
+   "title": "Meine Wohnung und mein Wohnort",
+   "text": "ЮНИТ 32 · A2Meine Wohnung und mein Wohnort25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/233",
+   "eyebrow": "ЮНИТ 33 · A2",
+   "title": "Gespräche und Reaktionen",
+   "text": "ЮНИТ 33 · A2Gespräche und Reaktionen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/234",
+   "eyebrow": "ЮНИТ 34 · A2",
+   "title": "Die Umgebung und ihre Besonderheiten",
+   "text": "ЮНИТ 34 · A2Die Umgebung und ihre Besonderheiten25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/235",
+   "eyebrow": "ЮНИТ 35 · A2",
+   "title": "Schwierigkeiten im Alltag",
+   "text": "ЮНИТ 35 · A2Schwierigkeiten im Alltag25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/236",
+   "eyebrow": "ЮНИТ 36 · A2",
+   "title": "Entscheidungen und Konsequenzen",
+   "text": "ЮНИТ 36 · A2Entscheidungen und Konsequenzen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/237",
+   "eyebrow": "ЮНИТ 37 · A2",
+   "title": "Was macht meine Stadt besonders?",
+   "text": "ЮНИТ 37 · A2Was macht meine Stadt besonders?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/238",
+   "eyebrow": "ЮНИТ 38 · A2",
+   "title": "Entscheidungen treffen",
+   "text": "ЮНИТ 38 · A2Entscheidungen treffen25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/239",
+   "eyebrow": "ЮНИТ 39 · A2",
+   "title": "Zwei Möglichkeiten verbinden",
+   "text": "ЮНИТ 39 · A2Zwei Möglichkeiten verbinden24 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/240",
+   "eyebrow": "ЮНИТ 40 · A2",
+   "title": "Was ist mir wichtig?",
+   "text": "ЮНИТ 40 · A2Was ist mir wichtig?25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/241",
+   "eyebrow": "ЮНИТ 41 · A2",
+   "title": "Im Hotel und im Restaurant",
+   "text": "ЮНИТ 41 · A2Im Hotel und im Restaurant25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/242",
+   "eyebrow": "ЮНИТ 42 · A2",
+   "title": "Wenn ich mehr Zeit hätte …",
+   "text": "ЮНИТ 42 · A2Wenn ich mehr Zeit hätte …25 слов·3/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/243",
+   "eyebrow": "ЮНИТ 43 · A2",
+   "title": "Ratschläge und Anweisungen",
+   "text": "ЮНИТ 43 · A2Ratschläge und Anweisungen25 слов·3/5 пройдено"
+  }
+ ],
+ "learn A2 first-5-done": [
+  {
+   "href": "#/learn/unit/201",
+   "eyebrow": "ЮНИТ 01 · A2",
+   "title": "Mein letztes Jahr",
+   "text": "ЮНИТ 01 · A2Mein letztes Jahr25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/202",
+   "eyebrow": "ЮНИТ 02 · A2",
+   "title": "Besondere Erlebnisse und Erinnerungen",
+   "text": "ЮНИТ 02 · A2Besondere Erlebnisse und Erinnerungen25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/203",
+   "eyebrow": "ЮНИТ 03 · A2",
+   "title": "Als ich ein Kind war",
+   "text": "ЮНИТ 03 · A2Als ich ein Kind war25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/204",
+   "eyebrow": "ЮНИТ 04 · A2",
+   "title": "Meine tägliche Routine",
+   "text": "ЮНИТ 04 · A2Meine tägliche Routine25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/205",
+   "eyebrow": "ЮНИТ 05 · A2",
+   "title": "Körperpflege und Gesundheit",
+   "text": "ЮНИТ 05 · A2Körperpflege und Gesundheit25 слов·4/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/206",
+   "eyebrow": "ЮНИТ 06 · A2",
+   "title": "Menschen helfen und begegnen",
+   "text": "ЮНИТ 06 · A2Menschen helfen und begegnen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/207",
+   "eyebrow": "ЮНИТ 07 · A2",
+   "title": "Geschenke und Überraschungen",
+   "text": "ЮНИТ 07 · A2Geschenke und Überraschungen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/208",
+   "eyebrow": "ЮНИТ 08 · A2",
+   "title": "Worüber sprechen wir?",
+   "text": "ЮНИТ 08 · A2Worüber sprechen wir?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/209",
+   "eyebrow": "ЮНИТ 09 · A2",
+   "title": "Meine Zukunftspläne",
+   "text": "ЮНИТ 09 · A2Meine Zukunftspläne25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/210",
+   "eyebrow": "ЮНИТ 10 · A2",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 10 · A2Geschichten und Erlebnisse erzählen23 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/211",
+   "eyebrow": "ЮНИТ 11 · A2",
+   "title": "Warum ist das so?",
+   "text": "ЮНИТ 11 · A2Warum ist das so?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/212",
+   "eyebrow": "ЮНИТ 12 · A2",
+   "title": "Was ich denke und glaube",
+   "text": "ЮНИТ 12 · A2Was ich denke und glaube25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/213",
+   "eyebrow": "ЮНИТ 13 · A2",
+   "title": "Was mache ich, wenn …?",
+   "text": "ЮНИТ 13 · A2Was mache ich, wenn …?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/214",
+   "eyebrow": "ЮНИТ 14 · A2",
+   "title": "Besondere Momente im Leben",
+   "text": "ЮНИТ 14 · A2Besondere Momente im Leben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/215",
+   "eyebrow": "ЮНИТ 15 · A2",
+   "title": "Höflich nachfragen",
+   "text": "ЮНИТ 15 · A2Höflich nachfragen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/216",
+   "eyebrow": "ЮНИТ 16 · A2",
+   "title": "Wünsche und persönliche Ziele",
+   "text": "ЮНИТ 16 · A2Wünsche und persönliche Ziele25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/217",
+   "eyebrow": "ЮНИТ 17 · A2",
+   "title": "Gründe und Folgen",
+   "text": "ЮНИТ 17 · A2Gründe und Folgen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/218",
+   "eyebrow": "ЮНИТ 18 · A2",
+   "title": "Menschen beschreiben",
+   "text": "ЮНИТ 18 · A2Menschen beschreiben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/219",
+   "eyebrow": "ЮНИТ 19 · A2",
+   "title": "Neue Menschen kennenlernen",
+   "text": "ЮНИТ 19 · A2Neue Menschen kennenlernen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/220",
+   "eyebrow": "ЮНИТ 20 · A2",
+   "title": "Eigenschaften und Charakter",
+   "text": "ЮНИТ 20 · A2Eigenschaften und Charakter25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/221",
+   "eyebrow": "ЮНИТ 21 · A2",
+   "title": "Familie und Besitz",
+   "text": "ЮНИТ 21 · A2Familie und Besitz25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/222",
+   "eyebrow": "ЮНИТ 22 · A2",
+   "title": "Menschen und Berufe",
+   "text": "ЮНИТ 22 · A2Menschen und Berufe25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/223",
+   "eyebrow": "ЮНИТ 23 · A2",
+   "title": "Beziehungen und Kommunikation",
+   "text": "ЮНИТ 23 · A2Beziehungen und Kommunikation25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/224",
+   "eyebrow": "ЮНИТ 24 · A2",
+   "title": "Jeder, niemand und etwas",
+   "text": "ЮНИТ 24 · A2Jeder, niemand und etwas25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/225",
+   "eyebrow": "ЮНИТ 25 · A2",
+   "title": "Menschen, die ich kenne",
+   "text": "ЮНИТ 25 · A2Menschen, die ich kenne25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/226",
+   "eyebrow": "ЮНИТ 26 · A2",
+   "title": "Dinge, die ich brauche",
+   "text": "ЮНИТ 26 · A2Dinge, die ich brauche25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/227",
+   "eyebrow": "ЮНИТ 27 · A2",
+   "title": "Stadt oder Land?",
+   "text": "ЮНИТ 27 · A2Stadt oder Land?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/228",
+   "eyebrow": "ЮНИТ 28 · A2",
+   "title": "Das Beste in meinem Leben",
+   "text": "ЮНИТ 28 · A2Das Beste in meinem Leben25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/229",
+   "eyebrow": "ЮНИТ 29 · A2",
+   "title": "Früher und heute im Vergleich",
+   "text": "ЮНИТ 29 · A2Früher und heute im Vergleich25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/230",
+   "eyebrow": "ЮНИТ 30 · A2",
+   "title": "Gute und schlechte Eigenschaften",
+   "text": "ЮНИТ 30 · A2Gute und schlechte Eigenschaften26 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/231",
+   "eyebrow": "ЮНИТ 31 · A2",
+   "title": "Mein Alltag und meine Umgebung",
+   "text": "ЮНИТ 31 · A2Mein Alltag und meine Umgebung25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/232",
+   "eyebrow": "ЮНИТ 32 · A2",
+   "title": "Meine Wohnung und mein Wohnort",
+   "text": "ЮНИТ 32 · A2Meine Wohnung und mein Wohnort25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/233",
+   "eyebrow": "ЮНИТ 33 · A2",
+   "title": "Gespräche und Reaktionen",
+   "text": "ЮНИТ 33 · A2Gespräche und Reaktionen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/234",
+   "eyebrow": "ЮНИТ 34 · A2",
+   "title": "Die Umgebung und ihre Besonderheiten",
+   "text": "ЮНИТ 34 · A2Die Umgebung und ihre Besonderheiten25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/235",
+   "eyebrow": "ЮНИТ 35 · A2",
+   "title": "Schwierigkeiten im Alltag",
+   "text": "ЮНИТ 35 · A2Schwierigkeiten im Alltag25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/236",
+   "eyebrow": "ЮНИТ 36 · A2",
+   "title": "Entscheidungen und Konsequenzen",
+   "text": "ЮНИТ 36 · A2Entscheidungen und Konsequenzen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/237",
+   "eyebrow": "ЮНИТ 37 · A2",
+   "title": "Was macht meine Stadt besonders?",
+   "text": "ЮНИТ 37 · A2Was macht meine Stadt besonders?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/238",
+   "eyebrow": "ЮНИТ 38 · A2",
+   "title": "Entscheidungen treffen",
+   "text": "ЮНИТ 38 · A2Entscheidungen treffen25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/239",
+   "eyebrow": "ЮНИТ 39 · A2",
+   "title": "Zwei Möglichkeiten verbinden",
+   "text": "ЮНИТ 39 · A2Zwei Möglichkeiten verbinden24 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/240",
+   "eyebrow": "ЮНИТ 40 · A2",
+   "title": "Was ist mir wichtig?",
+   "text": "ЮНИТ 40 · A2Was ist mir wichtig?25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/241",
+   "eyebrow": "ЮНИТ 41 · A2",
+   "title": "Im Hotel und im Restaurant",
+   "text": "ЮНИТ 41 · A2Im Hotel und im Restaurant25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/242",
+   "eyebrow": "ЮНИТ 42 · A2",
+   "title": "Wenn ich mehr Zeit hätte …",
+   "text": "ЮНИТ 42 · A2Wenn ich mehr Zeit hätte …25 слов·0/4 пройдено"
+  },
+  {
+   "href": "#/learn/unit/243",
+   "eyebrow": "ЮНИТ 43 · A2",
+   "title": "Ratschläge und Anweisungen",
+   "text": "ЮНИТ 43 · A2Ratschläge und Anweisungen25 слов·0/5 пройдено"
+  }
+ ],
+ "currentUnit B1 empty": 301,
+ "home B1 empty": {
+  "where": [
+   "B1 · Юнит 301 · 0/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Geschichten und Erlebnisse erzählen",
+   "Начните с первого урока."
+  ],
+  "href": "#/learn/unit/301/vocabulary"
+ },
+ "currentUnit B1 all": 336,
+ "home B1 all": {
+  "where": [
+   "B1 · Юнит 336 · 5/5"
+  ],
+  "title": [
+   "Worauf kommt es an?"
+  ],
+  "steps": [
+   "Обзор юнита",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/336"
+ },
+ "currentUnit B1 even-sections": 301,
+ "home B1 even-sections": {
+  "where": [
+   "B1 · Юнит 301 · 3/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Грамматика · Präteritum — правильные и неправильные глаголы",
+   "Präteritum — «рассказывающее» прошедшее время: им пишут …",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/topic/b1-praeteritum-regelmaessig-unregelmaessig?unit=301"
+ },
+ "currentUnit B1 odd-sections": 301,
+ "home B1 odd-sections": {
+  "where": [
+   "B1 · Юнит 301 · 2/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Geschichten und Erlebnisse erzählen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/301/vocabulary"
+ },
+ "currentUnit B1 all-but-test": 336,
+ "home B1 all-but-test": {
+  "where": [
+   "B1 · Юнит 336 · 5/5"
+  ],
+  "title": [
+   "Worauf kommt es an?"
+  ],
+  "steps": [
+   "Обзор юнита",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/336"
+ },
+ "currentUnit B1 first-three": 301,
+ "home B1 first-three": {
+  "where": [
+   "B1 · Юнит 301 · 3/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Чтение · Geschichten und Erlebnisse erzählen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/practice/reading/b1-re-301-01"
+ },
+ "currentUnit B1 vocabulary-only": 301,
+ "home B1 vocabulary-only": {
+  "where": [
+   "B1 · Юнит 301 · 1/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Грамматика · Präteritum — правильные и неправильные глаголы",
+   "Präteritum — «рассказывающее» прошедшее время: им пишут …",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/topic/b1-praeteritum-regelmaessig-unregelmaessig?unit=301"
+ },
+ "currentUnit B1 first-1-done": 302,
+ "home B1 first-1-done": {
+  "where": [
+   "B1 · Юнит 302 · 0/5"
+  ],
+  "title": [
+   "Was vorher passiert war"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Was vorher passiert war",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/302/vocabulary"
+ },
+ "currentUnit B1 first-5-done": 306,
+ "home B1 first-5-done": {
+  "where": [
+   "B1 · Юнит 306 · 0/5"
+  ],
+  "title": [
+   "Arbeit, Alltag und Entscheidungen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Arbeit, Alltag und Entscheidungen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/306/vocabulary"
+ },
+ "currentUnit B1 all-but-last-done": 336,
+ "home B1 all-but-last-done": {
+  "where": [
+   "B1 · Юнит 336 · 0/5"
+  ],
+  "title": [
+   "Worauf kommt es an?"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Worauf kommt es an?",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/336/vocabulary"
+ },
+ "currentUnit B1 first-unit-vocab-grammar": 301,
+ "home B1 first-unit-vocab-grammar": {
+  "where": [
+   "B1 · Юнит 301 · 2/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Merksätze · Примеры: 8",
+   "Geschichten und Erlebnisse erzählen",
+   "Продолжайте с того места, где остановились."
+  ],
+  "href": "#/learn/unit/301/merksaetze"
+ },
+ "currentUnit B1 topic-keys": 301,
+ "home B1 topic-keys": {
+  "where": [
+   "B1 · Юнит 301 · 0/5"
+  ],
+  "title": [
+   "Geschichten und Erlebnisse erzählen"
+  ],
+  "steps": [
+   "Слова · 10 новых слов",
+   "Geschichten und Erlebnisse erzählen",
+   "Начните с первого урока."
+  ],
+  "href": "#/learn/unit/301/vocabulary"
+ },
+ "learn B1 empty": [
+  {
+   "href": "#/learn/unit/301",
+   "eyebrow": "ЮНИТ 01 · B1",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 01 · B1Geschichten und Erlebnisse erzählen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/302",
+   "eyebrow": "ЮНИТ 02 · B1",
+   "title": "Was vorher passiert war",
+   "text": "ЮНИТ 02 · B1Was vorher passiert war25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/303",
+   "eyebrow": "ЮНИТ 03 · B1",
+   "title": "Vergangenheit, Gegenwart und Zukunft",
+   "text": "ЮНИТ 03 · B1Vergangenheit, Gegenwart und Zukunft25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/304",
+   "eyebrow": "ЮНИТ 04 · B1",
+   "title": "Wie wird die Zukunft aussehen?",
+   "text": "ЮНИТ 04 · B1Wie wird die Zukunft aussehen?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/305",
+   "eyebrow": "ЮНИТ 05 · B1",
+   "title": "Beziehungen und Gespräche",
+   "text": "ЮНИТ 05 · B1Beziehungen und Gespräche25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/306",
+   "eyebrow": "ЮНИТ 06 · B1",
+   "title": "Arbeit, Alltag und Entscheidungen",
+   "text": "ЮНИТ 06 · B1Arbeit, Alltag und Entscheidungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/307",
+   "eyebrow": "ЮНИТ 07 · B1",
+   "title": "Was mache ich vorher und nachher?",
+   "text": "ЮНИТ 07 · B1Was mache ich vorher und nachher?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/308",
+   "eyebrow": "ЮНИТ 08 · B1",
+   "title": "Schwierigkeiten und Herausforderungen",
+   "text": "ЮНИТ 08 · B1Schwierigkeiten und Herausforderungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/309",
+   "eyebrow": "ЮНИТ 09 · B1",
+   "title": "Zwei Dinge gleichzeitig",
+   "text": "ЮНИТ 09 · B1Zwei Dinge gleichzeitig25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/310",
+   "eyebrow": "ЮНИТ 10 · B1",
+   "title": "Veränderungen im Leben",
+   "text": "ЮНИТ 10 · B1Veränderungen im Leben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/311",
+   "eyebrow": "ЮНИТ 11 · B1",
+   "title": "Pläne, Ziele und Möglichkeiten",
+   "text": "ЮНИТ 11 · B1Pläne, Ziele und Möglichkeiten25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/312",
+   "eyebrow": "ЮНИТ 12 · B1",
+   "title": "Ziele erreichen und Wünsche verwirklichen",
+   "text": "ЮНИТ 12 · B1Ziele erreichen und Wünsche verwirklichen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/313",
+   "eyebrow": "ЮНИТ 13 · B1",
+   "title": "Verschiedene Möglichkeiten verbinden",
+   "text": "ЮНИТ 13 · B1Verschiedene Möglichkeiten verbinden25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/314",
+   "eyebrow": "ЮНИТ 14 · B1",
+   "title": "Komplexe Gedanken ausdrücken",
+   "text": "ЮНИТ 14 · B1Komplexe Gedanken ausdrücken25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/315",
+   "eyebrow": "ЮНИТ 15 · B1",
+   "title": "Menschen, denen ich begegne",
+   "text": "ЮНИТ 15 · B1Menschen, denen ich begegne25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/316",
+   "eyebrow": "ЮНИТ 16 · B1",
+   "title": "Menschen und Dinge, über die ich spreche",
+   "text": "ЮНИТ 16 · B1Menschen und Dinge, über die ich spreche25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/317",
+   "eyebrow": "ЮНИТ 17 · B1",
+   "title": "Alles, was mir wichtig ist",
+   "text": "ЮНИТ 17 · B1Alles, was mir wichtig ist25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/318",
+   "eyebrow": "ЮНИТ 18 · B1",
+   "title": "Wie werden Produkte hergestellt?",
+   "text": "ЮНИТ 18 · B1Wie werden Produkte hergestellt?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/319",
+   "eyebrow": "ЮНИТ 19 · B1",
+   "title": "Wie wurde früher gearbeitet?",
+   "text": "ЮНИТ 19 · B1Wie wurde früher gearbeitet?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/320",
+   "eyebrow": "ЮНИТ 20 · B1",
+   "title": "Wie sieht die Welt heute aus?",
+   "text": "ЮНИТ 20 · B1Wie sieht die Welt heute aus?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/321",
+   "eyebrow": "ЮНИТ 21 · B1",
+   "title": "Wenn ich die Möglichkeit hätte …",
+   "text": "ЮНИТ 21 · B1Wenn ich die Möglichkeit hätte …25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/322",
+   "eyebrow": "ЮНИТ 22 · B1",
+   "title": "Was würde ich an deiner Stelle tun?",
+   "text": "ЮНИТ 22 · B1Was würde ich an deiner Stelle tun?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/323",
+   "eyebrow": "ЮНИТ 23 · B1",
+   "title": "Was andere Menschen gesagt haben",
+   "text": "ЮНИТ 23 · B1Was andere Menschen gesagt haben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/324",
+   "eyebrow": "ЮНИТ 24 · B1",
+   "title": "Nachrichten und Informationen wiedergeben",
+   "text": "ЮНИТ 24 · B1Nachrichten und Informationen wiedergeben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/325",
+   "eyebrow": "ЮНИТ 25 · B1",
+   "title": "Besitz, Herkunft und Zusammenhänge",
+   "text": "ЮНИТ 25 · B1Besitz, Herkunft und Zusammenhänge25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/326",
+   "eyebrow": "ЮНИТ 26 · B1",
+   "title": "Menschen, Orte und Dinge genauer beschreiben",
+   "text": "ЮНИТ 26 · B1Menschen, Orte und Dinge genauer beschreiben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/327",
+   "eyebrow": "ЮНИТ 27 · B1",
+   "title": "Menschen und ihre Eigenschaften",
+   "text": "ЮНИТ 27 · B1Menschen und ihre Eigenschaften25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/328",
+   "eyebrow": "ЮНИТ 28 · B1",
+   "title": "Eigenschaften und Beschreibungen",
+   "text": "ЮНИТ 28 · B1Eigenschaften und Beschreibungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/329",
+   "eyebrow": "ЮНИТ 29 · B1",
+   "title": "Informationen richtig strukturieren",
+   "text": "ЮНИТ 29 · B1Informationen richtig strukturieren25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/330",
+   "eyebrow": "ЮНИТ 30 · B1",
+   "title": "Handlungen und Prozesse als Nomen",
+   "text": "ЮНИТ 30 · B1Handlungen und Prozesse als Nomen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/331",
+   "eyebrow": "ЮНИТ 31 · B1",
+   "title": "Alltagssprache und formelle Sprache",
+   "text": "ЮНИТ 31 · B1Alltagssprache und formelle Sprache25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/332",
+   "eyebrow": "ЮНИТ 32 · B1",
+   "title": "Gegensätze und unerwartete Situationen",
+   "text": "ЮНИТ 32 · B1Gegensätze und unerwartete Situationen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/333",
+   "eyebrow": "ЮНИТ 33 · B1",
+   "title": "Ursachen und Konsequenzen",
+   "text": "ЮНИТ 33 · B1Ursachen und Konsequenzen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/334",
+   "eyebrow": "ЮНИТ 34 · B1",
+   "title": "Ziele und Absichten",
+   "text": "ЮНИТ 34 · B1Ziele und Absichten25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/335",
+   "eyebrow": "ЮНИТ 35 · B1",
+   "title": "Gesellschaft, Umwelt und Veränderungen",
+   "text": "ЮНИТ 35 · B1Gesellschaft, Umwelt und Veränderungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/336",
+   "eyebrow": "ЮНИТ 36 · B1",
+   "title": "Worauf kommt es an?",
+   "text": "ЮНИТ 36 · B1Worauf kommt es an?25 слов·0/5 пройдено"
+  }
+ ],
+ "learn B1 all": [
+  {
+   "href": "#/learn/unit/301",
+   "eyebrow": "ЮНИТ 01 · B1",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 01 · B1Geschichten und Erlebnisse erzählen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/302",
+   "eyebrow": "ЮНИТ 02 · B1",
+   "title": "Was vorher passiert war",
+   "text": "ЮНИТ 02 · B1Was vorher passiert war25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/303",
+   "eyebrow": "ЮНИТ 03 · B1",
+   "title": "Vergangenheit, Gegenwart und Zukunft",
+   "text": "ЮНИТ 03 · B1Vergangenheit, Gegenwart und Zukunft25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/304",
+   "eyebrow": "ЮНИТ 04 · B1",
+   "title": "Wie wird die Zukunft aussehen?",
+   "text": "ЮНИТ 04 · B1Wie wird die Zukunft aussehen?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/305",
+   "eyebrow": "ЮНИТ 05 · B1",
+   "title": "Beziehungen und Gespräche",
+   "text": "ЮНИТ 05 · B1Beziehungen und Gespräche25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/306",
+   "eyebrow": "ЮНИТ 06 · B1",
+   "title": "Arbeit, Alltag und Entscheidungen",
+   "text": "ЮНИТ 06 · B1Arbeit, Alltag und Entscheidungen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/307",
+   "eyebrow": "ЮНИТ 07 · B1",
+   "title": "Was mache ich vorher und nachher?",
+   "text": "ЮНИТ 07 · B1Was mache ich vorher und nachher?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/308",
+   "eyebrow": "ЮНИТ 08 · B1",
+   "title": "Schwierigkeiten und Herausforderungen",
+   "text": "ЮНИТ 08 · B1Schwierigkeiten und Herausforderungen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/309",
+   "eyebrow": "ЮНИТ 09 · B1",
+   "title": "Zwei Dinge gleichzeitig",
+   "text": "ЮНИТ 09 · B1Zwei Dinge gleichzeitig25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/310",
+   "eyebrow": "ЮНИТ 10 · B1",
+   "title": "Veränderungen im Leben",
+   "text": "ЮНИТ 10 · B1Veränderungen im Leben25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/311",
+   "eyebrow": "ЮНИТ 11 · B1",
+   "title": "Pläne, Ziele und Möglichkeiten",
+   "text": "ЮНИТ 11 · B1Pläne, Ziele und Möglichkeiten25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/312",
+   "eyebrow": "ЮНИТ 12 · B1",
+   "title": "Ziele erreichen und Wünsche verwirklichen",
+   "text": "ЮНИТ 12 · B1Ziele erreichen und Wünsche verwirklichen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/313",
+   "eyebrow": "ЮНИТ 13 · B1",
+   "title": "Verschiedene Möglichkeiten verbinden",
+   "text": "ЮНИТ 13 · B1Verschiedene Möglichkeiten verbinden25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/314",
+   "eyebrow": "ЮНИТ 14 · B1",
+   "title": "Komplexe Gedanken ausdrücken",
+   "text": "ЮНИТ 14 · B1Komplexe Gedanken ausdrücken25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/315",
+   "eyebrow": "ЮНИТ 15 · B1",
+   "title": "Menschen, denen ich begegne",
+   "text": "ЮНИТ 15 · B1Menschen, denen ich begegne25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/316",
+   "eyebrow": "ЮНИТ 16 · B1",
+   "title": "Menschen und Dinge, über die ich spreche",
+   "text": "ЮНИТ 16 · B1Menschen und Dinge, über die ich spreche25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/317",
+   "eyebrow": "ЮНИТ 17 · B1",
+   "title": "Alles, was mir wichtig ist",
+   "text": "ЮНИТ 17 · B1Alles, was mir wichtig ist25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/318",
+   "eyebrow": "ЮНИТ 18 · B1",
+   "title": "Wie werden Produkte hergestellt?",
+   "text": "ЮНИТ 18 · B1Wie werden Produkte hergestellt?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/319",
+   "eyebrow": "ЮНИТ 19 · B1",
+   "title": "Wie wurde früher gearbeitet?",
+   "text": "ЮНИТ 19 · B1Wie wurde früher gearbeitet?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/320",
+   "eyebrow": "ЮНИТ 20 · B1",
+   "title": "Wie sieht die Welt heute aus?",
+   "text": "ЮНИТ 20 · B1Wie sieht die Welt heute aus?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/321",
+   "eyebrow": "ЮНИТ 21 · B1",
+   "title": "Wenn ich die Möglichkeit hätte …",
+   "text": "ЮНИТ 21 · B1Wenn ich die Möglichkeit hätte …25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/322",
+   "eyebrow": "ЮНИТ 22 · B1",
+   "title": "Was würde ich an deiner Stelle tun?",
+   "text": "ЮНИТ 22 · B1Was würde ich an deiner Stelle tun?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/323",
+   "eyebrow": "ЮНИТ 23 · B1",
+   "title": "Was andere Menschen gesagt haben",
+   "text": "ЮНИТ 23 · B1Was andere Menschen gesagt haben25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/324",
+   "eyebrow": "ЮНИТ 24 · B1",
+   "title": "Nachrichten und Informationen wiedergeben",
+   "text": "ЮНИТ 24 · B1Nachrichten und Informationen wiedergeben25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/325",
+   "eyebrow": "ЮНИТ 25 · B1",
+   "title": "Besitz, Herkunft und Zusammenhänge",
+   "text": "ЮНИТ 25 · B1Besitz, Herkunft und Zusammenhänge25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/326",
+   "eyebrow": "ЮНИТ 26 · B1",
+   "title": "Menschen, Orte und Dinge genauer beschreiben",
+   "text": "ЮНИТ 26 · B1Menschen, Orte und Dinge genauer beschreiben25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/327",
+   "eyebrow": "ЮНИТ 27 · B1",
+   "title": "Menschen und ihre Eigenschaften",
+   "text": "ЮНИТ 27 · B1Menschen und ihre Eigenschaften25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/328",
+   "eyebrow": "ЮНИТ 28 · B1",
+   "title": "Eigenschaften und Beschreibungen",
+   "text": "ЮНИТ 28 · B1Eigenschaften und Beschreibungen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/329",
+   "eyebrow": "ЮНИТ 29 · B1",
+   "title": "Informationen richtig strukturieren",
+   "text": "ЮНИТ 29 · B1Informationen richtig strukturieren25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/330",
+   "eyebrow": "ЮНИТ 30 · B1",
+   "title": "Handlungen und Prozesse als Nomen",
+   "text": "ЮНИТ 30 · B1Handlungen und Prozesse als Nomen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/331",
+   "eyebrow": "ЮНИТ 31 · B1",
+   "title": "Alltagssprache und formelle Sprache",
+   "text": "ЮНИТ 31 · B1Alltagssprache und formelle Sprache25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/332",
+   "eyebrow": "ЮНИТ 32 · B1",
+   "title": "Gegensätze und unerwartete Situationen",
+   "text": "ЮНИТ 32 · B1Gegensätze und unerwartete Situationen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/333",
+   "eyebrow": "ЮНИТ 33 · B1",
+   "title": "Ursachen und Konsequenzen",
+   "text": "ЮНИТ 33 · B1Ursachen und Konsequenzen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/334",
+   "eyebrow": "ЮНИТ 34 · B1",
+   "title": "Ziele und Absichten",
+   "text": "ЮНИТ 34 · B1Ziele und Absichten25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/335",
+   "eyebrow": "ЮНИТ 35 · B1",
+   "title": "Gesellschaft, Umwelt und Veränderungen",
+   "text": "ЮНИТ 35 · B1Gesellschaft, Umwelt und Veränderungen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/336",
+   "eyebrow": "ЮНИТ 36 · B1",
+   "title": "Worauf kommt es an?",
+   "text": "ЮНИТ 36 · B1Worauf kommt es an?25 слов·5/5 пройдено"
+  }
+ ],
+ "learn B1 even-sections": [
+  {
+   "href": "#/learn/unit/301",
+   "eyebrow": "ЮНИТ 01 · B1",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 01 · B1Geschichten und Erlebnisse erzählen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/302",
+   "eyebrow": "ЮНИТ 02 · B1",
+   "title": "Was vorher passiert war",
+   "text": "ЮНИТ 02 · B1Was vorher passiert war25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/303",
+   "eyebrow": "ЮНИТ 03 · B1",
+   "title": "Vergangenheit, Gegenwart und Zukunft",
+   "text": "ЮНИТ 03 · B1Vergangenheit, Gegenwart und Zukunft25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/304",
+   "eyebrow": "ЮНИТ 04 · B1",
+   "title": "Wie wird die Zukunft aussehen?",
+   "text": "ЮНИТ 04 · B1Wie wird die Zukunft aussehen?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/305",
+   "eyebrow": "ЮНИТ 05 · B1",
+   "title": "Beziehungen und Gespräche",
+   "text": "ЮНИТ 05 · B1Beziehungen und Gespräche25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/306",
+   "eyebrow": "ЮНИТ 06 · B1",
+   "title": "Arbeit, Alltag und Entscheidungen",
+   "text": "ЮНИТ 06 · B1Arbeit, Alltag und Entscheidungen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/307",
+   "eyebrow": "ЮНИТ 07 · B1",
+   "title": "Was mache ich vorher und nachher?",
+   "text": "ЮНИТ 07 · B1Was mache ich vorher und nachher?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/308",
+   "eyebrow": "ЮНИТ 08 · B1",
+   "title": "Schwierigkeiten und Herausforderungen",
+   "text": "ЮНИТ 08 · B1Schwierigkeiten und Herausforderungen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/309",
+   "eyebrow": "ЮНИТ 09 · B1",
+   "title": "Zwei Dinge gleichzeitig",
+   "text": "ЮНИТ 09 · B1Zwei Dinge gleichzeitig25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/310",
+   "eyebrow": "ЮНИТ 10 · B1",
+   "title": "Veränderungen im Leben",
+   "text": "ЮНИТ 10 · B1Veränderungen im Leben25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/311",
+   "eyebrow": "ЮНИТ 11 · B1",
+   "title": "Pläne, Ziele und Möglichkeiten",
+   "text": "ЮНИТ 11 · B1Pläne, Ziele und Möglichkeiten25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/312",
+   "eyebrow": "ЮНИТ 12 · B1",
+   "title": "Ziele erreichen und Wünsche verwirklichen",
+   "text": "ЮНИТ 12 · B1Ziele erreichen und Wünsche verwirklichen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/313",
+   "eyebrow": "ЮНИТ 13 · B1",
+   "title": "Verschiedene Möglichkeiten verbinden",
+   "text": "ЮНИТ 13 · B1Verschiedene Möglichkeiten verbinden25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/314",
+   "eyebrow": "ЮНИТ 14 · B1",
+   "title": "Komplexe Gedanken ausdrücken",
+   "text": "ЮНИТ 14 · B1Komplexe Gedanken ausdrücken25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/315",
+   "eyebrow": "ЮНИТ 15 · B1",
+   "title": "Menschen, denen ich begegne",
+   "text": "ЮНИТ 15 · B1Menschen, denen ich begegne25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/316",
+   "eyebrow": "ЮНИТ 16 · B1",
+   "title": "Menschen und Dinge, über die ich spreche",
+   "text": "ЮНИТ 16 · B1Menschen und Dinge, über die ich spreche25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/317",
+   "eyebrow": "ЮНИТ 17 · B1",
+   "title": "Alles, was mir wichtig ist",
+   "text": "ЮНИТ 17 · B1Alles, was mir wichtig ist25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/318",
+   "eyebrow": "ЮНИТ 18 · B1",
+   "title": "Wie werden Produkte hergestellt?",
+   "text": "ЮНИТ 18 · B1Wie werden Produkte hergestellt?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/319",
+   "eyebrow": "ЮНИТ 19 · B1",
+   "title": "Wie wurde früher gearbeitet?",
+   "text": "ЮНИТ 19 · B1Wie wurde früher gearbeitet?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/320",
+   "eyebrow": "ЮНИТ 20 · B1",
+   "title": "Wie sieht die Welt heute aus?",
+   "text": "ЮНИТ 20 · B1Wie sieht die Welt heute aus?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/321",
+   "eyebrow": "ЮНИТ 21 · B1",
+   "title": "Wenn ich die Möglichkeit hätte …",
+   "text": "ЮНИТ 21 · B1Wenn ich die Möglichkeit hätte …25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/322",
+   "eyebrow": "ЮНИТ 22 · B1",
+   "title": "Was würde ich an deiner Stelle tun?",
+   "text": "ЮНИТ 22 · B1Was würde ich an deiner Stelle tun?25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/323",
+   "eyebrow": "ЮНИТ 23 · B1",
+   "title": "Was andere Menschen gesagt haben",
+   "text": "ЮНИТ 23 · B1Was andere Menschen gesagt haben25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/324",
+   "eyebrow": "ЮНИТ 24 · B1",
+   "title": "Nachrichten und Informationen wiedergeben",
+   "text": "ЮНИТ 24 · B1Nachrichten und Informationen wiedergeben25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/325",
+   "eyebrow": "ЮНИТ 25 · B1",
+   "title": "Besitz, Herkunft und Zusammenhänge",
+   "text": "ЮНИТ 25 · B1Besitz, Herkunft und Zusammenhänge25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/326",
+   "eyebrow": "ЮНИТ 26 · B1",
+   "title": "Menschen, Orte und Dinge genauer beschreiben",
+   "text": "ЮНИТ 26 · B1Menschen, Orte und Dinge genauer beschreiben25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/327",
+   "eyebrow": "ЮНИТ 27 · B1",
+   "title": "Menschen und ihre Eigenschaften",
+   "text": "ЮНИТ 27 · B1Menschen und ihre Eigenschaften25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/328",
+   "eyebrow": "ЮНИТ 28 · B1",
+   "title": "Eigenschaften und Beschreibungen",
+   "text": "ЮНИТ 28 · B1Eigenschaften und Beschreibungen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/329",
+   "eyebrow": "ЮНИТ 29 · B1",
+   "title": "Informationen richtig strukturieren",
+   "text": "ЮНИТ 29 · B1Informationen richtig strukturieren25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/330",
+   "eyebrow": "ЮНИТ 30 · B1",
+   "title": "Handlungen und Prozesse als Nomen",
+   "text": "ЮНИТ 30 · B1Handlungen und Prozesse als Nomen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/331",
+   "eyebrow": "ЮНИТ 31 · B1",
+   "title": "Alltagssprache und formelle Sprache",
+   "text": "ЮНИТ 31 · B1Alltagssprache und formelle Sprache25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/332",
+   "eyebrow": "ЮНИТ 32 · B1",
+   "title": "Gegensätze und unerwartete Situationen",
+   "text": "ЮНИТ 32 · B1Gegensätze und unerwartete Situationen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/333",
+   "eyebrow": "ЮНИТ 33 · B1",
+   "title": "Ursachen und Konsequenzen",
+   "text": "ЮНИТ 33 · B1Ursachen und Konsequenzen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/334",
+   "eyebrow": "ЮНИТ 34 · B1",
+   "title": "Ziele und Absichten",
+   "text": "ЮНИТ 34 · B1Ziele und Absichten25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/335",
+   "eyebrow": "ЮНИТ 35 · B1",
+   "title": "Gesellschaft, Umwelt und Veränderungen",
+   "text": "ЮНИТ 35 · B1Gesellschaft, Umwelt und Veränderungen25 слов·3/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/336",
+   "eyebrow": "ЮНИТ 36 · B1",
+   "title": "Worauf kommt es an?",
+   "text": "ЮНИТ 36 · B1Worauf kommt es an?25 слов·3/5 пройдено"
+  }
+ ],
+ "learn B1 first-5-done": [
+  {
+   "href": "#/learn/unit/301",
+   "eyebrow": "ЮНИТ 01 · B1",
+   "title": "Geschichten und Erlebnisse erzählen",
+   "text": "ЮНИТ 01 · B1Geschichten und Erlebnisse erzählen25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/302",
+   "eyebrow": "ЮНИТ 02 · B1",
+   "title": "Was vorher passiert war",
+   "text": "ЮНИТ 02 · B1Was vorher passiert war25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/303",
+   "eyebrow": "ЮНИТ 03 · B1",
+   "title": "Vergangenheit, Gegenwart und Zukunft",
+   "text": "ЮНИТ 03 · B1Vergangenheit, Gegenwart und Zukunft25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/304",
+   "eyebrow": "ЮНИТ 04 · B1",
+   "title": "Wie wird die Zukunft aussehen?",
+   "text": "ЮНИТ 04 · B1Wie wird die Zukunft aussehen?25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/305",
+   "eyebrow": "ЮНИТ 05 · B1",
+   "title": "Beziehungen und Gespräche",
+   "text": "ЮНИТ 05 · B1Beziehungen und Gespräche25 слов·5/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/306",
+   "eyebrow": "ЮНИТ 06 · B1",
+   "title": "Arbeit, Alltag und Entscheidungen",
+   "text": "ЮНИТ 06 · B1Arbeit, Alltag und Entscheidungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/307",
+   "eyebrow": "ЮНИТ 07 · B1",
+   "title": "Was mache ich vorher und nachher?",
+   "text": "ЮНИТ 07 · B1Was mache ich vorher und nachher?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/308",
+   "eyebrow": "ЮНИТ 08 · B1",
+   "title": "Schwierigkeiten und Herausforderungen",
+   "text": "ЮНИТ 08 · B1Schwierigkeiten und Herausforderungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/309",
+   "eyebrow": "ЮНИТ 09 · B1",
+   "title": "Zwei Dinge gleichzeitig",
+   "text": "ЮНИТ 09 · B1Zwei Dinge gleichzeitig25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/310",
+   "eyebrow": "ЮНИТ 10 · B1",
+   "title": "Veränderungen im Leben",
+   "text": "ЮНИТ 10 · B1Veränderungen im Leben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/311",
+   "eyebrow": "ЮНИТ 11 · B1",
+   "title": "Pläne, Ziele und Möglichkeiten",
+   "text": "ЮНИТ 11 · B1Pläne, Ziele und Möglichkeiten25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/312",
+   "eyebrow": "ЮНИТ 12 · B1",
+   "title": "Ziele erreichen und Wünsche verwirklichen",
+   "text": "ЮНИТ 12 · B1Ziele erreichen und Wünsche verwirklichen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/313",
+   "eyebrow": "ЮНИТ 13 · B1",
+   "title": "Verschiedene Möglichkeiten verbinden",
+   "text": "ЮНИТ 13 · B1Verschiedene Möglichkeiten verbinden25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/314",
+   "eyebrow": "ЮНИТ 14 · B1",
+   "title": "Komplexe Gedanken ausdrücken",
+   "text": "ЮНИТ 14 · B1Komplexe Gedanken ausdrücken25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/315",
+   "eyebrow": "ЮНИТ 15 · B1",
+   "title": "Menschen, denen ich begegne",
+   "text": "ЮНИТ 15 · B1Menschen, denen ich begegne25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/316",
+   "eyebrow": "ЮНИТ 16 · B1",
+   "title": "Menschen und Dinge, über die ich spreche",
+   "text": "ЮНИТ 16 · B1Menschen und Dinge, über die ich spreche25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/317",
+   "eyebrow": "ЮНИТ 17 · B1",
+   "title": "Alles, was mir wichtig ist",
+   "text": "ЮНИТ 17 · B1Alles, was mir wichtig ist25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/318",
+   "eyebrow": "ЮНИТ 18 · B1",
+   "title": "Wie werden Produkte hergestellt?",
+   "text": "ЮНИТ 18 · B1Wie werden Produkte hergestellt?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/319",
+   "eyebrow": "ЮНИТ 19 · B1",
+   "title": "Wie wurde früher gearbeitet?",
+   "text": "ЮНИТ 19 · B1Wie wurde früher gearbeitet?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/320",
+   "eyebrow": "ЮНИТ 20 · B1",
+   "title": "Wie sieht die Welt heute aus?",
+   "text": "ЮНИТ 20 · B1Wie sieht die Welt heute aus?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/321",
+   "eyebrow": "ЮНИТ 21 · B1",
+   "title": "Wenn ich die Möglichkeit hätte …",
+   "text": "ЮНИТ 21 · B1Wenn ich die Möglichkeit hätte …25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/322",
+   "eyebrow": "ЮНИТ 22 · B1",
+   "title": "Was würde ich an deiner Stelle tun?",
+   "text": "ЮНИТ 22 · B1Was würde ich an deiner Stelle tun?25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/323",
+   "eyebrow": "ЮНИТ 23 · B1",
+   "title": "Was andere Menschen gesagt haben",
+   "text": "ЮНИТ 23 · B1Was andere Menschen gesagt haben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/324",
+   "eyebrow": "ЮНИТ 24 · B1",
+   "title": "Nachrichten und Informationen wiedergeben",
+   "text": "ЮНИТ 24 · B1Nachrichten und Informationen wiedergeben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/325",
+   "eyebrow": "ЮНИТ 25 · B1",
+   "title": "Besitz, Herkunft und Zusammenhänge",
+   "text": "ЮНИТ 25 · B1Besitz, Herkunft und Zusammenhänge25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/326",
+   "eyebrow": "ЮНИТ 26 · B1",
+   "title": "Menschen, Orte und Dinge genauer beschreiben",
+   "text": "ЮНИТ 26 · B1Menschen, Orte und Dinge genauer beschreiben25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/327",
+   "eyebrow": "ЮНИТ 27 · B1",
+   "title": "Menschen und ihre Eigenschaften",
+   "text": "ЮНИТ 27 · B1Menschen und ihre Eigenschaften25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/328",
+   "eyebrow": "ЮНИТ 28 · B1",
+   "title": "Eigenschaften und Beschreibungen",
+   "text": "ЮНИТ 28 · B1Eigenschaften und Beschreibungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/329",
+   "eyebrow": "ЮНИТ 29 · B1",
+   "title": "Informationen richtig strukturieren",
+   "text": "ЮНИТ 29 · B1Informationen richtig strukturieren25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/330",
+   "eyebrow": "ЮНИТ 30 · B1",
+   "title": "Handlungen und Prozesse als Nomen",
+   "text": "ЮНИТ 30 · B1Handlungen und Prozesse als Nomen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/331",
+   "eyebrow": "ЮНИТ 31 · B1",
+   "title": "Alltagssprache und formelle Sprache",
+   "text": "ЮНИТ 31 · B1Alltagssprache und formelle Sprache25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/332",
+   "eyebrow": "ЮНИТ 32 · B1",
+   "title": "Gegensätze und unerwartete Situationen",
+   "text": "ЮНИТ 32 · B1Gegensätze und unerwartete Situationen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/333",
+   "eyebrow": "ЮНИТ 33 · B1",
+   "title": "Ursachen und Konsequenzen",
+   "text": "ЮНИТ 33 · B1Ursachen und Konsequenzen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/334",
+   "eyebrow": "ЮНИТ 34 · B1",
+   "title": "Ziele und Absichten",
+   "text": "ЮНИТ 34 · B1Ziele und Absichten25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/335",
+   "eyebrow": "ЮНИТ 35 · B1",
+   "title": "Gesellschaft, Umwelt und Veränderungen",
+   "text": "ЮНИТ 35 · B1Gesellschaft, Umwelt und Veränderungen25 слов·0/5 пройдено"
+  },
+  {
+   "href": "#/learn/unit/336",
+   "eyebrow": "ЮНИТ 36 · B1",
+   "title": "Worauf kommt es an?",
+   "text": "ЮНИТ 36 · B1Worauf kommt es an?25 слов·0/5 пройдено"
+  }
+ ]
+}
