@@ -250,7 +250,8 @@ describe('progress is scoped by level', () => {
     // the level's own window is the last 80 A2 mistakes (40 of them are grammar mistakes)
     expect(weakConcepts(s, 2, 'A2')).toEqual([{ id: 'a2-concept', n: 40 }])
     expect(recommendations(s, 'A1').map(r => r.id)).toEqual(['articles'])
-    expect(recommendations(s, 'A2').map(r => r.id)).toEqual(['articles', 'weak-a2-concept'])
+    // 'a2-concept' is named only by the fake LEGACY units 11 and 12, so it is no longer recommended (S4.2 step 6); the article drill stays
+    expect(recommendations(s, 'A2').map(r => r.id)).toEqual(['articles'])
     // and A1 recommendations equal those computed without any A2 mistakes
     expect(recommendations(s, 'A1')).toEqual(recommendations(state({ mistakes: a1Mistakes }), 'A1'))
   })

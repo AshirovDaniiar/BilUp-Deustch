@@ -150,8 +150,19 @@ describe('progress/stats: badges', () => {
     expect(earned(state({ activeDates: ['2025-01-01', '2025-01-05', '2025-01-10'] }))).not.toContain('streak7')
   })
 
-  it('"unit" badge needs all 8 sections of any unit', () => {
-    const done = ['vocabulary', 'grammar', 'listening', 'reading', 'speaking', 'writing', 'review', 'test'].map(x => `${UNITS[2].id}:${x}`)
+  it('"unit" badge needs every required section of any CURRENT unit', () => {
+    const done = requiredSections(UNITS[0].id).map(x => `${UNITS[0].id}:${x}`) // unit 1: all nine sections
+    expect(done).toHaveLength(9)
     expect(earned(state({ completed: done }))).toContain('unit')
+    expect(earned(state({ completed: done.slice(1) }))).not.toContain('unit')
+  })
+
+  it('"unit" badge ignores finished LEGACY units (their keys stay stored, they just do not count)', () => {
+    const legacy = ['vocabulary', 'grammar', 'listening', 'speaking', 'writing', 'review', 'test'].map(x => `${UNITS[2].id}:${x}`) // legacy unit 3, all 7 sections
+    expect(requiredSections(UNITS[2].id).map(x => `${UNITS[2].id}:${x}`)).toEqual(legacy)
+    const s = state({ completed: legacy })
+    expect(unitProgress(s, UNITS[2].id).pct).toBe(100) // the legacy unit really is finished
+    expect(earned(s)).not.toContain('unit')
+    expect(s.completed).toEqual(legacy)
   })
 })

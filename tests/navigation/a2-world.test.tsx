@@ -337,19 +337,8 @@ describe('A2 visible and released for Russian only', () => {
     expect(text()).not.toContain('ZZA2')
   })
 
-  it('an A2 container shows its title, nine section cards and content-based progress; no fake word counts', async () => {
+  it('an A2 unit shows its title, ONLY the sections that have content (the empty ones are not rendered) and content-based progress; no fake word counts', async () => {
     const required = requiredSections(202)
-    const indexOf = {
-      vocabulary: 0,
-      grammar: 1,
-      merksaetze: 2,
-      listening: 3,
-      reading: 4,
-      speaking: 5,
-      writing: 6,
-      review: 7,
-      test: 8,
-    } as const
     const list = await show('/learn?level=A2', 'ru')
     const card = list.container.querySelectorAll('a.unitcard')[1]
     expect(card.textContent).toContain('Besondere Erlebnisse und Erinnerungen')
@@ -359,10 +348,14 @@ describe('A2 visible and released for Russian only', () => {
     cleanup()
     const unit = await show('/learn/unit/202', 'ru')
     const rows = [...unit.container.querySelectorAll('.sections .secrow')]
-    expect(rows).toHaveLength(9)
-    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(9 - required.length)
-    for (const section of required) expect(rows[indexOf[section]].hasAttribute('data-empty-section'), section).toBe(false)
-    expect(rows[2].textContent).toContain('Merksätze')
+    // In this fake A2 world only the Merksätze exist for a container (vocabulary and reading are fake for unit 11 alone), while the manifest still
+    // requires four sections: the page shows ONLY what has content — one real link — and no placeholder for the other three.
+    expect(required).toEqual(['vocabulary', 'merksaetze', 'reading', 'review'])
+    expect(rows).toHaveLength(1)
+    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
+    expect(rows[0].querySelector('b')?.textContent).toBe(dictionaries.ru.sec_merksaetze)
+    expect(rows[0].getAttribute('href')).toBe('#/learn/unit/202/merksaetze')
+    expect(rows[0].querySelector('.secrow__num')?.textContent).toBe('1') // numbered among the visible sections
     expect(text()).not.toMatch(/0 ?\/ ?0/)
   })
 

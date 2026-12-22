@@ -234,13 +234,14 @@ describe('A2 curriculum v2: a unit with a REUSED grammar lesson (real A2 content
     return window.location.hash
   }
   const emptySections = () => [...document.querySelectorAll('[data-empty-section]')].map(e => e.getAttribute('data-empty-section'))
-  it('Unit 01 (Mein letztes Jahr) shows the existing Perfekt lesson in its Grammar card; the four sections without content are empty', async () => {
+  it('Unit 01 (Mein letztes Jahr) shows the existing Perfekt lesson in its Grammar card; the four sections without content are not rendered', async () => {
     release('beta', ['ru', 'ky'])
     await show('/learn/unit/201', 'ru')
     const rows = [...document.querySelectorAll('.sections .secrow')]
-    expect(rows).toHaveLength(9)
-    expect(emptySections()).toEqual(['listening', 'speaking', 'writing', 'test'])
-    expect(rows[1].hasAttribute('data-empty-section')).toBe(false)
+    expect(rows).toHaveLength(5) // vocabulary, grammar, Merksätze, reading, review
+    expect(emptySections()).toEqual([]) // no placeholder cards: a section without content is simply absent
+    for (const gone of ['listening', 'speaking', 'writing', 'test'] as const)
+      expect(rows.map(r => r.querySelector('b')?.textContent)).not.toContain(dictionaries.ru[`sec_${gone}` as 'sec_vocabulary'])
     expect(rows[1].getAttribute('href')).toBe('#/learn/topic/a2-perfekt-erfahrungen?unit=201')
     expect(errors).toEqual([])
   })
@@ -261,7 +262,11 @@ describe('A2 curriculum v2: a unit with a REUSED grammar lesson (real A2 content
     release('beta', ['ru', 'ky'])
     for (const id of [202, 216]) {
       await show(`/learn/unit/${id}`, 'ru')
-      expect(emptySections()).toEqual(['grammar', 'listening', 'speaking', 'writing', 'test'])
+      expect(emptySections()).toEqual([])
+      const labels = [...document.querySelectorAll('.sections .secrow b')].map(b => b.textContent)
+      expect(labels).toEqual(
+        (['vocabulary', 'merksaetze', 'reading', 'review'] as const).map(s => dictionaries.ru[`sec_${s}` as 'sec_vocabulary']),
+      )
       cleanup()
     }
   })

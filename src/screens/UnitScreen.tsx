@@ -4,7 +4,8 @@ import { A } from '../app/router'
 import { useApp, useAttempt } from '../app/store'
 import { BetaNotice } from '../components/BetaNotice'
 import { Button, Card, PageHeader, ProgressBar } from '../components/ui'
-import { grammarIndex, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, topicPath, topicTestOfUnit, unitById, vocabularyForUnit, writingForUnit } from '../data/catalog'
+import { sectionStatus } from '../data/availability'
+import { grammarIndex, isCurrentUnitId, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, topicPath, topicTestOfUnit, unitById, vocabularyForUnit, writingForUnit } from '../data/catalog'
 import { isPlaceholderUnit, unitNumber } from '../data/curriculum'
 import { SECTIONS, type SectionId } from '../data/units'
 import { WordCard } from '../features/vocabulary/WordCard'
@@ -47,9 +48,16 @@ export function UnitScreen({ id }: { id: number }) {
     test: { to: unitTest ? `/practice/tests/${unitTest.id}` : '/practice/tests', sub: unitTest ? count(unitTest.size, 'questionsN') : '' },
   }
 
-  // A1 curriculum v2: a section without authored content is shown as an inert card with the empty state, never a link to nothing
-  const gated = unit.level === 'A1' || isPlaceholderUnit(unit) // A2 units with authored content keep their existing behaviour
-  const empty = (s: SectionId) => s !== 'merksaetze' && gated && !(s === 'test' ? !!unitTest : requiredSections(id).includes(s))
+  // CURRENT units (A1, A2, B1): what is shown comes from the availability module. A section with no content (status 'empty') is not rendered at
+  // all — no card, no link, no placeholder — and the visible sections are numbered 1, 2, 3 … in their usual order. 'partial' stays a normal link
+  // with a note and never shows as done; 'ready' and 'optional' are normal links. 'unknown' (the level's content not loaded) is never hidden: it is
+  // rendered like a ready section, because absence of data is not absence of content.
+  const current = isCurrentUnitId(id)
+  const status = (s: SectionId) => sectionStatus(id, s)
+  const visible = current ? SECTIONS.filter(s => status(s) !== 'empty') : SECTIONS
+  // LEGACY units keep their historical page exactly as it was (an A1 legacy unit shows an inert card for a section it never had)
+  const gated = unit.level === 'A1' || isPlaceholderUnit(unit)
+  const empty = (s: SectionId) => !current && s !== 'merksaetze' && gated && !(s === 'test' ? !!unitTest : requiredSections(id).includes(s))
 
   return (
     <div className="stack">
@@ -62,8 +70,9 @@ export function UnitScreen({ id }: { id: number }) {
         </Card>
       )}
       <div className="sections">
-        {SECTIONS.map((s, i) => {
-          const done = state.completed.includes(`${id}:${s}`)
+        {visible.map((s, i) => {
+          const partial = current && status(s) === 'partial'
+          const done = !partial && state.completed.includes(`${id}:${s}`) // a partial section is never shown as finished
           const tg = target[s]
           if (empty(s))
             return (
@@ -77,12 +86,13 @@ export function UnitScreen({ id }: { id: number }) {
               </div>
             )
           return (
-            <A key={s} to={tg.to} className={`secrow card card--interactive ${done ? 'is-done' : ''}`}>
+            <A key={s} to={tg.to} className={`secrow card card--interactive ${done ? 'is-done' : ''}`} {...(partial ? { 'data-partial-section': s } : {})}>
               <span className="secrow__num">{done ? '✓' : i + 1}</span>
               <span className="secrow__icon" aria-hidden>{ICONS[s]}</span>
               <span className="grow">
                 <b>{t(`sec_${s}` as 'sec_vocabulary')}</b>
                 <span className="muted small break" style={{ display: 'block' }}>{tg.sub}</span>
+                {partial && <span className="muted small break" style={{ display: 'block' }}>{t('sec_partial')}</span>}
               </span>
               <span aria-hidden>→</span>
             </A>

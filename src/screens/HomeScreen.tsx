@@ -5,6 +5,7 @@ import { Button, Card } from '../components/ui'
 import { Mascot } from '../components/Mascot'
 import { JourneyMap } from '../features/progress/JourneyMap'
 import { isLevelContentLoaded, loadLevelContent, grammarIndex, levelOfUnit, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, speakingIndex, topicPath, topicTestOfUnit, vocabularyForUnit } from '../data/catalog'
+import { isSectionAvailable } from '../data/availability'
 import { DEFAULT_LEVEL, availableLevels } from '../data/course'
 import { NotFound } from './NotFound'
 import { activeLevel, currentUnit, levelProgress, streak, unitProgress, weekDone } from '../features/progress/stats'
@@ -45,15 +46,17 @@ export function HomeScreen() {
   const progress = levelProgress(state, level)
 
   type Step = { section: SectionId; label: TKey; title: string; sub: string; to: string }
-  // Only what THIS unit owns, in the order of its sections; a section without content is left out, never filled from another unit.
+  // Only what THIS unit offers, in the order of its sections: a section is suggested only when the availability module says it may be opened
+  // (ready, partial or optional). An empty or unknown section is left out, and nothing is ever filled in from another unit.
+  const offered = (section: SectionId) => isSectionAvailable(unit.id, section)
   const draft: (Step | false | undefined)[] = [
-    { section: 'vocabulary', label: 'stepVocabulary', title: `${Math.min(10, vocabularyForUnit(unit.id).length)} ${t('newWords')}`, sub: unit.title, to: `/learn/unit/${unit.id}/vocabulary` },
-    concept && { section: 'grammar', label: 'stepGrammar', title: tr(concept.title, lang), sub: tr(concept.summary, lang).slice(0, 56) + '…', to: topicPath(concept.id, unit) },
-    merksatz && { section: 'merksaetze', label: 'sec_merksaetze', title: `${t('examples')}: ${merksatz.sentences.length}`, sub: unit.title, to: `/learn/unit/${unit.id}/merksaetze` },
-    listening && { section: 'listening', label: 'stepListening', title: listening.title, sub: `${unitLevel} · 🎧 ${listening.lines.length}`, to: `/practice/listening/${listening.id}` },
-    reading && { section: 'reading', label: 'sec_reading', title: reading.title, sub: '', to: `/practice/reading/${reading.id}` },
-    scenario && { section: 'speaking', label: 'stepSpeaking', title: scenario.title, sub: scenario.level !== 'A1' ? locStrict(scenario.titleRu, scenario.titleKy, lang) ?? '' : scenario.titleRu, to: `/speak/${scenario.id}` },
-    unitTest && { section: 'test', label: 'stepTest', title: `${unitTest.size} ${t('questionsN')}`, sub: `${t('unit')} ${unit.id}`, to: `/practice/tests/${unitTest.id}` },
+    offered('vocabulary') && { section: 'vocabulary', label: 'stepVocabulary', title: `${Math.min(10, vocabularyForUnit(unit.id).length)} ${t('newWords')}`, sub: unit.title, to: `/learn/unit/${unit.id}/vocabulary` },
+    offered('grammar') && concept && { section: 'grammar', label: 'stepGrammar', title: tr(concept.title, lang), sub: tr(concept.summary, lang).slice(0, 56) + '…', to: topicPath(concept.id, unit) },
+    offered('merksaetze') && merksatz && { section: 'merksaetze', label: 'sec_merksaetze', title: `${t('examples')}: ${merksatz.sentences.length}`, sub: unit.title, to: `/learn/unit/${unit.id}/merksaetze` },
+    offered('listening') && listening && { section: 'listening', label: 'stepListening', title: listening.title, sub: `${unitLevel} · 🎧 ${listening.lines.length}`, to: `/practice/listening/${listening.id}` },
+    offered('reading') && reading && { section: 'reading', label: 'sec_reading', title: reading.title, sub: '', to: `/practice/reading/${reading.id}` },
+    offered('speaking') && scenario && { section: 'speaking', label: 'stepSpeaking', title: scenario.title, sub: scenario.level !== 'A1' ? locStrict(scenario.titleRu, scenario.titleKy, lang) ?? '' : scenario.titleRu, to: `/speak/${scenario.id}` },
+    offered('test') && unitTest && { section: 'test', label: 'stepTest', title: `${unitTest.size} ${t('questionsN')}`, sub: `${t('unit')} ${unit.id}`, to: `/practice/tests/${unitTest.id}` },
   ]
   // nothing left to suggest (other sections, e.g. writing or review, may still be open): the unit overview shows them all
   const next = draft.filter((x): x is Step => !!x).find(s => !isDone(s.section))

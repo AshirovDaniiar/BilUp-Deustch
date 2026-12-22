@@ -24,6 +24,7 @@ export const ru = {
   learnTitle: 'Вершины',
   grammarPartial: 'Частично охвачено',
   sec_empty: 'Контент будет добавлен позже.',
+  sec_partial: 'Материал пополняется — раздел пока неполный.',
   sec_vocabulary: 'Слова', sec_grammar: 'Грамматика', sec_merksaetze: 'Merksätze', sec_listening: 'Аудирование', sec_reading: 'Чтение', sec_speaking: 'Говорение', sec_writing: 'Письмо', sec_review: 'Повторение', sec_test: 'Итоговый тест',
   unitProgress: 'пройдено', startUnit: 'Открыть юнит', levelLocked: 'Уровни A2–C1 появятся в следующих версиях.',
   // core model

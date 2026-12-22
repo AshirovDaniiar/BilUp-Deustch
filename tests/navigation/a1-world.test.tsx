@@ -179,15 +179,15 @@ describe('A1 navigation and lists are unchanged', () => {
     })
   })
 
-  it('an A1 v2 unit shows vocabulary counts and all nine section cards with Merksätze after Grammar', async () => {
+  it('an A1 v2 unit shows vocabulary counts and only the sections that have content, in order (the empty ones are not rendered)', async () => {
     const unit = await show('/learn/unit/102')
     expect(text()).toContain('Wer bin ich?')
-    expect(unit.container.querySelectorAll('.sections .secrow')).toHaveLength(9)
-    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(5)
+    expect(unit.container.querySelectorAll('.sections .secrow')).toHaveLength(4) // vocabulary, Merksätze, reading, review
+    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
     expect(unit.container.querySelectorAll('.secrow')[0].textContent).toContain('25 слов')
-    expect(unit.container.querySelectorAll('.secrow')[2].textContent).toContain('Merksätze')
+    expect(unit.container.querySelectorAll('.secrow')[1].textContent).toContain('Merksätze')
     expect(text()).toContain('0 / 4')
-    expect(text()).toContain('Контент будет добавлен позже.')
+    expect(text()).not.toContain('Контент будет добавлен позже.')
     expect(text()).not.toMatch(/0 ?\/ ?0/) // populated unit progress must use its real section denominator
     cleanup()
     const full = await show('/learn/unit/1')
@@ -208,16 +208,11 @@ describe('A1 navigation and lists are unchanged', () => {
     }
   })
 
-  it('a unit with a REUSED grammar lesson links to it with its own unit context (back button, label); its other sections stay empty', async () => {
+  it('a unit with a REUSED grammar lesson links to it with its own unit context (back button, label); its other sections are not rendered', async () => {
     const unit = await show('/learn/unit/114')
     const rows = [...unit.container.querySelectorAll('.sections .secrow')]
-    expect(rows).toHaveLength(9)
-    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(4)
-    expect(rows[0].hasAttribute('data-empty-section')).toBe(false)
-    expect(rows[1].hasAttribute('data-empty-section')).toBe(false)
-    expect(rows[2].hasAttribute('data-empty-section')).toBe(false)
-    expect(rows[4].hasAttribute('data-empty-section')).toBe(false)
-    expect(rows[7].hasAttribute('data-empty-section')).toBe(false)
+    expect(rows).toHaveLength(5) // vocabulary, grammar, Merksätze, reading, review
+    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
     expect(rows[1].getAttribute('href')).toBe('#/learn/topic/plural?unit=114')
     cleanup()
     const topic = await show('/learn/topic/plural?unit=114')

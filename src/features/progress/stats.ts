@@ -1,21 +1,14 @@
-import { SECTIONS, type SectionId } from '../../data/units'
 import {
-  allUnits,
-  allVocabulary,
-  grammarIndex,
-  levelOfUnit,
-  listeningForUnit,
-  merksaetzeForUnit,
-  readingForUnit,
-  speakingForUnit,
-  topicTestOfUnit,
-  unitById,
-  unitsOfLevel,
-  vocabularyForUnit,
-  vocabularyIndex,
-  vocabularyOf,
-  writingForUnit,
-} from '../../data/catalog'
+  currentConceptIds,
+  currentUnitIds,
+  isSectionAvailable,
+  isUnitKnown,
+  requiredSectionsOf,
+  unitHasContent as availabilityHasContent,
+  unitSectionProgress,
+} from '../../data/availability'
+import type { SectionId } from '../../data/units'
+import { allVocabulary, grammarIndex, levelOfUnit, unitsOfLevel, vocabularyIndex, vocabularyOf } from '../../data/catalog'
 import { DEFAULT_LEVEL, resolveActiveLevel } from '../../data/course'
 import type { LanguageLevel, LearningUnit, MasteryStage, Mistake, SkillName, UserProgress } from '../../data/types'
 import { isDue, stageOf, STAGES } from '../../services/srs'
@@ -85,31 +78,26 @@ export function articleConfusion(s: UserProgress, level: LanguageLevel = DEFAULT
 }
 
 /**
- * Which sections a unit REQUIRES (V-06, 08 P1 scope (6)). Temporary stand-in for the course manifest (P2): a section is required only if
- * the unit actually has content for it, so the denominator is truthful — unit 10 has no reading text and can still reach 100 %.
- * Adding content (e.g. a unit-10 reading text) makes the section required automatically; nothing here hard-codes a count.
+ * Which sections a unit REQUIRES (V-06, 08 P1 scope (6)): the required-sections manifest (src/data/availability), NOT the content that happens to exist.
+ * The manifest was generated from the verified behaviour (a section was required only if the unit had content for it, so unit 10 has no reading
+ * text and can still reach 100 %), and it no longer moves with the content: adding a unit-10 reading text does not change any denominator until
+ * the manifest is edited in a reviewed change (see docs/availability.md). The answer does not depend on which level is loaded.
  */
-const HAS_CONTENT: Record<SectionId, (unit: number) => boolean> = {
-  vocabulary: u => vocabularyForUnit(u).length > 0,
-  grammar: u => (unitById(u)?.grammarIds.length ?? 0) > 0,
-  merksaetze: u => merksaetzeForUnit(u).length > 0,
-  listening: u => listeningForUnit(u).length > 0,
-  reading: u => readingForUnit(u).length > 0,
-  speaking: u => speakingForUnit(u) !== undefined,
-  writing: u => writingForUnit(u).length > 0, // by the task's `unit` metadata, not an id pattern
-  review: u => vocabularyForUnit(u).length > 0,
-  // a unit's test is required only when the unit HAS one (every authored unit does; a unit with just a grammar reference does not)
-  test: u => topicTestOfUnit(u) !== undefined,
-}
-/** True when the unit has authored content in at least one section other than the (always-present) test. */
-export const unitHasContent = (unit: number): boolean => SECTIONS.some(sec => sec !== 'test' && HAS_CONTENT[sec](unit))
-/** A unit that is only an empty container (A1 curriculum v2) requires nothing, so it neither adds to nor dilutes level progress. */
-export const requiredSections = (unit: number): SectionId[] => (unitHasContent(unit) ? SECTIONS.filter(sec => HAS_CONTENT[sec](unit)) : [])
+export const requiredSections = (unit: number): SectionId[] => [...requiredSectionsOf(unit)]
+/**
+ * True when the unit offers authored content in at least one section other than the (always separate) test. A unit whose level content is not loaded
+ * yet is NOT known to be empty: this answers false for it, so ask `isUnitKnown` (data/availability) before treating false as "no content".
+ */
+export const unitHasContent = (unit: number): boolean => availabilityHasContent(unit)
 
+/**
+ * Section-level progress of a unit: required sections whose `<unit>:<section>` key is stored. A required section that is only PARTIAL (the manifest
+ * expects more items than exist) never counts, and a section that cannot be judged because its level is not loaded counts only by its stored key
+ * (and not at all when the manifest declares a threshold for it). Only the section key is read: there is no item-level progress.
+ */
 export const unitProgress = (s: UserProgress, unit: number) => {
-  const sections = requiredSections(unit)
-  const done = sections.filter(sec => s.completed.includes(`${unit}:${sec}`)).length
-  return { done, total: sections.length, pct: pct(done, sections.length) }
+  const p = unitSectionProgress(unit, s.completed)
+  return { done: p.done, total: p.total, pct: p.pct }
 }
 
 /** Share of the level's required sections completed (0 for a level without units). Only that level's units count. */
@@ -129,13 +117,26 @@ export function currentUnit(s: UserProgress): LearningUnit
 export function currentUnit(s: UserProgress, level: LanguageLevel): LearningUnit | undefined
 export function currentUnit(s: UserProgress, level: LanguageLevel = DEFAULT_LEVEL): LearningUnit | undefined {
   const units = unitsOfLevel(level)
-  // empty containers (A1 curriculum v2) are never "the current unit": there is nothing to continue in them
-  const authored = units.filter(u => vocabularyForUnit(u.id).length > 0) // Continue Learning needs a full unit (words come first); a grammar-only unit is reachable from the Learn page
+  // Continue Learning needs a unit with words (they come first): its vocabulary section must be offered (ready, partial or optional). A unit that
+  // offers none is an empty container (A1 curriculum v2) or a grammar-only unit (reachable from the Learn page), and is never "the current unit".
+  // A unit whose level content is not loaded is UNKNOWN: it is neither empty nor completed, so it is skipped rather than judged. The list is the
+  // CURRENT curriculum (unitsOfLevel), so a legacy unit is never selected.
+  const authored = units.filter(u => isUnitKnown(u.id) && isSectionAvailable(u.id, 'vocabulary'))
   // undefined when the level has no authored unit yet (e.g. A2 v2 before its content is written)
   return authored.find(u => unitProgress(s, u.id).pct < 100) ?? authored[authored.length - 1]
 }
 
+/** Every finished lesson ever recorded (`topic:<id>`), legacy ones included: the global historical count shown on the progress page. Unchanged. */
 export const completedTopics = (s: UserProgress) => s.completed.filter(c => c.startsWith('topic:')).length
+/**
+ * Finished lessons that belong to the CURRENT curriculum: the `topic:<id>` keys whose lesson at least one current unit references (a lesson shared
+ * with other units, or owned by a legacy unit but referenced by a current one, counts; a lesson only legacy units use does not). Same counting as
+ * `completedTopics`, restricted by that rule; the stored keys are only read. Used for the grammar badge, never for display of the global total.
+ */
+export const completedCurrentTopics = (s: UserProgress) => {
+  const current = currentConceptIds()
+  return s.completed.filter(c => c.startsWith('topic:') && current.has(c.slice('topic:'.length))).length
+}
 
 export const streak = (s: UserProgress) => streakOf(s.activeDates)
 export const weekDone = (s: UserProgress) => currentWeek().filter(d => s.activeDates.includes(d)).length
@@ -159,10 +160,10 @@ export function badges(s: UserProgress): Badge[] {
     { id: 'streak3', key: 'badge_streak3', icon: '🔥', earned: st >= 3 || s.activeDates.length >= 3 },
     { id: 'streak7', key: 'badge_streak7', icon: '🏅', earned: st >= 7 },
     { id: 'words25', key: 'badge_words25', icon: '🔤', earned: masteredAcrossLevels(s) >= 25 },
-    { id: 'grammar5', key: 'badge_grammar5', icon: '🧪', earned: completedTopics(s) >= 5 },
+    { id: 'grammar5', key: 'badge_grammar5', icon: '🧪', earned: completedCurrentTopics(s) >= 5 },
     { id: 'speaker', key: 'badge_speaker', icon: '🎙️', earned: s.scores.speaking.length > 0 },
     { id: 'writer', key: 'badge_writer', icon: '✍️', earned: s.scores.writing.length > 0 },
-    { id: 'unit', key: 'badge_unit', icon: '🎓', earned: allUnits.some(u => unitProgress(s, u.id).pct === 100) },
+    { id: 'unit', key: 'badge_unit', icon: '🎓', earned: currentUnitIds().some(id => unitProgress(s, id).pct === 100) }, // current units only: a finished legacy unit does not count,
   ]
 }
 
@@ -176,7 +177,12 @@ export interface Recommendation {
 export function recommendations(s: UserProgress, level: LanguageLevel = DEFAULT_LEVEL): Recommendation[] {
   const out: Recommendation[] = []
   if (articleConfusion(s, level).active) out.push({ id: 'articles', icon: '🔠', key: 'rec_articles', to: '/practice/articles' })
-  for (const w of weakConcepts(s, 2, level).slice(0, 2)) {
+  // only lessons a CURRENT unit references are recommended (never one that exists only through legacy units); the order and the scoring of
+  // the eligible ones are those of weakConcepts, so a legacy-only lesson simply gives its place to the next weak current one
+  const current = currentConceptIds()
+  for (const w of weakConcepts(s, 2, level)
+    .filter(w => current.has(w.id))
+    .slice(0, 2)) {
     const c = grammarIndex.get(w.id)
     if (c) out.push({ id: `weak-${w.id}`, icon: '🧪', key: 'rec_practice', arg: c.title.de ?? c.title.ru, to: `/learn/topic/${c.id}` })
   }

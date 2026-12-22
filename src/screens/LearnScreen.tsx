@@ -5,6 +5,7 @@ import { useApp } from '../app/store'
 import { BetaNotice } from '../components/BetaNotice'
 import { PageHeader, ProgressBar } from '../components/ui'
 import { unitsOfLevel, vocabularyForUnit } from '../data/catalog'
+import { isUnitKnown } from '../data/availability'
 import { availableLevels } from '../data/course'
 import { unitNumber } from '../data/curriculum'
 import type { LanguageLevel } from '../data/types'
@@ -72,7 +73,9 @@ function LevelUnits({ level }: { level: LanguageLevel }) {
       <div className="curriculum">
         {units.map(u => {
           const p = unitProgress(state, u.id)
-          const empty = !unitHasContent(u.id) // A1 v2 container without content: no word count, no 0/0 progress
+          // A1 v2 container without content: no word count, no 0/0 progress. Only a unit whose content is KNOWN can be empty: one whose level is
+          // not loaded yet keeps its normal card (its progress comes from the manifest), it is never shown as "no content".
+          const empty = isUnitKnown(u.id) && !unitHasContent(u.id)
           return (
             <A key={u.id} to={`/learn/unit/${u.id}`} className="unitcard card card--interactive">
               <div className="unitcard__icon" aria-hidden><UnitIcon /></div>

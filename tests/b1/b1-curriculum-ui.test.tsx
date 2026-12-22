@@ -77,24 +77,20 @@ describe('B1 list and unit pages', () => {
       cleanup()
     }
   })
-  it('a unit page has exactly 9 section cards with Merksätze after Grammar; the sections without content show the empty state (KY / RU)', async () => {
+  it('a unit page shows only the sections that have content, in order, and no placeholder cards (KY / RU)', async () => {
     for (const lang of ['ru', 'ky'] as const) {
       await show('/learn/unit/301', lang)
       const rows = [...document.querySelectorAll('.sections .secrow')]
-      expect(rows).toHaveLength(9)
+      // Unit 301 has Vocabulary, Grammar, Merksätze, Reading and Review content; listening, speaking, writing and test do not exist for it
+      expect(rows).toHaveLength(5)
       expect(rows.map(r => r.querySelector('b')?.textContent)).toEqual(
-        (['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading', 'speaking', 'writing', 'review', 'test'] as const).map(
+        (['vocabulary', 'grammar', 'merksaetze', 'reading', 'review'] as const).map(
           s => dictionaries[lang][`sec_${s}` as 'sec_vocabulary'],
         ),
       )
-      // Unit 301 has Vocabulary, Grammar, Merksätze, Reading, and Review content.
-      expect(document.querySelectorAll('[data-empty-section]')).toHaveLength(4)
-      const populated = new Set([0, 1, 2, 4, 7])
-      for (const index of populated) expect(rows[index].hasAttribute('data-empty-section')).toBe(false)
+      expect(document.querySelectorAll('[data-empty-section]')).toHaveLength(0)
       expect(rows[1].getAttribute('href')).toBe(`#/learn/topic/${B1_V2_LESSON_OF_UNIT[1]}?unit=301`)
-      rows.forEach((r, i) => {
-        if (!populated.has(i)) expect(r.textContent).toContain(EMPTY[lang])
-      })
+      expect(document.body.textContent).not.toContain(EMPTY[lang])
       expect(document.body.textContent).not.toMatch(/0\s*\/\s*0/)
       cleanup()
     }
