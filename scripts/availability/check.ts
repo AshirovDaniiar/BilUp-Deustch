@@ -13,6 +13,9 @@ import { CONCEPTS_FILE, MANIFEST_FILE, readBaselines } from './baselines'
 import { currentConceptsFromRecords, renderCurrentConcepts } from './concepts-source'
 import { generateManifestSource, renderManifest, requiredFromBaselines } from './manifest-source'
 
+/** A generated file as text, line endings normalised to LF: a Windows checkout (core.autocrlf) turns the committed LF into CRLF, which is not drift. */
+const readGenerated = (file: string): string => readFileSync(file, 'utf8').replace(/\r\n/g, '\n')
+
 /** Structure of one entry: canonical order, no duplicates, no overlap, thresholds only where they mean something. */
 export function entryProblems(id: number, e: UnitManifestEntry): string[] {
   const out: string[] = []
@@ -58,7 +61,7 @@ export async function checkAvailability(): Promise<string[]> {
   }
 
   // 4. the file is canonical (generated form), and its required-only projection is what the generator produces from the baselines
-  const text = readFileSync(MANIFEST_FILE, 'utf8')
+  const text = readGenerated(MANIFEST_FILE)
   if (text !== renderManifest(UNIT_MANIFEST))
     problems.push('manifest.ts is not in canonical generated form (ids ascending, one line per unit)')
   const requiredOnly = Object.fromEntries(Object.entries(UNIT_MANIFEST).map(([id, e]) => [id, { required: e.required }]))
@@ -69,7 +72,7 @@ export async function checkAvailability(): Promise<string[]> {
   registerLevelContent('A2', (await import('../../src/data/a2/a2-content')).A2_CONTENT)
   registerLevelContent('B1', (await import('../../src/data/b1/b1-content')).B1_CONTENT)
   problems.push(...contentProblems(UNIT_MANIFEST))
-  problems.push(...conceptProblems(CURRENT_CONCEPT_IDS, readFileSync(CONCEPTS_FILE, 'utf8')))
+  problems.push(...conceptProblems(CURRENT_CONCEPT_IDS, readGenerated(CONCEPTS_FILE)))
   return problems
 }
 

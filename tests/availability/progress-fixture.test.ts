@@ -13,7 +13,8 @@ import {
 import { UNIT_IDENTITIES } from '../../src/data/registry/selectors'
 
 const file = join(__dirname, 'baselines/progress-fixture.json')
-const committed = readFileSync(file, 'utf8')
+// the committed file is LF; a Windows checkout (core.autocrlf) delivers CRLF, which is not a change (same approach as the P0 snapshot tests)
+const committed = readFileSync(file, 'utf8').replace(/\r\n/g, '\n')
 const baseline = JSON.parse(committed) as Record<string, FixtureSnapshot>
 
 describe('progress fixture (S4.2 step 0: unitProgress / levelProgress baseline)', () => {

@@ -57,15 +57,18 @@ describe('required-sections manifest: the initial baseline (S4.2 step 1)', () =>
   })
 })
 
+// the committed file is LF; a Windows checkout (core.autocrlf) delivers CRLF, which is not drift (same approach as the P0 snapshot tests)
+const manifestText = () => readFileSync(MANIFEST_FILE, 'utf8').replace(/\r\n/g, '\n')
+
 describe('manifest generation is deterministic and checked', () => {
   it('regenerating from the P0 baselines gives exactly the committed file, byte for byte', () => {
     const a = generateManifestSource(readBaselines())
     expect(a).toBe(generateManifestSource(readBaselines()))
-    expect(a).toBe(readFileSync(MANIFEST_FILE, 'utf8'))
+    expect(a).toBe(manifestText())
   })
 
   it('the committed file is in canonical rendered form (ids ascending, one line per unit)', () => {
-    expect(readFileSync(MANIFEST_FILE, 'utf8')).toBe(renderManifest(UNIT_MANIFEST))
+    expect(manifestText()).toBe(renderManifest(UNIT_MANIFEST))
   })
 
   it('the generator reads only the three P0 baseline files', () => {
@@ -96,7 +99,7 @@ describe('manifest generation is deterministic and checked', () => {
   })
 
   it('the manifest names sections only: it imports nothing but its own types (no content, no catalog)', () => {
-    const imports = [...readFileSync(MANIFEST_FILE, 'utf8').matchAll(/^import .* from '([^']+)'/gm)].map(m => m[1])
+    const imports = [...manifestText().matchAll(/^import .* from '([^']+)'/gm)].map(m => m[1])
     expect(imports).toEqual(['./types'])
   })
 })
