@@ -3,6 +3,7 @@
  * B1 curriculum v2, as the learner sees it with the SHIPPED registry (B1 Beta for ru + ky): the first thirty-six units include Vocabulary, localized empty states remain for
  * unfilled sections, and the twelve legacy units 21–32 stay reachable by direct link with their saved progress.
  */
+import { cardHref, cardLabel, notReadyCards, openCards } from '../overview-dom'
 import { act, cleanup, render } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { App } from '../../src/app/App'
@@ -77,20 +78,19 @@ describe('B1 list and unit pages', () => {
       cleanup()
     }
   })
-  it('a unit page shows only the sections that have content, in order, and no placeholder cards (KY / RU)', async () => {
+  it('a unit page links only the sections that have content and shows the others as "not ready" (KY / RU)', async () => {
     for (const lang of ['ru', 'ky'] as const) {
       await show('/learn/unit/301', lang)
-      const rows = [...document.querySelectorAll('.sections .secrow')]
+      const rows = openCards()
       // Unit 301 has Vocabulary, Grammar, Merksätze, Reading and Review content; listening, speaking, writing and test do not exist for it
       expect(rows).toHaveLength(5)
-      expect(rows.map(r => r.querySelector('b')?.textContent)).toEqual(
+      expect(rows.map(cardLabel)).toEqual(
         (['vocabulary', 'grammar', 'merksaetze', 'reading', 'review'] as const).map(
           s => dictionaries[lang][`sec_${s}` as 'sec_vocabulary'],
         ),
       )
-      expect(document.querySelectorAll('[data-empty-section]')).toHaveLength(0)
-      expect(rows[1].getAttribute('href')).toBe(`#/learn/topic/${B1_V2_LESSON_OF_UNIT[1]}?unit=301`)
-      expect(document.body.textContent).not.toContain(EMPTY[lang])
+      expect(notReadyCards().map(c => c.getAttribute('data-testid'))).toEqual(['area-listening', 'area-writing', 'area-test'])
+      expect(cardHref(rows[1])).toBe(`#/learn/topic/${B1_V2_LESSON_OF_UNIT[1]}?unit=301`)
       expect(document.body.textContent).not.toMatch(/0\s*\/\s*0/)
       cleanup()
     }

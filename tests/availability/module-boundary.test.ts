@@ -52,6 +52,7 @@ describe('availability module boundaries (S4.2 steps 0–6)', () => {
     'screens/HomeScreen.tsx': ['isSectionAvailable'],
     'screens/LearnScreen.tsx': ['isUnitKnown'],
     'screens/UnitScreen.tsx': ['sectionStatus'],
+    'features/unit-overview/availability-adapter.ts': ['requiredSectionsOf', 'sectionCount', 'sectionStatus', 'unitSectionProgress'],
   }
   const importedNames = (file: string) => {
     const text = readFileSync(join(src, file), 'utf8')

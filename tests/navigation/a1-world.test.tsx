@@ -20,6 +20,7 @@ __planned(() => {
   )
 })
 
+import { area, cardHref, cardLabel, notReadyCards, openCards } from '../overview-dom'
 import { App } from '../../src/app/App'
 import { AppProvider } from '../../src/app/store'
 import {
@@ -179,20 +180,20 @@ describe('A1 navigation and lists are unchanged', () => {
     })
   })
 
-  it('an A1 v2 unit shows vocabulary counts and only the sections that have content, in order (the empty ones are not rendered)', async () => {
+  it('an A1 v2 unit shows vocabulary counts, links only for sections that have content and "not ready" (no link) for the rest', async () => {
     const unit = await show('/learn/unit/102')
     expect(text()).toContain('Wer bin ich?')
-    expect(unit.container.querySelectorAll('.sections .secrow')).toHaveLength(4) // vocabulary, Merksätze, reading, review
-    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
-    expect(unit.container.querySelectorAll('.secrow')[0].textContent).toContain('25 слов')
-    expect(unit.container.querySelectorAll('.secrow')[1].textContent).toContain('Merksätze')
+    expect(openCards(unit.container)).toHaveLength(4) // vocabulary, Merksätze, reading, review
+    expect(notReadyCards(unit.container).map(cardLabel)).toEqual(['Грамматика', 'Аудирование', 'Письмо', 'Итоговый тест']) // shown honestly as not ready, never as a link
+    for (const c of notReadyCards(unit.container)) expect(cardHref(c)).toBeNull()
+    expect(openCards(unit.container)[0].textContent).toContain('25 слов')
+    expect(openCards(unit.container)[1].textContent).toContain('Merksätze')
     expect(text()).toContain('0 / 4')
-    expect(text()).not.toContain('Контент будет добавлен позже.')
     expect(text()).not.toMatch(/0 ?\/ ?0/) // populated unit progress must use its real section denominator
     cleanup()
     const full = await show('/learn/unit/1')
-    expect(full.container.querySelectorAll('.sections .secrow')).toHaveLength(9)
-    expect(full.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
+    expect(openCards(full.container)).toHaveLength(9)
+    expect(notReadyCards(full.container)).toHaveLength(0)
   })
 
   it('A1 unit cards show content-based progress and real word counts', async () => {
@@ -210,10 +211,9 @@ describe('A1 navigation and lists are unchanged', () => {
 
   it('a unit with a REUSED grammar lesson links to it with its own unit context (back button, label); its other sections are not rendered', async () => {
     const unit = await show('/learn/unit/114')
-    const rows = [...unit.container.querySelectorAll('.sections .secrow')]
+    const rows = openCards(unit.container)
     expect(rows).toHaveLength(5) // vocabulary, grammar, Merksätze, reading, review
-    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
-    expect(rows[1].getAttribute('href')).toBe('#/learn/topic/plural?unit=114')
+    expect(cardHref(rows[1])).toBe('#/learn/topic/plural?unit=114')
     cleanup()
     const topic = await show('/learn/topic/plural?unit=114')
     expect(text()).toContain('Юнит 14 · A1')
@@ -237,12 +237,12 @@ describe('A1 navigation and lists are unchanged', () => {
 
   it('Unit 27 shows its reused modal lesson as PARTIAL coverage (möchte, kann, muss) — in the unit and on the lesson page; full matches show no such note', async () => {
     const unit = await show('/learn/unit/127')
-    const grammar = unit.container.querySelectorAll('.sections .secrow')[1]
-    expect(grammar.hasAttribute('data-empty-section')).toBe(false)
+    const grammar = area('grammar', unit.container)!
+    expect(grammar.getAttribute('data-state')).not.toBe('notReady')
     expect(grammar.textContent).toContain('Модальные глаголы')
     expect(grammar.textContent).toContain('Частично охвачено: möchte, kann, muss')
     expect(grammar.textContent).not.toMatch(/wollen|dürfen/)
-    expect(grammar.getAttribute('href')).toBe('#/learn/topic/modal?unit=127')
+    expect(cardHref(grammar)).toBe('#/learn/topic/modal?unit=127')
     cleanup()
     await show('/learn/topic/modal?unit=127')
     expect(document.querySelector('[data-testid="partial-note"]')?.textContent).toContain('möchte, kann, muss')
@@ -254,10 +254,10 @@ describe('A1 navigation and lists are unchanged', () => {
     expect(document.querySelector('[data-testid="partial-note"]')).toBeNull()
     cleanup()
     const full = await show('/learn/unit/114')
-    expect(full.container.querySelectorAll('.sections .secrow')[1].textContent).not.toContain('Частично')
+    expect(area('grammar', full.container)!.textContent).not.toContain('Частично')
     cleanup()
     const six = await show('/learn/unit/106') // Satzstellung: Verbposition 2 — a full (semantic) match
-    expect(six.container.querySelectorAll('.sections .secrow')[1].getAttribute('href')).toBe('#/learn/topic/verb-position?unit=106')
+    expect(cardHref(area('grammar', six.container)!)).toBe('#/learn/topic/verb-position?unit=106')
   })
 
   it('Learn shows the six summit folders: A1 opens, A2 … C2 are locked and are not links', async () => {

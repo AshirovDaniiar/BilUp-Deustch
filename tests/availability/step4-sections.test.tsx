@@ -52,12 +52,16 @@ const unit1Done = ['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading'
 const after = (...sections: string[]) => [...unit1Done, ...sections.map(s => `102:${s}`)]
 
 describe('Home next step follows availability', () => {
-  it('baseline: after the words the next step is the Merksätze, then the reading text, then the unit overview', async () => {
+  it('baseline: after the words the next step is the Merksätze, then the reading text, then Review, then the unit overview', async () => {
     expect((await resume('A1', after('vocabulary'))).href).toBe('#/learn/unit/102/merksaetze')
     cleanup()
     expect((await resume('A1', after('vocabulary', 'merksaetze'))).href).toMatch(/^#\/practice\/reading\/a1-re-102/)
     cleanup()
-    expect((await resume('A1', after('vocabulary', 'merksaetze', 'reading'))).href).toBe('#/learn/unit/102')
+    cleanup()
+    expect((await resume('A1', after('vocabulary', 'merksaetze', 'reading'))).href).toBe('#/practice/review?unit=102') // Review is the last unfinished required area
+    cleanup()
+    // with Review done the unit is complete, so Continue Learning moves on to the next unit (it never falls back to a finished unit's overview)
+    expect((await resume('A1', after('vocabulary', 'merksaetze', 'reading', 'review'))).href).toBe('#/learn/unit/103/vocabulary')
   })
 
   it('an EMPTY section (content not classified by the manifest) is not offered: Merksätze is skipped', async () => {
@@ -77,15 +81,19 @@ describe('Home next step follows availability', () => {
     expect((await resume('A1', after('vocabulary'))).href).toBe('#/learn/unit/102/merksaetze')
   })
 
-  it('unit 1: with the speaking scenario unclassified the step after the reading text is the unit test, not a speaking link', async () => {
-    const done = ['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading'].map(s => `1:${s}`)
+  it('unit 1: with the speaking scenario unclassified the step after Review is the unit test, not a speaking link', async () => {
+    const done = ['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading', 'review'].map(s => `1:${s}`)
     expect((await resume('A1', done)).href).toBe('#/speak/meeting')
+    cleanup()
     cleanup()
     set(1, { required: ['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading', 'writing', 'review', 'test'] })
     expect((await resume('A1', done)).href).toBe('#/practice/tests/unit-1')
+    cleanup()
+    // Review comes immediately before the unit test: without it, Review is the next step
+    expect((await resume('A1', done.filter(k => k !== '1:review'))).href).toBe('#/practice/review?unit=1')
   })
 
-  it('A2 and B1 current units never suggest listening, speaking, writing or a test (they are empty there): after the words come the Merksätze', async () => {
+  it('A2 and B1 current units never suggest listening, speaking, writing or a test (they are empty there): after the words come the Merksätze, and Review comes last', async () => {
     for (const [level, id] of [
       ['A2', 201],
       ['B1', 301],
@@ -94,7 +102,8 @@ describe('Home next step follows availability', () => {
       expect(r.href, level).toBe(`#/learn/unit/${id}/merksaetze`)
       cleanup()
       const r2 = await resume(level, [`${id}:vocabulary`, `${id}:grammar`, `${id}:merksaetze`, `${id}:reading`])
-      expect(r2.href, level).toBe(`#/learn/unit/${id}`) // nothing else is on offer: the unit overview
+      expect(r2.href, level).toBe(`#/practice/review?unit=${id}`) // the only area left is Review
+      cleanup()
       cleanup()
     }
   })

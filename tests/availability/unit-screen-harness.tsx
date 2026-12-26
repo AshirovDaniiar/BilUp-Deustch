@@ -38,6 +38,27 @@ export async function openUnit(id: number, completed: readonly string[], lang: '
 
 export async function pageOf(id: number, completed: readonly string[], lang: 'ru' | 'ky' | 'de' = 'ru'): Promise<PageSnapshot> {
   await openUnit(id, completed, lang)
+  // CURRENT units render the universal unit overview (U1): read its cards into the same snapshot shape. Legacy units keep the historical page below.
+  if (document.querySelector('[data-testid="unit-overview"]')) {
+    const text = (e: Element | null) => (e?.textContent ?? '').replace(/\s+/g, ' ').trim()
+    const cards = [...document.querySelectorAll('[data-testid^="area-"], [data-testid^="row-"]')]
+    const snapNew = {
+      eyebrow: text(document.querySelector('.uu-eyebrow')),
+      title: text(document.querySelector('h1')),
+      progress: text(document.querySelector('.uu-ringbox span')) + ' ' + text(document.querySelector('.uu-ringbox b')),
+      rows: cards.map(r => ({
+        label: text(r.querySelector('h3')),
+        href: r.querySelector('a')?.getAttribute('href') ?? null,
+        inert: r.getAttribute('data-state') === 'notReady',
+        num: '',
+        done: !!r.querySelector('.uu-chip--done'),
+        sub: text(r.querySelector('.uu-facts')),
+      })),
+      extra: [...document.querySelectorAll('[data-testid="extra-writing"] a')].map(a => a.getAttribute('href') ?? ''),
+    }
+    cleanup()
+    return snapNew
+  }
   const rows = [...document.querySelectorAll('.sections .secrow')].map(r => ({
     label: r.querySelector('b')?.textContent ?? '',
     href: r.getAttribute('href'),

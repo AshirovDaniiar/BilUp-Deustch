@@ -1,6 +1,7 @@
 import { availableLevels } from '../../data/course'
 import { isLevelContentLoaded } from '../../data/catalog'
 import type { L10n, LanguageLevel, UserProgress } from '../../data/types'
+import type { JourneyState } from '../../storage/journey'
 import { activeLevel, levelProgress } from './stats'
 
 /**
@@ -19,8 +20,10 @@ export interface Milestone {
   status: MilestoneStatus
   /** the level has real content for this learner and can be entered */
   enterable: boolean
-  /** share of the level's required sections completed (0 for a level without content) */
+  /** CP: share of the level's required sections completed NOW (0 for a level without content) */
   pct: number
+  /** HA: the summit of this level was reached at some time (a stored summit). Never true for a level this learner cannot enter. */
+  achieved: boolean
 }
 
 export interface Journey {
@@ -37,15 +40,26 @@ export interface Journey {
   currentIndex: number
 }
 
-export function buildJourney(state: UserProgress): Journey {
+/**
+ * Three different things, kept apart:
+ *   CP  current progress   `pct`      levelProgress now (completion keys + manifest); what the labels show and what "Continue" follows
+ *   HA  achievement        `achieved` a stored summit: the level's top was reached once, whatever the manifest says today
+ *   JP  journey position   `position`  from the stored PEAK of the levels this learner can enter: it never goes back
+ * Without `saved` (no stored journey) everything is derived from CP as before. A level the learner cannot enter in this interface language
+ * (locked) contributes neither its peak nor its summit; both stay stored and come back when the level is available again.
+ */
+export function buildJourney(state: UserProgress, saved?: JourneyState): Journey {
   const enterable = (l: JourneyLevel) => l !== 'C2' && availableLevels(state.lang).includes(l)
   const pcts = JOURNEY_LEVELS.map(l => (enterable(l) ? levelProgress(state, l as LanguageLevel) : 0))
-  const ready = JOURNEY_LEVELS.every(l => !enterable(l) || isLevelContentLoaded(l as LanguageLevel))
+  // the journey position needs no loaded content when it comes from the stored peaks
+  const ready = saved ? true : JOURNEY_LEVELS.every(l => !enterable(l) || isLevelContentLoaded(l as LanguageLevel))
+  const achieved = JOURNEY_LEVELS.map((l, i) => (saved ? enterable(l) && saved.summit[l] !== undefined : pcts[i] === 100))
+  const reach = JOURNEY_LEVELS.map((l, i) => (saved ? (enterable(l) ? (saved.peak[l] ?? 0) : 0) : pcts[i]))
 
   let position = 0
   for (let i = JOURNEY_LEVELS.length - 1; i >= 0; i--) {
-    if (pcts[i] > 0) {
-      position = i + pcts[i] / 100
+    if (reach[i] > 0) {
+      position = i + reach[i] / 100
       break
     }
   }
@@ -58,8 +72,8 @@ export function buildJourney(state: UserProgress): Journey {
 
   const milestones = JOURNEY_LEVELS.map((level, i): Milestone => {
     const can = enterable(level)
-    const status: MilestoneStatus = !can ? 'locked' : pcts[i] === 100 ? 'completed' : i === currentIndex ? 'current' : 'open'
-    return { level, status, enterable: can, pct: pcts[i] }
+    const status: MilestoneStatus = !can ? 'locked' : pcts[i] === 100 || (achieved[i] && i !== currentIndex) ? 'completed' : i === currentIndex ? 'current' : 'open'
+    return { level, status, enterable: can, pct: pcts[i], achieved: achieved[i] }
   })
   return { milestones, position, ready, currentIndex }
 }
@@ -133,6 +147,8 @@ export const JOURNEY_TEXT = {
   unitOverview: { ru: 'Обзор юнита', ky: 'Бөлүмгө сереп', de: 'Zur Übersicht der Einheit' } satisfies L10n,
   journeyTitle: { ru: 'Мой путь в немецком', ky: 'Менин немис тилиндеги жолум', de: 'Mein Weg im Deutschen' } satisfies L10n,
   completed: { ru: 'Пройден', ky: 'Өтүлдү', de: 'Geschafft' } satisfies L10n,
+  reached: { ru: 'Вершина достигнута', ky: 'Чокуга жетти', de: 'Gipfel erreicht' } satisfies L10n,
+  now: { ru: 'сейчас', ky: 'азыр', de: 'aktuell' } satisfies L10n,
 }
 
 export const LEVEL_NAMES: Record<JourneyLevel, L10n> = {

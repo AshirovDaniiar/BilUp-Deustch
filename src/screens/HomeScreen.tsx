@@ -16,7 +16,7 @@ import type { TKey } from '../i18n'
 import type { SectionId } from '../data/units'
 
 export function HomeScreen() {
-  const { state, actions, t, lang } = useApp()
+  const { state, actions, t, lang, journey: savedJourney } = useApp()
   const level = activeLevel(state)
   // The journey needs EVERY available level's content to read saved progress truthfully (an unloaded level would count as 0 %). The
   // active level is already loaded by the router; the others load in the background and the mascot appears once they have.
@@ -56,13 +56,14 @@ export function HomeScreen() {
     offered('listening') && listening && { section: 'listening', label: 'stepListening', title: listening.title, sub: `${unitLevel} · 🎧 ${listening.lines.length}`, to: `/practice/listening/${listening.id}` },
     offered('reading') && reading && { section: 'reading', label: 'sec_reading', title: reading.title, sub: '', to: `/practice/reading/${reading.id}` },
     offered('speaking') && scenario && { section: 'speaking', label: 'stepSpeaking', title: scenario.title, sub: scenario.level !== 'A1' ? locStrict(scenario.titleRu, scenario.titleKy, lang) ?? '' : scenario.titleRu, to: `/speak/${scenario.id}` },
+    offered('review') && { section: 'review', label: 'sec_review', title: unit.title, sub: '', to: `/practice/review?unit=${unit.id}` },
     offered('test') && unitTest && { section: 'test', label: 'stepTest', title: `${unitTest.size} ${t('questionsN')}`, sub: `${t('unit')} ${unit.id}`, to: `/practice/tests/${unitTest.id}` },
   ]
-  // nothing left to suggest (other sections, e.g. writing or review, may still be open): the unit overview shows them all
+  // nothing left to suggest (other sections, e.g. writing, may still be open): the unit overview shows them all
   const next = draft.filter((x): x is Step => !!x).find(s => !isDone(s.section))
   const resume = next ? { line: `${t(next.label)} · ${next.title}`, sub: next.sub, to: next.to } : { line: tr(JOURNEY_TEXT.unitOverview, lang), sub: '', to: `/learn/unit/${unit.id}` }
 
-  const journey = buildJourney(state)
+  const journey = buildJourney(state, savedJourney)
   const started = progress > 0
   const uProg = unitProgress(state, unit.id)
 

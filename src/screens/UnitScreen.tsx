@@ -8,6 +8,7 @@ import { sectionStatus } from '../data/availability'
 import { grammarIndex, isCurrentUnitId, listeningForUnit, merksaetzeForUnit, readingForUnit, speakingForUnit, topicPath, topicTestOfUnit, unitById, vocabularyForUnit, writingForUnit } from '../data/catalog'
 import { isPlaceholderUnit, unitNumber } from '../data/curriculum'
 import { SECTIONS, type SectionId } from '../data/units'
+import { UnitOverviewScreen } from './UnitOverviewScreen'
 import { WordCard } from '../features/vocabulary/WordCard'
 import { requiredSections, unitHasContent, unitProgress } from '../features/progress/stats'
 import { ruPlural, tr } from '../utils/text'
@@ -26,6 +27,8 @@ export function UnitScreen({ id }: { id: number }) {
   const { state, t, lang } = useApp()
   const unit = unitById(id)
   if (!unit) return <NotFound />
+  // CURRENT units (A1, A2, B1) render the universal unit overview; legacy units keep their historical page below
+  if (isCurrentUnitId(id)) return <UnitOverviewScreen id={id} />
   const p = unitProgress(state, id)
   const writingTasks = writingForUnit(id)
   const writing = writingTasks[0] // the unit's main writing task by its `unit` metadata, not by an id pattern

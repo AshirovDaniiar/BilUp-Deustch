@@ -1,0 +1,8 @@
+.uop { max-width: 1080px; margin: 0 auto; padding: 0 16px; font-family: var(--font); color: var(--ink); }
+.uop *, .uop *::before, .uop *::after { box-sizing: border-box; }
+.uop-bar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin: 0 -16px 16px; padding: 10px 16px; background: var(--surface-2); border-bottom: 1px solid var(--line); font-size: .85rem; }
+.uop-bar label { display: grid; gap: 4px; font-weight: 700; color: var(--ink-2); }
+.uop-bar select { min-height: 44px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; }
+.uop-nav { margin: 0 0 12px; padding: 10px 14px; border-radius: 12px; border: 1px dashed var(--ink-3); color: var(--ink-2); font-size: .85rem; min-height: 40px; }
+.uop-nav code { font-weight: 700; color: var(--ink); }
+.uop :focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; border-radius: 10px; }

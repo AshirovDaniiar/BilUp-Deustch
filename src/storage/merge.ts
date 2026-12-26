@@ -17,6 +17,7 @@ import { compareKeys, pruneActivity, type ActivityState, type Completion, type S
 import { mergeResultLists, mergeResultsMeta } from './results'
 import type { CreditEntry } from './credit'
 import type { Core } from './core'
+import { mergeJourneyExtras } from './journey'
 import { LIMITS, capTests, stampTutorMessages } from './validate'
 
 /** JSON with object keys sorted, so equal values compare equal regardless of insertion order */
@@ -220,9 +221,8 @@ export function mergeCores(a: Core, b: Core, now: number): Core {
     .filter(([k, c]) => (c.firstPassedAt !== null || c.source === 'migration') && !progress.completed.includes(k))
     .map(([k]) => k)
   if (missing.length) progress.completed = [...progress.completed, ...missing].sort()
-  const extras: Record<string, unknown> = {}
-  for (const k of [...new Set([...Object.keys(a.extras), ...Object.keys(b.extras)])].sort())
-    extras[k] = k in a.extras && k in b.extras ? byJson(a.extras[k], b.extras[k]) : (a.extras[k] ?? b.extras[k])
+  // journey.* keys merge per component (max peak, earliest summit, corrupt values ignored); every other key keeps the rule it always had
+  const extras = mergeJourneyExtras(a.extras, b.extras) as Record<string, unknown>
   return {
     progress,
     credit: { entries },

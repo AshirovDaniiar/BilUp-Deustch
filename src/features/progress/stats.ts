@@ -7,6 +7,8 @@ import {
   unitHasContent as availabilityHasContent,
   unitSectionProgress,
 } from '../../data/availability'
+import { unitIdentitiesOf } from '../../data/registry/selectors'
+import { CEFR_LEVELS } from '../../data/registry/types'
 import type { SectionId } from '../../data/units'
 import { allVocabulary, grammarIndex, levelOfUnit, unitsOfLevel, vocabularyIndex, vocabularyOf } from '../../data/catalog'
 import { DEFAULT_LEVEL, resolveActiveLevel } from '../../data/course'
@@ -15,6 +17,7 @@ import { isDue, stageOf, STAGES } from '../../services/srs'
 import { currentWeek, streakOf } from '../../utils/date'
 import { pct } from '../../utils/text'
 import type { TKey } from '../../i18n'
+import type { JourneyLevelSpec } from './journey-peak'
 
 export const SKILLS: SkillName[] = ['vocabulary', 'grammar', 'listening', 'reading', 'writing', 'speaking']
 const avg = (xs: number[]) => (xs.length ? Math.round(xs.reduce((a, b) => a + b, 0) / xs.length) : null)
@@ -84,6 +87,18 @@ export function articleConfusion(s: UserProgress, level: LanguageLevel = DEFAULT
  * the manifest is edited in a reviewed change (see docs/availability.md). The answer does not depend on which level is loaded.
  */
 export const requiredSections = (unit: number): SectionId[] => [...requiredSectionsOf(unit)]
+
+let journeySpecs: readonly JourneyLevelSpec[] | undefined
+/**
+ * What the Journey Map reconciles against (Phase 4): for EVERY level of the registry, its CURRENT units and what each requires. Identity and the
+ * required-sections manifest only (via requiredSections): no loaded content, so A2 and B1 are judged the same whether or not their chunk was loaded,
+ * and whether or not the interface offers the level (availability only affects what is shown, never what is remembered). Static data: built once.
+ */
+export const journeyLevelSpecs = (): readonly JourneyLevelSpec[] =>
+  (journeySpecs ??= CEFR_LEVELS.map(level => ({
+    level,
+    units: unitIdentitiesOf(level, 'current').map(u => ({ id: u.id, required: requiredSections(u.id) })),
+  })))
 /**
  * True when the unit offers authored content in at least one section other than the (always separate) test. A unit whose level content is not loaded
  * yet is NOT known to be empty: this answers false for it, so ask `isUnitKnown` (data/availability) before treating false as "no content".

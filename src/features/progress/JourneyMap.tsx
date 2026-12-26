@@ -34,19 +34,34 @@ function Mountain({ status, summit }: { status: Milestone['status']; summit: boo
   )
 }
 
+/** What the label shows: ✓ + the current share when the summit was reached once but the level is not complete NOW; ✓ Geschafft when complete. */
+export function milestoneMeta(m: Milestone, lang: Lang): string {
+  if (m.status === 'locked') return '🔒'
+  if (m.achieved && m.pct < 100) return `✓ ${m.pct}%`
+  if (m.status === 'completed') return `✓ ${tr(JOURNEY_TEXT.completed, lang)}`
+  return m.pct > 0 ? `${m.pct}%` : ''
+}
+/** Screen-reader text: the historical achievement and the current share are stated separately. */
+export function milestoneLabel(m: Milestone, lang: Lang): string {
+  const base = `${m.level} · ${tr(LEVEL_NAMES[m.level], lang)}`
+  if (m.status === 'locked') return `${base} · 🔒`
+  if (m.achieved && m.pct < 100) return `${base} · ${tr(JOURNEY_TEXT.reached, lang)} · ${tr(JOURNEY_TEXT.now, lang)} ${m.pct}%`
+  return `${base} · ${milestoneMeta(m, lang)}`.replace(/ · $/, '')
+}
+
 function MilestoneItem({ m, i, lang, onSelect }: { m: Milestone; i: number; lang: Lang; onSelect: (level: JourneyLevel) => void }) {
   const [x, y] = milestonePoint(i)
   const right = isRight(i)
-  const summit = m.level === 'C2'
+  const flag = m.achieved || m.level === 'C2' // a flag on every summit reached (C2 keeps its decorative flag)
   const width = 25 + i * 2.2 // the peaks grow towards C2
-  const meta =
-    m.status === 'completed' ? `✓ ${tr(JOURNEY_TEXT.completed, lang)}` : m.status === 'locked' ? '🔒' : m.pct > 0 ? `${m.pct}%` : ''
+  const meta = milestoneMeta(m, lang)
+  const label = milestoneLabel(m, lang)
   const style: CSSProperties = { top: pctOf(y - ROW_BOX, MAP_H), height: pctOf(ROW_BOX, MAP_H) }
   const peakStyle: CSSProperties = { left: pctOf(x, MAP_W), width: `${width}%` }
   const body = (
     <>
       <span className="jm__peakbox" style={peakStyle}>
-        <Mountain status={m.status} summit={summit} />
+        <Mountain status={m.status} summit={flag} />
       </span>
       <span className={`jm__label ${right ? 'jm__label--l' : 'jm__label--r'}`}>
         <span className="jm__lvl">{m.level}</span>
@@ -59,11 +74,11 @@ function MilestoneItem({ m, i, lang, onSelect }: { m: Milestone; i: number; lang
   return (
     <li className={cls} style={style} aria-current={m.status === 'current' ? 'step' : undefined}>
       {m.enterable ? (
-        <button type="button" className="jm__hit" onClick={() => onSelect(m.level)} aria-label={`${m.level} · ${tr(LEVEL_NAMES[m.level], lang)} · ${meta}`}>
+        <button type="button" className="jm__hit" onClick={() => onSelect(m.level)} aria-label={label}>
           {body}
         </button>
       ) : (
-        <div className="jm__hit" role="img" aria-label={`${m.level} · ${tr(LEVEL_NAMES[m.level], lang)} · ${meta}`}>
+        <div className="jm__hit" role="img" aria-label={label}>
           {body}
         </div>
       )}

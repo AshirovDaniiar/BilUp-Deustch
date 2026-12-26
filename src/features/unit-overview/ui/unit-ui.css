@@ -1,0 +1,210 @@
+/* ===== BilUp Unit UI — shared design system (DEVELOPMENT ONLY, not loaded by the production entry) =====
+   One stylesheet for the unit overview AND the exercises, derived from the approved Unit 102 visual reference. Nothing here belongs to a
+   particular unit: the earlier per-unit prefixes are gone, every class is `uu-*`, scoped under .uu so the application is unaffected.
+   Colours come from the existing BilUp tokens (styles/base.css), so light and dark themes keep working; the --uu-* tokens below only give
+   them semantic names (tones), radii, spacing and control sizes.
+
+   Components : hero · ring · readiness strip · area card · row · pill · chip · fact · badge · button · exercise (prompt, option, feedback,
+                steps, actions) · result (score, recap) · callout · dev banner
+   States     : ready · partial · optional · notReady · unknown (overview)   |   option data-state open · correct · wrong (exercise)
+   Rules kept : focus-visible ring, >=44px targets (--uu-tap), prefers-reduced-motion, scroll margins for sticky bars, no opacity fades on text */
+
+.uu {
+  /* layout */
+  --uu-max: 1080px; --uu-ex-max: 680px; --uu-gap: 16px; --uu-pad: 20px;
+  /* radii (22 card · 28 hero/score · 24 prompt · 20 box · 18 option/feedback · 16 button · 14 icon · 12 small button · 10 focus · 8 fact) */
+  --uu-r: 22px; --uu-r-hero: 28px; --uu-r-prompt: 24px; --uu-r-box: 20px; --uu-r-md: 18px; --uu-r-btn: 16px; --uu-r-ico: 14px; --uu-r-sm: 12px; --uu-r-xs: 10px; --uu-r-xxs: 8px; --uu-r-pill: 999px;
+  /* controls */
+  --uu-tap: 44px; --uu-btn-h: 52px; --uu-opt-h: 60px; --uu-ico: 46px;
+  /* type */
+  --uu-fs-xs: .78rem; --uu-fs-sm: .85rem; --uu-fs-md: .9rem; --uu-fs-base: 1rem; --uu-fs-lg: 1.2rem;
+  /* focus + motion */
+  --uu-focus: 3px solid var(--primary); --uu-focus-gap: 3px; --uu-t-fast: .12s; --uu-t: .18s;
+  /* semantic tones (backgrounds, text, borders, solid fills) */
+  --uu-ok-bg: var(--green-50); --uu-ok-fg: var(--green-700); --uu-ok-line: var(--green-100); --uu-ok-solid: var(--green-500);
+  --uu-warn-bg: var(--yellow-50); --uu-warn-fg: var(--yellow-700); --uu-warn-line: var(--yellow-100); --uu-warn-solid: var(--yellow-500);
+  --uu-bad-bg: var(--red-50); --uu-bad-fg: var(--red-700); --uu-bad-line: var(--red-100); --uu-bad-solid: var(--red-500);
+  --uu-info-bg: var(--blue-50); --uu-info-fg: var(--blue-700); --uu-info-line: var(--blue-100); --uu-info-solid: var(--blue-500); --uu-info-strong: var(--blue-600, var(--primary));
+}
+
+/* ===== Unit overview (generic) =====
+   Visual language of the approved Unit 102 prototype, parametrised: nothing here is specific to one unit. Scoped under .uu; uses only the existing
+   BilUp tokens (base.css) so light and dark themes work. Not loaded by the production entry. */
+
+.uu { max-width: var(--uu-max); margin: 0 auto; padding: 0 16px 56px; color: var(--ink); font-family: var(--font); }
+.uu *, .uu *::before, .uu *::after { box-sizing: border-box; }
+.uu button { font: inherit; }
+.uu h1, .uu h2, .uu h3, .uu p { margin: 0; }
+.uu :focus-visible { outline: var(--uu-focus); outline-offset: var(--uu-focus-gap); border-radius: var(--uu-r-xs); }
+
+/* ---- hero ---- */
+.uu-hero { position: relative; overflow: hidden; display: grid; gap: 20px; padding: 24px var(--uu-pad); border-radius: var(--uu-r-hero); border: 1px solid var(--line);
+  background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--primary) 20%, transparent) 0%, transparent 55%), var(--surface); }
+.uu-eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); }
+.uu-title { font-size: clamp(2rem, 8vw, 3.1rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; margin: 6px 0 8px; overflow-wrap: anywhere; }
+.uu-topic { color: var(--ink-2); font-size: 1.05rem; line-height: 1.45; max-width: 36rem; }
+.uu-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.uu-tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--uu-r-pill); font-size: 0.85rem; font-weight: 600; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
+.uu-tag--draft { background: var(--uu-warn-bg); color: var(--uu-warn-fg); border-color: var(--uu-warn-line); }
+.uu-ringbox { display: flex; align-items: center; gap: 16px; padding: 14px 16px; border-radius: var(--uu-r-box); background: color-mix(in srgb, var(--bg) 55%, transparent); border: 1px solid var(--line); }
+.uu-ring { flex: none; width: 76px; height: 76px; }
+.uu-ring text { fill: var(--ink); font-weight: 800; font-size: 20px; }
+.uu-ringbox b { display: block; font-size: 1rem; }
+.uu-ringbox span { display: block; margin-top: 2px; color: var(--ink-2); font-size: 0.85rem; line-height: 1.35; }
+@media (min-width: 768px) { .uu-hero { grid-template-columns: 1fr auto; align-items: end; padding: 32px; } .uu-ringbox { min-width: 280px; } }
+
+/* ---- readiness strip ---- */
+.uu-strip { margin: 20px 0 8px; padding: 16px var(--uu-pad); border: 1px solid var(--line); border-radius: var(--uu-r); background: var(--surface); }
+.uu-strip h2 { font-size: 0.95rem; font-weight: 700; margin-bottom: 10px; }
+.uu-segs { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.uu-seg { height: 10px; border-radius: var(--uu-r-pill); background: var(--surface-2); }
+.uu-seg--ready { background: var(--uu-ok-solid); }
+.uu-seg--partial { background: repeating-linear-gradient(90deg, var(--uu-warn-solid) 0 7px, transparent 7px 10px); }
+.uu-seg--notReady { background: repeating-linear-gradient(135deg, var(--line) 0 4px, transparent 4px 8px); border: 1px solid var(--line); }
+.uu-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 0.85rem; color: var(--ink-2); }
+.uu-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.uu-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.uu-dot--ready { background: var(--uu-ok-solid); }
+.uu-dot--partial { background: var(--uu-warn-solid); border-radius: 2px; }
+.uu-dot--notReady { border: 2px dashed var(--ink-3); }
+
+/* ---- area cards ---- */
+.uu-sec { margin: 28px 0 12px; font-size: 1.15rem; font-weight: 800; letter-spacing: -0.01em; }
+.uu-grid { display: grid; gap: var(--uu-gap); grid-template-columns: 1fr; }
+@media (min-width: 640px) { .uu-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .uu-grid { grid-template-columns: repeat(3, 1fr); } }
+.uu-card { position: relative; display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 18px; border-radius: var(--uu-r); background: var(--surface); border: 1px solid var(--line); }
+.uu-card__head { display: flex; align-items: center; gap: 12px; }
+.uu-ico { flex: none; width: var(--uu-ico); height: var(--uu-ico); display: grid; place-items: center; border-radius: var(--uu-r-ico); background: var(--surface-2); color: var(--ink-2); }
+.uu-ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.uu-card__no { font-size: 0.75rem; font-weight: 700; color: var(--ink-3); letter-spacing: 0.06em; }
+.uu-card__name { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.01em; line-height: 1.15; }
+.uu-pill { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; padding: 4px 10px; border-radius: var(--uu-r-pill); font-size: 0.8rem; font-weight: 700; line-height: 1.3; }
+.uu-facts { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.uu-fact { padding: 3px 10px; border-radius: var(--uu-r-xxs); background: var(--surface-2); font-size: 0.9rem; font-weight: 600; }
+.uu-card__note { color: var(--ink-2); font-size: 0.88rem; line-height: 1.4; }
+.uu-card__foot { margin-top: auto; padding-top: 4px; }
+
+.uu-card--ready .uu-ico { background: var(--uu-ok-bg); color: var(--uu-ok-fg); }
+.uu-card--ready .uu-pill { background: var(--uu-ok-bg); color: var(--uu-ok-fg); }
+.uu-card--draft { border-color: var(--uu-warn-line); background: color-mix(in srgb, var(--uu-warn-bg) 55%, var(--surface)); }
+.uu-card--draft .uu-ico { background: var(--uu-warn-bg); color: var(--uu-warn-fg); }
+.uu-card--draft .uu-pill { background: var(--uu-warn-bg); color: var(--uu-warn-fg); border: 1px solid var(--uu-warn-line); }
+.uu-card--notReady { background: transparent; border: 1.5px dashed var(--line); }
+.uu-card--notReady .uu-card__name { color: var(--ink-2); }
+.uu-card--notReady .uu-pill { background: transparent; color: var(--ink-2); border: 1px dashed var(--ink-3); }
+.uu-card--notReady .uu-fact { background: transparent; border: 1px dashed var(--line); color: var(--ink-2); }
+
+/* ---- buttons ---- */
+.uu-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: var(--uu-btn-h); padding: 0 22px; border: 0; border-radius: var(--uu-r-btn); font-weight: 800; font-size: 1rem; background: var(--primary); color: var(--primary-ink); cursor: pointer; transition: transform var(--uu-t-fast), background var(--uu-t), border-color var(--uu-t); }
+.uu-btn:hover { background: color-mix(in srgb, var(--primary) 86%, #fff); }
+.uu-btn:active { transform: translateY(1px) scale(.99); }
+.uu-btn--soft { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line); }
+.uu-btn--soft:hover { background: var(--surface-2); border-color: var(--primary); }
+.uu-btn--ghost { background: transparent; color: var(--ink-2); border: 1px solid var(--line); }
+.uu-btn--ghost:hover { background: transparent; color: var(--ink); border-color: var(--ink-3); }
+.uu-btn--sm { min-height: var(--uu-tap); padding: 0 16px; font-size: .92rem; border-radius: var(--uu-r-sm); }
+.uu-btn--block { width: 100%; }
+
+@media (prefers-reduced-motion: reduce) { .uu * { transition: none !important; } }
+.uu-track { stroke: var(--line); }
+.uu-bar { stroke: var(--primary); }
+.uu :is(button, [tabindex]) { scroll-margin-top: 72px; scroll-margin-bottom: 140px; }
+/* the heading / counter are focus targets only (tabindex=-1): a ring appears for keyboard users, never for mouse users */
+.uu [tabindex='-1']:focus:not(:focus-visible) { outline: none; }
+
+/* ---- states beyond ready / not ready ---- */
+.uu-seg--optional { background: var(--uu-info-solid); }
+.uu-seg--unknown { background: var(--line); }
+.uu-dot--optional { background: var(--uu-info-solid); border-radius: 50% 0; }
+.uu-dot--unknown { border: 2px dotted var(--ink-3); }
+.uu-card--partial { border-color: var(--uu-warn-line); }
+.uu-card--partial .uu-ico { background: var(--uu-warn-bg); color: var(--uu-warn-fg); }
+.uu-card--partial .uu-pill { background: var(--uu-warn-bg); color: var(--uu-warn-fg); border: 1px solid var(--uu-warn-line); }
+.uu-card--optional .uu-ico { background: var(--uu-info-bg); color: var(--uu-info-fg); }
+.uu-card--optional .uu-pill { background: var(--uu-info-bg); color: var(--uu-info-fg); border: 1px solid var(--uu-info-line); }
+.uu-card--unknown .uu-pill { background: var(--surface-2); color: var(--ink-2); border: 1px dotted var(--ink-3); }
+.uu-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.uu-chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: var(--uu-r-pill); font-size: .78rem; font-weight: 700; border: 1px solid var(--line); color: var(--ink-2); }
+.uu-chip--done { background: var(--uu-ok-bg); color: var(--uu-ok-fg); border-color: var(--uu-ok-line); }
+.uu-badge, .uu-card__badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: var(--uu-r-pill); font-size: .78rem; font-weight: 800; background: var(--uu-warn-bg); color: var(--uu-warn-fg); border: 1px solid var(--uu-warn-line); }
+.uu-badge { padding: 6px 12px; letter-spacing: .02em; }
+.uu-card__badge { align-self: flex-start; }
+.uu-card__actions { display: grid; gap: 8px; }
+a.uu-btn { text-decoration: none; }
+
+/* ---- review / extra rows ---- */
+.uu-rows { display: grid; gap: var(--uu-gap); grid-template-columns: 1fr; }
+@media (min-width: 640px) { .uu-rows { grid-template-columns: repeat(2, 1fr); } }
+.uu-row { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 16px 18px; border-radius: var(--uu-r); background: var(--surface); border: 1px solid var(--line); }
+.uu-row--notReady { background: transparent; border: 1.5px dashed var(--line); }
+.uu-row__head { display: flex; align-items: center; gap: 12px; }
+.uu-row__name { font-size: 1.05rem; font-weight: 800; }
+.uu-row__sub { color: var(--ink-2); font-size: .88rem; line-height: 1.4; }
+
+/* ---- dev banner ---- */
+.uu-dev { position: sticky; top: 0; z-index: 5; margin: 0 -16px 20px; padding: 8px 16px; background: var(--uu-warn-bg); color: var(--uu-warn-fg); border-bottom: 1px solid var(--uu-warn-line); font-size: 0.8rem; font-weight: 600; line-height: 1.35; text-align: center; }
+
+.uu-outside { margin: 0; grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; padding: 14px 18px; border-radius: var(--uu-r-md); border: 1px dotted var(--ink-3); color: var(--ink-2); font-size: 0.9rem; line-height: 1.4; }
+.uu-outside b { color: var(--ink); }
+
+/* ---- exercise ---- */
+.uu-ex { max-width: var(--uu-ex-max); margin: 0 auto; display: grid; gap: 18px; }
+.uu-ex__bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.uu-steps { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
+.uu-step { height: 8px; border-radius: var(--uu-r-pill); background: var(--surface-2); transition: background .25s; }
+.uu-step--done { background: var(--uu-ok-solid); }
+.uu-step--redo { background: var(--uu-info-strong); }
+.uu-step--now { background: var(--primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 30%, transparent); }
+.uu-count { font-size: .9rem; font-weight: 700; color: var(--ink-2); }
+.uu-task { display: grid; gap: 10px; }
+.uu-kind { justify-self: start; padding: 4px 12px; border-radius: var(--uu-r-pill); font-size: .8rem; font-weight: 800; background: var(--uu-info-bg); color: var(--primary); }
+.uu-instr { color: var(--ink-2); font-size: 1rem; line-height: 1.4; }
+.uu-prompt { padding: 22px var(--uu-pad); border-radius: var(--uu-r-prompt); background: var(--surface); border: 1px solid var(--line); font-size: clamp(1.45rem, 6vw, 2rem); font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.uu-blank { display: inline-block; min-width: 3.2ch; padding: 0 .35em; border-bottom: 4px solid var(--primary); color: transparent; user-select: none; vertical-align: baseline; line-height: 1; }
+.uu-opts { display: grid; gap: 12px; }
+.uu-opt { display: flex; align-items: center; gap: 14px; width: 100%; min-height: var(--uu-opt-h); padding: 12px 16px; text-align: left; border-radius: var(--uu-r-md); background: var(--surface); color: var(--ink); border: 2px solid var(--line); font-size: 1.08rem; font-weight: 600; line-height: 1.3; cursor: pointer; transition: border-color .15s, background .15s, transform .1s; overflow-wrap: anywhere; }
+.uu-opt:hover:not([disabled]) { border-color: var(--primary); background: var(--surface-2); }
+.uu-opt:active:not([disabled]) { transform: scale(.995); }
+.uu-opt__key { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: var(--uu-r-xs); background: var(--surface-2); color: var(--ink-2); font-weight: 800; font-size: .9rem; }
+.uu-opt__text { flex: 1; min-width: 0; }
+.uu-opt__mark { flex: none; font-weight: 800; font-size: 1.1rem; }
+.uu-opt[data-state='correct'] { background: var(--uu-ok-bg); border-color: var(--uu-ok-solid); color: var(--ink); }
+.uu-opt[data-state='correct'] .uu-opt__key { background: var(--uu-ok-fg); color: var(--on-solid); }
+.uu-opt[data-state='correct'] .uu-opt__mark { color: var(--uu-ok-fg); }
+.uu-opt[data-state='wrong'] { background: var(--uu-bad-bg); border-color: var(--uu-bad-solid); color: var(--ink-2); }
+.uu-opt[data-state='wrong'] .uu-opt__text { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.uu-opt[data-state='wrong'] .uu-opt__key { background: var(--uu-bad-fg); color: var(--on-solid); }
+.uu-opt[data-state='wrong'] .uu-opt__mark { color: var(--uu-bad-fg); }
+.uu-opt[disabled] { cursor: default; }
+/* not selectable any more, but still fully readable (no opacity fade: it dropped the text below 4.5:1) */
+.uu-opt[disabled][data-state='open'] { background: transparent; color: var(--ink-2); border-style: dashed; }
+.uu-feedback { min-height: 0; }
+.uu-fb { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: var(--uu-r-md); font-weight: 700; line-height: 1.35; }
+.uu-fb--ok { background: var(--uu-ok-bg); color: var(--uu-ok-fg); border: 1px solid var(--uu-ok-line); }
+.uu-fb--no { background: var(--uu-bad-bg); color: var(--uu-bad-fg); border: 1px solid var(--uu-bad-line); }
+.uu-fb__ico { flex: none; font-size: 1.2rem; line-height: 1.2; }
+.uu-fb small { display: block; margin-top: 2px; font-weight: 500; color: var(--ink-2); font-size: .88rem; }
+.uu-actions { display: grid; gap: 10px; padding: 4px 0 calc(12px + env(safe-area-inset-bottom)); }
+/* the answer/feedback panel sticks to the bottom only on tall viewports; on short ones it would cover the options */
+@media (min-height: 800px) { .uu-actions { position: sticky; bottom: 0; z-index: 2; padding-top: 12px; background: linear-gradient(to top, var(--bg) 70%, transparent); } }
+
+/* ---- result ---- */
+.uu-result { max-width: var(--uu-ex-max); margin: 0 auto; display: grid; gap: 18px; }
+.uu-score { display: grid; justify-items: center; gap: 10px; padding: 28px var(--uu-pad); text-align: center; border-radius: var(--uu-r-hero); border: 1px solid var(--line); background: radial-gradient(120% 120% at 50% 0%, color-mix(in srgb, var(--primary) 18%, transparent) 0%, transparent 60%), var(--surface); }
+.uu-score svg { width: 132px; height: 132px; }
+.uu-score svg text { fill: var(--ink); font-weight: 800; }
+.uu-score h2 { font-size: 1.4rem; font-weight: 800; }
+.uu-score p { color: var(--ink-2); }
+.uu-recap { display: grid; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.uu-recap li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: var(--uu-r-btn); border: 1px solid var(--line); background: var(--surface); }
+.uu-recap__ico { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; font-weight: 800; font-size: .9rem; }
+.uu-recap__ico--first { background: var(--uu-ok-fg); color: var(--on-solid); }
+.uu-recap__ico--retry { background: var(--uu-info-bg); color: var(--primary); border: 1px solid var(--uu-info-line); }
+.uu-recap__ico--open { background: transparent; color: var(--ink-2); border: 2px dashed var(--ink-3); }
+.uu-recap b { display: block; font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
+.uu-recap small { color: var(--ink-2); font-size: .85rem; }
+
+@media (min-width: 1000px) { .uu-outside { grid-column: span 2; align-self: center; } }
+
+.uu-bar--ok { stroke: var(--uu-ok-solid); }

@@ -73,6 +73,7 @@ vi.mock('../../src/data/a2/grammar', () => ({ A2_GRAMMAR: F.grammar, A2_WHY_NOTE
 vi.mock('../../src/data/a2/tests', () => ({ A2_TESTS: F.tests, A2_FINAL_TESTS: [] }))
 vi.mock('../../src/data/a2/writing', () => ({ A2_WRITING: F.writing }))
 
+import { area, cardHref, openCards } from '../overview-dom'
 import { App } from '../../src/app/App'
 import { AppProvider } from '../../src/app/store'
 import { topicTestOfUnit, writingForUnit } from '../../src/data/catalog'
@@ -87,7 +88,7 @@ import { KEY } from '../helpers'
 
 /** Completion keys of every home step EXCEPT the unit test, so the home screen's "next step" is the test step (the one these tests are about). */
 /** every section Home suggests before the test (Home reads the unit's section keys) */
-const allButTest = (unit: number) => ['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading', 'speaking'].map(x => `${unit}:${x}`)
+const allButTest = (unit: number) => ['vocabulary', 'grammar', 'merksaetze', 'listening', 'reading', 'speaking', 'review'].map(x => `${unit}:${x}`)
 
 const a2 = () => COURSE.levels.find(l => l.id === 'A2') as unknown as { status: string; releasedLocales: string[] }
 
@@ -113,8 +114,13 @@ async function show(path: string, lang: Lang = 'ru', seed: Partial<UserProgress>
   await act(async () => {})
   return view
 }
+// current units render the universal overview; legacy units (A2 unit 11, A1 unit 2 …) keep their historical rows
 const rows = (c: HTMLElement) =>
-  Object.fromEntries([...c.querySelectorAll('a.secrow')].map(a => [a.getAttribute('href') ?? '', a.textContent ?? '']))
+  Object.fromEntries(
+    c.querySelector('[data-testid="unit-overview"]')
+      ? openCards(c).map(card => [cardHref(card) ?? '', card.textContent ?? ''])
+      : [...c.querySelectorAll('a.secrow')].map(a => [a.getAttribute('href') ?? '', a.textContent ?? '']),
+  )
 const hrefOf = (c: HTMLElement, prefix: string) =>
   [...c.querySelectorAll('a')].map(a => a.getAttribute('href') ?? '').filter(h => h.startsWith(prefix))
 
@@ -154,10 +160,11 @@ describe('A1: the metadata reproduces exactly what the old assumptions produced'
 
   it('A1 unit pages expose Merksätze as position 3 and render approved sentences', async () => {
     const { container } = await show('/learn/unit/1', 'ru')
-    const links = [...container.querySelectorAll<HTMLAnchorElement>('a[href]')]
-    const merksaetze = links.find(link => link.getAttribute('href') === '#/learn/unit/1/merksaetze')
-    expect(merksaetze).toBeDefined()
+    const merksaetze = area('merksaetze', container) // the third of the eight areas
+    expect(merksaetze).not.toBeNull()
+    expect(merksaetze?.textContent).toContain('3 / 8')
     expect(merksaetze?.textContent).toContain('Merksätze')
+    expect(cardHref(merksaetze!)).toBe('#/learn/unit/1/merksaetze')
     cleanup()
     const empty = await show('/learn/unit/1/merksaetze', 'ru')
     expect(empty.container.textContent).toContain('Merksätze')

@@ -91,13 +91,13 @@ async function resumeHref(level: LanguageLevel, id: number, doneSections: string
 
 describe('Home "Continue Learning" (AUD-002, AUD-003)', () => {
   for (const level of ['A1', 'A2'] as const)
-    it(`${level}: a unit without grammar goes Vocabulary → Merksätze → Reading → unit overview`, async () => {
+    it(`${level}: a unit without grammar goes Vocabulary → Merksätze → Reading → Review`, async () => {
       const u = unitsOfLevel(level).find(x => x.id > 100 && x.grammarIds.length === 0)!
       const reading = `#/practice/reading/${readingForUnit(u.id)[0].id}`
       expect(await resumeHref(level, u.id)).toBe(`#/learn/unit/${u.id}/vocabulary`)
       expect(await resumeHref(level, u.id, ['vocabulary'])).toBe(`#/learn/unit/${u.id}/merksaetze`)
       expect(await resumeHref(level, u.id, ['vocabulary', 'merksaetze'])).toBe(reading)
-      expect(await resumeHref(level, u.id, ['vocabulary', 'merksaetze', 'reading'])).toBe(`#/learn/unit/${u.id}`)
+      expect(await resumeHref(level, u.id, ['vocabulary', 'merksaetze', 'reading'])).toBe(`#/practice/review?unit=${u.id}`)
     })
 
   it('a unit with grammar offers its lesson in the context of that unit', async () => {
@@ -113,8 +113,8 @@ describe('Home "Continue Learning" (AUD-002, AUD-003)', () => {
       for (const u of unitsOfLevel(level)) {
         const href = await resumeHref(level, u.id, ['vocabulary', 'grammar', 'merksaetze', 'reading'])
         expect(href, `unit ${u.id}`).not.toContain('undefined')
-        // only unit 1 owns listening/speaking/test content today: every other unit must fall back to its own overview
-        if (u.id !== 1) expect(href, `unit ${u.id}`).toBe(`#/learn/unit/${u.id}`)
+        // only unit 1 owns listening/speaking/test content today: every other unit has only Review left (its own existing route)
+        if (u.id !== 1) expect(href, `unit ${u.id}`).toBe(`#/practice/review?unit=${u.id}`)
       }
   }, 60_000)
 })

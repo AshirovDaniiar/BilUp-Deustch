@@ -37,6 +37,9 @@ import {
   type RecoveryItem,
 } from '../storage/persistence'
 import { nextEpoch } from '../storage/core'
+import { journeyLevelSpecs } from '../features/progress/stats'
+import { reconcileCore } from './journey-core'
+import { readJourney, type JourneyState } from '../storage/journey'
 import { pickGroups, type Group } from '../storage/slices'
 import { emptyResultsMeta } from '../storage/results'
 import { dayKey } from '../utils/date'
@@ -115,6 +118,8 @@ interface Ctx {
   lang: Lang
   storage: StorageInfo
   timer: { mark: () => number; touch: () => void }
+  /** the saved journey (peak and summit per level), read from `core.extras`; the Journey Map draws from it */
+  journey: JourneyState
 }
 const AppCtx = createContext<Ctx | null>(null)
 
@@ -139,8 +144,15 @@ function readRaws(store: KeyValueStore): Raws {
 export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyValueStore }) {
   const store = useMemo(() => kv ?? localStorageKV(), [kv])
   // Loading may migrate/repair stored data; it is idempotent, so React's double-invoked initialiser in dev is harmless.
-  const [boot] = useState(() => loadProgress(store, { now: Date.now(), ids: LEGACY_IDS }))
-  const [core, setCore] = useState<Core>(boot.core)
+  // The journey is reconciled with the completion keys right after loading (a first load of an older account bootstraps it). `boot.core` stays the
+  // core exactly as stored, so the save effect sees the reconciled state as a change and persists it.
+  const [bootJ] = useState(() => {
+    const now = Date.now()
+    const res = loadProgress(store, { now, ids: LEGACY_IDS })
+    return { res, core: reconcileCore(res.core, journeyLevelSpecs(), now) }
+  })
+  const boot = bootJ.res
+  const [core, setCore] = useState<Core>(bootJ.core)
   const [report, setReport] = useState<LoadReport>(boot.report)
   const [readOnly, setReadOnly] = useState(boot.report.writesDisabled)
   const state = core.progress
@@ -211,7 +223,7 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
         armNotice()
       }
     }
-    const merged = mergeCores(coreRef.current, pickGroups(seen.core, coreRef.current, groups), now)
+    const merged = reconcileCore(mergeCores(coreRef.current, pickGroups(seen.core, coreRef.current, groups), now), journeyLevelSpecs(), now)
     if (seen.core.epoch > coreRef.current.epoch) persistedIds.current = new Set(seen.core.credit.entries.map(e => e.id))
     if (merged !== coreRef.current) {
       coreRef.current = merged
@@ -241,7 +253,9 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
       }
       if (!res.conflict && !res.resultsFailed) persistedIds.current = new Set(res.core.credit.entries.map(e => e.id))
       applySave(res)
-      if (res.core !== core) setCore(res.core) // another tab contributed: adopt the merged state
+      // another tab contributed: adopt the merged state (its completions may finish a level neither tab had finished alone)
+      const adopted = reconcileCore(res.core, journeyLevelSpecs(), Date.now())
+      if (adopted !== core) setCore(adopted)
       if (res.conflict) syncFromStorage(ALL_GROUPS) // another tab replaced the state meanwhile: adopt it (our stale write is ignored on load)
     } else {
       applySave(res)
@@ -341,8 +355,9 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
       if (e.key === null || e.key === KEYS.legacy) {
         const d = applyLegacyDrift(store, coreRef.current, store.get(KEYS.legacy), now, LEGACY_IDS)
         if (d.drift === 'merged' || d.drift === 'unreadable') {
-          coreRef.current = d.core
-          setCore(d.core)
+          const next = reconcileCore(d.core, journeyLevelSpecs(), now)
+          coreRef.current = next
+          setCore(next)
         }
       }
     }
@@ -372,7 +387,7 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
         const preview = recordResult(coreRef.current, result, now).outcome
         setCore(c => {
           const withTime = seconds > 0 ? { ...c, progress: { ...c.progress, studySeconds: c.progress.studySeconds + seconds } } : c
-          return recordResult(withTime, result, now).core
+          return reconcileCore(recordResult(withTime, result, now).core, journeyLevelSpecs(), now) // `now` was read outside the updater
         })
         return preview
       },
@@ -429,11 +444,14 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
   const t = useMemo(() => makeT(state.lang), [state.lang])
   const storage = useMemo<StorageInfo>(() => {
     const adopt = (res: { core: Core; report: LoadReport }) => {
+      // restore / start fresh / retry: the adopted core is reconciled with ITS OWN completion keys (an older copy without journey keys is
+      // bootstrapped). `lastSaved` stays the core as stored, so the save effect persists the reconciled state.
+      const reconciled = reconcileCore(res.core, journeyLevelSpecs(), Date.now())
       lastSaved.current = res.core
       lastRaws.current = readRaws(store)
       persistedIds.current = new Set(res.core.credit.entries.map(e => e.id))
-      coreRef.current = res.core
-      setCore(res.core)
+      coreRef.current = reconciled
+      setCore(reconciled)
       setReport(res.report)
       setReadOnly(res.report.writesDisabled)
       setSaveFailed(res.report.status === 'unwritable' && !res.report.writesDisabled)
@@ -505,9 +523,10 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
             setReplacedNotice(true)
           }
           if (!res.conflict && !res.resultsFailed) persistedIds.current = new Set(res.core.credit.entries.map(e => e.id))
-          if (res.core !== coreRef.current) {
-            coreRef.current = res.core
-            setCore(res.core)
+          const adopted = reconcileCore(res.core, journeyLevelSpecs(), Date.now())
+          if (adopted !== coreRef.current) {
+            coreRef.current = adopted
+            setCore(adopted)
           }
         }
         return res.ok && !res.resultsFailed
@@ -517,7 +536,11 @@ export function AppProvider({ children, kv }: { children: ReactNode; kv?: KeyVal
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [report, saveFailed, readOnly, noticeDismissed, episode, historyPending, historyReadonly, replacedNotice, store])
   const timer = useMemo(() => ({ mark: () => tracker.current!.mark(Date.now()), touch: () => tracker.current!.touch(Date.now()) }), [])
-  const value = useMemo(() => ({ state, actions, t, lang: state.lang, storage, timer }), [state, actions, t, storage, timer])
+  const journey = useMemo(() => readJourney(core.extras), [core.extras])
+  const value = useMemo(
+    () => ({ state, actions, t, lang: state.lang, storage, timer, journey }),
+    [state, actions, t, storage, timer, journey],
+  )
   return <AppCtx.Provider value={value}>{children}</AppCtx.Provider>
 }
 

@@ -164,6 +164,7 @@ describe('B. production consumers use the central API for availability decisions
     'screens/HomeScreen.tsx': ['isSectionAvailable'],
     'screens/LearnScreen.tsx': ['isUnitKnown'],
     'screens/UnitScreen.tsx': ['sectionStatus'],
+    'features/unit-overview/availability-adapter.ts': ['requiredSectionsOf', 'sectionCount', 'sectionStatus', 'unitSectionProgress'],
   }
   const body = (file: string) => read(file).replace(/^import[\s\S]*?from\s+'[^']+'\s*$/gm, '')
   const calls = (file: string, name: string) => [...body(file).matchAll(new RegExp(`\\b${name}\\s*\\(`, 'g'))].length

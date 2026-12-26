@@ -155,6 +155,7 @@ vi.mock('../../src/data/a2/writing', () => ({ A2_WRITING: F.writing }))
 vi.mock('../../src/data/a2/speaking', () => ({ A2_SPEAKING: F.speaking }))
 vi.mock('../../src/data/a2/tests', () => ({ A2_TESTS: F.tests, A2_FINAL_TESTS: [] }))
 
+import { cardHref, cardLabel, openCards } from '../overview-dom'
 import { App } from '../../src/app/App'
 import { isRouteAccessible, levelOfRoute } from '../../src/app/routeAccess'
 import { AppProvider } from '../../src/app/store'
@@ -337,7 +338,7 @@ describe('A2 visible and released for Russian only', () => {
     expect(text()).not.toContain('ZZA2')
   })
 
-  it('an A2 unit shows its title, ONLY the sections that have content (the empty ones are not rendered) and content-based progress; no fake word counts', async () => {
+  it('an A2 unit shows its title, ONLY links for sections that have content (the empty ones are "not ready") and content-based progress; no fake word counts', async () => {
     const required = requiredSections(202)
     const list = await show('/learn?level=A2', 'ru')
     const card = list.container.querySelectorAll('a.unitcard')[1]
@@ -347,15 +348,13 @@ describe('A2 visible and released for Russian only', () => {
     expect(card.querySelector('[role="progressbar"], .progress')).not.toBeNull()
     cleanup()
     const unit = await show('/learn/unit/202', 'ru')
-    const rows = [...unit.container.querySelectorAll('.sections .secrow')]
+    const rows = openCards(unit.container)
     // In this fake A2 world only the Merksätze exist for a container (vocabulary and reading are fake for unit 11 alone), while the manifest still
-    // requires four sections: the page shows ONLY what has content — one real link — and no placeholder for the other three.
+    // requires four sections: the page links ONLY what has content — one real link — the others are "not ready" without a link.
     expect(required).toEqual(['vocabulary', 'merksaetze', 'reading', 'review'])
     expect(rows).toHaveLength(1)
-    expect(unit.container.querySelectorAll('[data-empty-section]')).toHaveLength(0)
-    expect(rows[0].querySelector('b')?.textContent).toBe(dictionaries.ru.sec_merksaetze)
-    expect(rows[0].getAttribute('href')).toBe('#/learn/unit/202/merksaetze')
-    expect(rows[0].querySelector('.secrow__num')?.textContent).toBe('1') // numbered among the visible sections
+    expect(cardLabel(rows[0])).toBe(dictionaries.ru.sec_merksaetze)
+    expect(cardHref(rows[0])).toBe('#/learn/unit/202/merksaetze')
     expect(text()).not.toMatch(/0 ?\/ ?0/)
   })
 
